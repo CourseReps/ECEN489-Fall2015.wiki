@@ -9,6 +9,9 @@ A compiler is a program that take source code as an input and outputs compiled c
 ### Issues with compilers (reasons for LLVM)
 There are many issues with (non-LLVM) compilers that the LLVM project attempts to solve:
 * Compilers are relatively difficult to develop. Certain parts of compilers do not have much reusable code. The LLVM provides components for developing compilers to facilitate the creation of new compilers.
+
 * Many compilers are old and built on old technology (GCC was originally released in 1987!). LLVM uses the latest technology and literature to build compilers with modern features, and that compile fast code quickly.
+
 * Most compilers are platform dependent. This is understandable because they are inherently producing platform dependent output, so there are parts of the compiler that cannot be cross platform. However, LLVM allows for as much of the compiler to be cross-platform as possible.
+
 * Compilers do not share code. This creates a lot of duplicate work. LLVM provides components that can be re-used, and compilers that use them can share the benefits when these components are improved or updated.
