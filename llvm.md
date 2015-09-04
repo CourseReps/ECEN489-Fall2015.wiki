@@ -61,6 +61,7 @@ The LLDB is a debugger that is built using many of the tools from the LLVM proje
 * Though LLVM has features that other compilers do not, it also lacks some features that other compilers provide (support for OpenMP).
 
 ## References
-*[LLVM Tutorial slides](http://llvm.org/pubs/2008-10-04-ACAT-LLVM-Intro.pdf)
-*[LLVM Code Generator] (http://llvm.org/docs/CodeGenerator.html)
-*[LLVM Optimization] (http://llvm.org/docs/Passes.html)
+
+* [LLVM Tutorial slides](http://llvm.org/pubs/2008-10-04-ACAT-LLVM-Intro.pdf)
+* [LLVM Code Generator] (http://llvm.org/docs/CodeGenerator.html)
+* [LLVM Optimization] (http://llvm.org/docs/Passes.html)
