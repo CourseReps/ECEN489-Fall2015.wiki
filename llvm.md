@@ -21,7 +21,9 @@ There are many issues with (non-LLVM) compilers that the LLVM project attempts t
 * Compilers do not share code. This creates a lot of duplicate work. LLVM provides components that can be re-used, and compilers that use them can share the benefits when these components are improved or updated.
 
 ### What is LLVM? (revisited)
-* Primary Mission is to build a set of modular compiler components:
+* Primary Mission: build a set of modular compiler components
      * Reduces the time & cost to construct a particular compiler
      * Components are shared across different compilers
-     * Allows choice of the right component for the jober
+     * Allows choice of the right component for the job
+
+* Secondary mission: Build compilers out of these components, specifically very fast and optimized compilers
