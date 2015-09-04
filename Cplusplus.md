@@ -3,21 +3,19 @@
 * [Variable Scope & Life-time](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#variable-scope--life-time)
 * [Storage Class](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#storage-class)
 * [Standard Data Types](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#standard-data-types)
-* Qualifiers
-* Operators
-* Conditional Statements
-* Type Casting
-* Array
-* Pointers
-* Functions
-* Pre-processor Macros
-* Main Function
-* User-defined Data Type
-* Inheritance
-* Dynamic Memory Allocation
-* Exception Handling
-* Templates
-
+* [Operators](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#operators)
+* [Conditional Statements](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#conditional-statements)
+* [Type Casting](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#type-casting)
+* [Array](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#arrays)
+* [Pointers](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#pointers)
+* [Functions](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#functions)
+* [Preprocessor Macros](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#preprocessor-macros)
+* [Main Function](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#main-function)
+* [User-defined Data Type](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#user-defined-data-type)
+* [Inheritance](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#inheritance)
+* [Dynamic Memory Allocation](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#dynamic-memory-allocation)
+* [Exception Handling](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#exception-handling)
+* [Templates](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#templates)
 ***
 
 ## Variable Scope & Life-time
@@ -150,3 +148,58 @@ The following list shows the variable type, how much memory it takes to store th
     float                   4bytes              +/- 3.4e +/- 38 (~7 digits)
     double                  8bytes              +/- 1.7e +/- 308 (~15 digits)
     long double             8bytes              +/- 1.7e +/- 308 (~15 digits)
+
+***
+
+## Operators
+
+***
+
+## Conditional Statements
+
+***
+
+## Type Casting
+
+***
+
+## Array
+
+***
+
+## Pointers
+
+***
+
+## Functions
+
+***
+
+## Preprocessor Macros
+
+***
+
+## Main Function
+
+***
+
+## User-defined Data Types
+
+***
+
+## Inheritance
+
+***
+
+## Dynamic Memory Allocation
+
+***
+
+## Exception Handling
+
+***
+
+## Templates
+
+***
+
