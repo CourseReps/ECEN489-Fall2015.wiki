@@ -35,7 +35,12 @@ Although it was originally intended to be used with C/C++, LLVM's flexible infra
 Clang is a compiler front end for many C-Family ( C, C++, Objective-C and Objective-C++ ) languages, that uses LLVM as the back-end. It is designed to offer an alternative to GCC, and to reduce the memory footprint and increase compile time.
 
 ### LLVM Intermediate Representation
-The LLVM project includes an intermediate representation language. This is a language that source code is compiled to before being compiled to executable code. The use of an intermediate representation allows for more of a compiler to be re-used. This is at the heart of LLVM, because once source code is translated to the IR, it can be plugged in to the LLVM backend tools.
+The LLVM project includes an intermediate representation language. This is a language that source code is compiled to before being compiled to executable code. The use of an intermediate representation allows for more of a compiler to be re-used. This is at the heart of LLVM, because once source code is translated to the IR, it can be plugged in to the LLVM backend tools. 
 
 ### LLVM Backend
-LLVM includes a target-independent code generator to translate the LLVM IR into machine code.
+LLVM includes a target-independent code generator to translate the LLVM IR into machine code. This code generator supports many and most instruction set architectures. LLVM does optimization on the IR code, which means that it can apply these optimizations to code from any language (that is compiled to IR). In addition, LLVM provides link-time optimization, which is another level of optimization that applies to all languages that use LLVM. 
+
+The Ild (Integrated Linker) project attempts to create a platform independent linker for LLVM. Right now, LLVM and Clang depend on a third-party linker to do the final step of generating executable code from machine code. The Ild tries to remove this dependency.
+
+### LLDB (Debugger)
+The LLDB is a debugger that is built using many of the tools from the LLVM project. It is attempting to capture the principles of componentization and reusable components from LLVM and apply them to debuggers. It is still in early development, but LLDB can be used to debug programs written in C, Objective-C, C++ and Swift.
