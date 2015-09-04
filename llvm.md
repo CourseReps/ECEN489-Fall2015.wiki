@@ -44,3 +44,18 @@ The Ild (Integrated Linker) project attempts to create a platform independent li
 
 ### LLDB (Debugger)
 The LLDB is a debugger that is built using many of the tools from the LLVM project. It is attempting to capture the principles of componentization and reusable components from LLVM and apply them to debuggers. It is still in early development, but LLDB can be used to debug programs written in C, Objective-C, C++ and Swift.
+
+## Pros and Cons
+### Pros
+* Open source project with many collaborators and contributors
+* More flexible because of modular design
+* Novel optimization and performance improvements
+* Platform independence, language independence
+* Faster compile times
+* Better error reporting
+* Source code more accessible
+
+### Cons
+* Runtime Performance. LLVM is closing the gap in performance between themselves and established compilers (GCC, for example), but it is not quite there. In particular, GCC produced code outperforms LLVm produced code on x86/x86-64 architectures.
+* Not the standard
+* Though LLVM has features that other compilers do not, it also lacks some features that other compilers provide (support for OpenMP).
