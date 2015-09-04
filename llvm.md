@@ -1,6 +1,6 @@
 # LLVM (Low Level Virtual Machine)
 ### What is LLVM?
-The LLVM project is a collection of compiler tools and technology. It is an open-source project with many contributors and collaborators. 
+The LLVM project is a collection of compiler tools and technology. It is an open-source project with many contributors and collaborators. It is written in C/C++ and provides tools and components for optimization as well as other stages of compilation. The LLVM project was started in 2000 at the  University of Illinois at Urbana–Champaign, under the direction of Vikram Adve and Chris Lattner.
 
 
 ### Compilers
@@ -15,3 +15,5 @@ There are many issues with (non-LLVM) compilers that the LLVM project attempts t
 * Most compilers are platform dependent. This is understandable because they are inherently producing platform dependent output, so there are parts of the compiler that cannot be cross platform. However, LLVM allows for as much of the compiler to be cross-platform as possible.
 
 * Compilers do not share code. This creates a lot of duplicate work. LLVM provides components that can be re-used, and compilers that use them can share the benefits when these components are improved or updated.
+
+### What is LLVM? (revisited)
