@@ -33,3 +33,7 @@ There are many issues with (non-LLVM) compilers that the LLVM project attempts t
 Although it was originally intended to be used with C/C++, LLVM's flexible infrastructure has led to more widespread usage. LLVM currently supports compiling of Ada, C, C++, D, Delphi, Fortran, and Objective-C, using various front ends. 
 
 Clang is a compiler front end for many C-Family ( C, C++, Objective-C and Objective-C++ ) languages, that uses LLVM as the back-end. It is designed to offer an alternative to GCC, and to reduce the memory footprint and increase compile time.
+
+### LLVM Intermediate Representation
+The LLVM project includes an intermediate representation language. This is a language that source code is compiled to before being compiled to executable code. The use of an intermediate representation allows for more of a compiler to be re-used. 
+
