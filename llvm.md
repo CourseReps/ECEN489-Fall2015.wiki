@@ -29,3 +29,7 @@ There are many issues with (non-LLVM) compilers that the LLVM project attempts t
 * Secondary mission: Build compilers out of these components, specifically very fast and optimized compilers
 
 ## LLVM Components
+### Programming language support
+Although it was originally intended to be used with C/C++, LLVM's flexible infrastructure has led to more widespread usage. LLVM currently supports compiling of Ada, C, C++, D, Delphi, Fortran, and Objective-C, using various front ends. 
+
+Clang is a compiler front end for many C-Family ( C, C++, Objective-C and Objective-C++ ) languages. 
