@@ -32,6 +32,7 @@ Variables that are declared inside a function or block are local variables. They
 ### Global Variables
 Global variables are defined outside of all the functions, usually on top of the program. The global variables will hold their value throughout the life-time of your program.They can be accessed by any function. That is, a global variable is available for use throughout your entire program after its declaration. The lifetime of a global variable is throughout the execution of the program.
 
+[Go to Top](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#c)
 ***
 
 ## Storage Class
@@ -128,6 +129,7 @@ File2: support.cpp
     std::cout << "Count is " << count << std::endl;
     }
 
+[Go to Top](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#c)
 ***
 
 ## Standard Data Types
@@ -150,57 +152,71 @@ The following list shows the variable type, how much memory it takes to store th
     double                  8bytes              +/- 1.7e +/- 308 (~15 digits)
     long double             8bytes              +/- 1.7e +/- 308 (~15 digits)
 
+[Go to Top](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#c)
 ***
 
 ## Operators
 
+[Go to Top](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#c)
 ***
 
 ## Conditional Statements
 
+[Go to Top](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#c)
 ***
 
 ## Type Casting
 
+[Go to Top](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#c)
 ***
 
 ## Arrays
 
+[Go to Top](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#c)
 ***
 
 ## Pointers
 
+[Go to Top](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#c)
 ***
 
 ## Functions
 
+[Go to Top](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#c)
 ***
 
 ## Preprocessor Macros
 
+[Go to Top](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#c)
 ***
 
 ## Main Function
 
+[Go to Top](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#c)
 ***
 
 ## User-defined Data Types
 
+[Go to Top](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#c)
 ***
 
 ## Inheritance
 
+[Go to Top](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#c)
 ***
 
 ## Dynamic Memory Allocation
 
+[Go to Top](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#c)
 ***
 
 ## Exception Handling
 
+[Go to Top](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#c)
 ***
 
 ## Templates
 
+[Go to Top](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#c)
 ***
 
