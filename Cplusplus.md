@@ -784,6 +784,244 @@ Example
        return result; 
     }
 
+### Function Declarations
+A function declaration tells the compiler about a function name and how to call the function. The actual body of the function can be defined separately.
+
+    return_type function_name( parameter list );
+
+Example:
+
+    int max(int num1, int num2);
+    
+Or
+
+    int max(int, int);
+
+Function declaration is required when you define a function in one source file and you call that function in another file. In such case, you should declare the function at the top of the file calling the function.
+
+### Calling a Function
+While creating a C++ function, you give a definition of what the function has to do. To use a function, you will have to call or invoke that function.
+
+When a program calls a function, program control is transferred to the called function. A called function performs defined task and when its return statement is executed or when its function-ending closing brace is reached, it returns program control back to the main program.
+
+Example
+
+    // function declaration
+    int max(int num1, int num2);
+     
+    int main ()
+    {
+       // local variable declaration:
+       int a = 100;
+       int b = 200;
+       int ret;
+     
+       // calling a function to get max value.
+       ret = max(a, b);
+     
+       cout << "Max value is : " << ret << endl;
+     
+       return 0;
+    }
+     
+    // function returning the max between two numbers
+    int max(int num1, int num2) 
+    {
+       // local variable declaration
+       int result;
+     
+       if (num1 > num2)
+          result = num1;
+       else
+          result = num2;
+     
+       return result; 
+    }
+
+Output
+
+    Max value is : 200
+
+### Function Arguments
+If a function is to use arguments, it must declare variables that accept the values of the arguments. These variables are called the formal parameters of the function.
+
+The formal parameters behave like other local variables inside the function and are created upon entry into the function and destroyed upon exit.
+
+**Call by Value:** The call by value method of passing arguments to a function copies the actual value of an argument into the formal parameter of the function. In this case, changes made to the parameter inside the function have no effect on the argument.
+
+By default, C++ uses call by value to pass arguments. In general, this means that code within a function cannot alter the arguments used to call the function.
+
+    // function declaration
+    void swap(int x, int y);
+     
+    int main ()
+    {
+       // local variable declaration:
+       int a = 100;
+       int b = 200;
+     
+       cout << "Before swap, value of a :" << a << endl;
+       cout << "Before swap, value of b :" << b << endl;
+     
+       // calling a function to swap the values.
+       swap(a, b);
+     
+       cout << "After swap, value of a :" << a << endl;
+       cout << "After swap, value of b :" << b << endl;
+     
+       return 0;
+    }
+    
+    // function definition to swap the values.
+    void swap(int x, int y)
+    {
+       int temp;
+
+       temp = x; /* save the value of x */
+       x = y;    /* put y into x */
+       y = temp; /* put x into y */
+      
+       return;
+    }
+
+Output
+
+    Before swap, value of a :100
+    Before swap, value of b :200
+    After swap, value of a :100
+    After swap, value of b :200
+
+**Call by Pointer:** The call by pointer method of passing arguments to a function copies the address of an argument into the formal parameter. Inside the function, the address is used to access the actual argument used in the call. This means that changes made to the parameter affect the passed argument.
+
+To pass the value by pointer, argument pointers are passed to the functions just like any other value.
+
+    // function declaration
+    void swap(int *x, int *y);
+
+    int main ()
+    {
+       // local variable declaration:
+       int a = 100;
+       int b = 200;
+     
+       cout << "Before swap, value of a :" << a << endl;
+       cout << "Before swap, value of b :" << b << endl;
+
+       /* calling a function to swap the values.
+        * &a indicates pointer to a ie. address of variable a and 
+        * &b indicates pointer to b ie. address of variable b.
+        */
+       swap(&a, &b);
+
+       cout << "After swap, value of a :" << a << endl;
+       cout << "After swap, value of b :" << b << endl;
+     
+       return 0;
+    }
+    
+    // function definition to swap the values.
+    void swap(int *x, int *y)
+    {
+       int temp;
+       temp = *x; /* save the value at address x */
+       *x = *y; /* put y into x */
+       *y = temp; /* put x into y */
+      
+       return;
+    }
+
+Output
+
+    Before swap, value of a :100
+    Before swap, value of b :200
+    After swap, value of a :200
+    After swap, value of b :100
+
+### Call by Reference
+The call by reference method of passing arguments to a function copies the reference of an argument into the formal parameter. Inside the function, the reference is used to access the actual argument used in the call. This means that changes made to the parameter affect the passed argument.
+
+To pass the value by reference, argument reference is passed to the functions just like any other value.
+
+    // function declaration
+    void swap(int &x, int &y);
+
+    int main ()
+    {
+       // local variable declaration:
+       int a = 100;
+       int b = 200;
+     
+       cout << "Before swap, value of a :" << a << endl;
+       cout << "Before swap, value of b :" << b << endl;
+
+       /* calling a function to swap the values using variable reference.*/
+       swap(a, b);
+
+       cout << "After swap, value of a :" << a << endl;
+       cout << "After swap, value of b :" << b << endl;
+     
+       return 0;
+    }
+    
+    // function definition to swap the values.
+    void swap(int &x, int &y)
+    {
+       int temp;
+       temp = x; /* save the value at address x */
+       x = y;    /* put y into x */
+       y = temp; /* put x into y */
+      
+       return;
+    }
+
+Output
+
+    Before swap, value of a :100
+    Before swap, value of b :200
+    After swap, value of a :200
+    After swap, value of b :100
+
+### Function overloading
+You can have multiple definitions for the same function name in the same scope. The definition of the function must differ from each other by the types and/or the number of arguments in the argument list. You can not overload function declarations that differ only by return type.
+
+    // function declaration
+    void print(int i);
+    void print(double  f);
+    void print(char* c);
+
+    int main(void)
+    { 
+        // Call print to print integer
+        print(5);
+        // Call print to print float
+        print(500.263);
+        // Call print to print character
+        print("Hello C++");
+        
+        return 0;
+    }
+
+    // function definitions
+    void print(int i)
+    {
+        cout << "Printing int: " << i << endl;
+    }
+
+    void print(double  f)
+    {
+        cout << "Printing float: " << f << endl;
+    }
+
+    void print(char* c)
+    {
+        cout << "Printing character: " << c << endl;
+    }
+
+Output
+
+    Printing int: 5
+    Printing float: 500.263
+    Printing character: Hello C++
 
 [Go to Top](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#c)
 ***
