@@ -65,3 +65,4 @@ The LLDB is a debugger that is built using many of the tools from the LLVM proje
 * [LLVM Tutorial slides](http://llvm.org/pubs/2008-10-04-ACAT-LLVM-Intro.pdf)
 * [LLVM Code Generator] (http://llvm.org/docs/CodeGenerator.html)
 * [LLVM Optimization] (http://llvm.org/docs/Passes.html)
+* [LLVM Project Blog] (http://blog.llvm.org/)
