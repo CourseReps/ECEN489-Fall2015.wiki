@@ -501,10 +501,289 @@ To check for a null pointer you can use an if statement as follows:
     if(ptr)     // succeeds if p is not null
     if(!ptr)    // succeeds if p is null
 
+### Pointer Arithmetic
+To understand pointer arithmetic, let us consider that ptr is an integer pointer which points to the address 1000. Assuming 32-bit integers, let us perform the following arithmatic operation on the pointer: `ptr++`
+
+The ptr will point to the location 1004 because each time ptr is incremented, it will point to the next integer. This operation will move the pointer to next memory location without impacting actual value at the memory location. If ptr points to a character whose address is 1000, then above operation will point to the location 1001 because next character will be available at 1001.
+
+**Incrementing a Pointer:** We prefer using a pointer in our program instead of an array because the variable pointer can be incremented, unlike the array name which cannot be incremented because it is a constant pointer.
+
+    int main ()
+    {
+       int  var[MAX] = {10, 100, 200};
+       int  *ptr;
+
+       // let us have array address in pointer.
+       ptr = var;
+       for (int i = 0; i < MAX; i++)
+       {
+          cout << "Address of var[" << i << "] = ";
+          cout << ptr << endl;
+
+          cout << "Value of var[" << i << "] = ";
+          cout << *ptr << endl;
+
+          // point to the next location
+          ptr++;
+       }
+       return 0;
+    }
+
+Output
+
+    Address of var[0] = 0xbfa088b0
+    Value of var[0] = 10
+    Address of var[1] = 0xbfa088b4
+    Value of var[1] = 100
+    Address of var[2] = 0xbfa088b8
+    Value of var[2] = 200
+
+**Decrementing a Pointer:** The same considerations apply to decrementing a pointer, which decreases its value by the number of bytes of its data type.
+
+    int main ()
+    {
+       int  var[MAX] = {10, 100, 200};
+       int  *ptr;
+
+       // let us have address of the last element in pointer.
+       ptr = &var[MAX-1];
+       for (int i = MAX; i > 0; i--)
+       {
+          cout << "Address of var[" << i << "] = ";
+          cout << ptr << endl;
+
+          cout << "Value of var[" << i << "] = ";
+          cout << *ptr << endl;
+
+          // point to the previous location
+          ptr--;
+       }
+       return 0;
+    }
+
+Output
+
+    Address of var[3] = 0xbfdb70f8
+    Value of var[3] = 200
+    Address of var[2] = 0xbfdb70f4
+    Value of var[2] = 100
+    Address of var[1] = 0xbfdb70f0
+    Value of var[1] = 10
+
+**Pointer Comparison:** Pointers may be compared by using relational operators, such as ==, <, and >. If p1 and p2 point to variables that are related to each other, such as elements of the same array, then p1 and p2 can be meaningfully compared.
+
+    const int MAX = 3;
+
+    int main ()
+    {
+       int  var[MAX] = {10, 100, 200};
+       int  *ptr;
+
+       // let us have address of the first element in pointer.
+       ptr = var;
+       int i = 0;
+       while ( ptr <= &var[MAX - 1] )
+       {
+          cout << "Address of var[" << i << "] = ";
+          cout << ptr << endl;
+
+          cout << "Value of var[" << i << "] = ";
+          cout << *ptr << endl;
+
+          // point to the previous location
+          ptr++;
+          i++;
+       }
+       return 0;
+    }
+
+Output
+
+    Address of var[0] = 0xbfce42d0
+    Value of var[0] = 10
+    Address of var[1] = 0xbfce42d4
+    Value of var[1] = 100
+    Address of var[2] = 0xbfce42d8
+    Value of var[2] = 200
+
+### Passing pointers to functions in C++
+C++ allows you to pass a pointer to a function. To do so, simply declare the function parameter as a pointer type.
+
+    void getSeconds(unsigned long *par);
+
+    int main ()
+    {
+       unsigned long sec;
+
+
+       getSeconds( &sec );
+
+       // print the actual value
+       cout << "Number of seconds :" << sec << endl;
+
+       return 0;
+    }
+
+    void getSeconds(unsigned long *par)
+    {
+       // get the current number of seconds
+       *par = time( NULL );
+       return;
+    }
+
+Output
+
+    Number of seconds :1294450468
+
+The function which can accept a pointer, can also accept an array
+
+    double getAverage(int *arr, int size);
+     
+    int main ()
+    {
+       // an int array with 5 elements.
+       int balance[5] = {1000, 2, 3, 17, 50};
+       double avg;
+     
+       // pass pointer to the array as an argument.
+       avg = getAverage( balance, 5 ) ;
+     
+       // output the returned value 
+       cout << "Average value is: " << avg << endl; 
+        
+       return 0;
+    }
+
+    double getAverage(int *arr, int size)
+    {
+      int    i, sum = 0;       
+      double avg;          
+     
+      for (i = 0; i < size; ++i)
+      {
+        sum += arr[i];
+       }
+     
+      avg = double(sum) / size;
+     
+      return avg;
+    }
+
+Output
+
+    Average value is: 214.4
+
+### Return pointer from functions in C++
+C++ allows you to return a pointer from a function. To do so, you would have to declare a function returning a pointer.
+
+    int * myFunction()
+    {
+    .
+    .
+    .
+    }
+
+Second point to remember is that, it is not good idea to return the address of a local variable to outside of the function, so you would have to define the local variable as static variable.
+
+Now, consider the following function, which will generate 10 random numbers and return them using an array name which represents a pointer i.e., address of first array element.
+
+    // function to generate and retrun random numbers.
+    int * getRandom( )
+    {
+      static int  r[10];
+     
+      // set the seed
+      srand( (unsigned)time( NULL ) );
+      for (int i = 0; i < 10; ++i)
+      {
+        r[i] = rand();
+        cout << r[i] << endl;
+      }
+     
+      return r;
+    }
+     
+    // main function to call above defined function.
+    int main ()
+    {
+       // a pointer to an int.
+       int *p;
+     
+       p = getRandom();
+       for ( int i = 0; i < 10; i++ )
+       {
+           cout << "*(p + " << i << ") : ";
+           cout << *(p + i) << endl;
+       }
+     
+       return 0;
+    }
+
+Output
+
+    624723190
+    1468735695
+    807113585
+    976495677
+    613357504
+    1377296355
+    1530315259
+    1778906708
+    1820354158
+    667126415
+    *(p + 0) : 624723190
+    *(p + 1) : 1468735695
+    *(p + 2) : 807113585
+    *(p + 3) : 976495677
+    *(p + 4) : 613357504
+    *(p + 5) : 1377296355
+    *(p + 6) : 1530315259
+    *(p + 7) : 1778906708
+    *(p + 8) : 1820354158
+    *(p + 9) : 667126415
+
 [Go to Top](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#c)
 ***
 
 ## Functions
+A function is a group of statements that together perform a task. Every C++ program has at least one function, which is main().
+
+You can divide up your code into separate functions. How you divide up your code among different functions is up to you, but logically the division usually is so each function performs a specific task.
+
+A function declaration tells the compiler about a function's name, return type, and parameters. A function definition provides the actual body of the function.
+
+The C++ standard library provides numerous built-in functions that your program can call. For example, function strcat() to concatenate two strings, function memcpy() to copy one memory location to another location and many more functions.
+
+### Defining a Function
+
+    return_type function_name( parameter list )
+    {
+       body of the function
+    }
+
+A C++ function definition consists of a function header and a function body. Here are all the parts of a function:
+
+* Return Type: A function may return a value. The return_type is the data type of the value the function returns. Some functions perform the desired operations without returning a value. In this case, the return_type is the keyword void.
+* Function Name: This is the actual name of the function. The function name and the parameter list together constitute the function signature.
+* Parameters: A parameter is like a placeholder. When a function is invoked, you pass a value to the parameter. This value is referred to as actual parameter or argument. The parameter list refers to the type, order, and number of the parameters of a function. Parameters are optional; that is, a function may contain no parameters.
+* Function Body: The function body contains a collection of statements that define what the function does.
+
+Example
+
+    // function returning the max between two numbers
+    int max(int num1, int num2) 
+    {
+       // local variable declaration
+       int result;
+     
+       if (num1 > num2)
+          result = num1;
+       else
+          result = num2;
+     
+       return result; 
+    }
+
 
 [Go to Top](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#c)
 ***
