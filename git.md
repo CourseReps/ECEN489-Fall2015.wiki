@@ -62,7 +62,7 @@ __Checkingout__ means to get a snapshot of a file or a set of files in a specifi
 __Untracked__ basically means that Git sees a file you didn’t have in the previous snapshot (commit);  
 __Working directory__ is a single checkout of one version of the project. These files are pulled out of the compressed database in the .git directory and placed on disk for you to use or modify.	
 	
-__HEAD__ refers to a pointer pointing to the currently checked out commit. This HEAD pointer changes whenever you run a `git checkout -- ` command.     
+__HEAD__ refers to a pointer pointing to the currently checked out commit. The HEAD pointer changes whenever you run a `git checkout -- ` command.     
   
 ## Git Basics  
    
