@@ -6,16 +6,17 @@
 * [Operators](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#operators)
 * [Conditional Statements](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#conditional-statements)
 * [Type Casting](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#type-casting)
-* [Array](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#arrays)
+* [Arrays](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#arrays)
 * [Pointers](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#pointers)
 * [Functions](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#functions)
 * [Preprocessor Macros](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#preprocessor-macros)
 * [Main Function](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#main-function)
-* [User-defined Data Type](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#user-defined-data-type)
+* [User-defined Data Types](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#user-defined-data-types)
 * [Inheritance](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#inheritance)
 * [Dynamic Memory Allocation](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#dynamic-memory-allocation)
 * [Exception Handling](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#exception-handling)
 * [Templates](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#templates)
+
 ***
 
 ## Variable Scope & Life-time
@@ -163,7 +164,7 @@ The following list shows the variable type, how much memory it takes to store th
 
 ***
 
-## Array
+## Arrays
 
 ***
 
