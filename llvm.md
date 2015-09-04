@@ -5,7 +5,10 @@ The LLVM project is a collection of compiler tools and technology. It is an open
 
 ### Compilers
 A compiler is a program that take source code as an input and outputs compiled code. This compiled code could be a binary executable, or an intermediate low-level language. In essense, it is a translator that translates human-readable source code into something more understandable to the computer. 
+
+
 ![](http://www.labouseur.com/courses/compilers/compilers/alan/images/CompilerPhases.png)
+
 
 ### Issues with compilers (reasons for LLVM)
 There are many issues with (non-LLVM) compilers that the LLVM project attempts to solve:
