@@ -1,8 +1,8 @@
 # C++
 
-* [Variable Scope & Life-time](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#variable-scope)
+* [Variable Scope & Life-time](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#variable-scope--life-time)
 * [Storage Class](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#storage-class)
-* Standard Data Types
+* [Standard Data Types](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#standard-data-types)
 * Qualifiers
 * Operators
 * Conditional Statements
@@ -32,6 +32,8 @@ Variables that are declared inside a function or block are local variables. They
 
 ### Global Variables
 Global variables are defined outside of all the functions, usually on top of the program. The global variables will hold their value throughout the life-time of your program.They can be accessed by any function. That is, a global variable is available for use throughout your entire program after its declaration. The lifetime of a global variable is throughout the execution of the program.
+
+***
 
 ## Storage Class
 A storage class defines scope (visibility) and life-time of variables and functions within a Program. These specifiers precede the type that they modify.
@@ -127,3 +129,24 @@ File2: support.cpp
     std::cout << "Count is " << count << std::endl;
     }
 
+***
+
+## Standard Data Types
+The following list shows the variable type, how much memory it takes to store the value in memory, and what is maximum and minimum value which can be stored in such type of variables.
+
+    Type                    Bit Width           Typical Range
+    char                    1byte               -127 to 127 or 0 to 255
+    unsigned char           1byte               0 to 255
+    signed char             1byte               -127 to 127
+    int                     4bytes              2147483648 to 2147483647
+    unsigned int            4bytes              0 to 4294967295
+    signed int              4bytes              -2147483648 to 2147483647
+    short int               2bytes              -32768 to 32767
+    unsigned short int      2bytes              0 to 65,535
+    signed short int        2bytes              -32768 to 32767
+    long int                4bytes              2,147,483,647 to 2,147,483,647
+    signed long int         4bytes              same as long int
+    unsigned long int       4bytes              0 to 4,294,967,295
+    float                   4bytes              +/- 3.4e +/- 38 (~7 digits)
+    double                  8bytes              +/- 1.7e +/- 308 (~15 digits)
+    long double             8bytes              +/- 1.7e +/- 308 (~15 digits)
