@@ -35,5 +35,7 @@ Although it was originally intended to be used with C/C++, LLVM's flexible infra
 Clang is a compiler front end for many C-Family ( C, C++, Objective-C and Objective-C++ ) languages, that uses LLVM as the back-end. It is designed to offer an alternative to GCC, and to reduce the memory footprint and increase compile time.
 
 ### LLVM Intermediate Representation
-The LLVM project includes an intermediate representation language. This is a language that source code is compiled to before being compiled to executable code. The use of an intermediate representation allows for more of a compiler to be re-used. 
+The LLVM project includes an intermediate representation language. This is a language that source code is compiled to before being compiled to executable code. The use of an intermediate representation allows for more of a compiler to be re-used. This is at the heart of LLVM, because once source code is translated to the IR, it can be plugged in to the LLVM backend tools.
 
+### LLVM Backend
+LLVM includes a target-independent code generator to translate the LLVM IR into machine code.
