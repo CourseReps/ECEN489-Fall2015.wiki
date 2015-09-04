@@ -393,10 +393,113 @@ If you omit the size of the array, an array just big enough to hold the initiali
 
     double balance[] = {1000.0, 2.0, 3.4, 17.0, 50.0};
 
+
+
 [Go to Top](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#c)
 ***
 
 ## Pointers
+Every variable is a memory location and every memory location has its address defined which can be accessed using ampersand (&) operator which denotes an address in memory.
+
+Code to print address of a variable
+
+    int  var1;
+    char var2[10];
+    
+    cout << "Address of var1 variable: ";
+    cout << &var1 << endl;
+    
+    cout << "Address of var2 variable: ";
+    cout << &var2 << endl;
+
+Output
+
+    Address of var1 variable: 0xbfebd5c0
+    Address of var2 variable: 0xbfebd5b6
+
+### What are Pointers
+A pointer is a variable whose value is the address of another variable. Like any variable or constant, you must declare a pointer before you can work with it. The general form of a pointer variable declaration is: `type *var-name;`
+
+    int    *ip;    // pointer to an integer
+    double *dp;    // pointer to a double
+    float  *fp;    // pointer to a float
+    char   *ch     // pointer to character
+
+The actual data type of the value of all pointers, whether integer, float, character, or otherwise, is the same, a long hexadecimal number that represents a memory address. The only difference between pointers of different data types is the data type of the variable or constant that the pointer points to.
+
+### Using Pointers
+There are few important operations, which we will do with the pointers very frequently.
+
+* we define a pointer variables
+* assign the address of a variable to a pointer
+* finally access the value at the address available in the pointer variable. This is done by using unary operator * that returns the value of the variable located at the address specified by its operand.
+
+Sample code
+
+    int  var = 20;   // actual variable declaration.
+    int  *ip;        // pointer variable 
+    
+    ip = &var;       // store address of var in pointer variable
+    
+    cout << "Value of var variable: ";
+    cout << var << endl;
+    
+    // print the address stored in ip pointer variable
+    cout << "Address stored in ip variable: ";
+    cout << ip << endl;
+    
+    // access the value at the address available in pointer
+    cout << "Value of *ip variable: ";
+    cout << *ip << endl;
+
+Output
+
+    Value of var variable: 20
+    Address stored in ip variable: 0xbfc601ac
+    Value of *ip variable: 20
+
+
+### Void Pointers
+The void pointer is a special type of pointer that can be pointed at objects of any data type! A void pointer is declared like a normal pointer, using the `void` keyword as the pointer’s type: `void *vp;`
+
+void pointer initialization
+
+    int nValue;
+    float fValue;
+    
+    struct Something
+    {
+        int n;
+        float f;
+    };
+    
+    Something sValue;
+    
+    void *ptr;
+    ptr = &nValue; // valid
+    ptr = &fValue; // valid
+    ptr = &sValue; // valid
+
+However, because the void pointer does not know what type of object it is pointing to, it cannot be dereferenced directly. Rather, the void pointer must first be explicitly cast to another pointer type before it is dereferenced (access a value to which a pointer points).
+
+    int value = 5;
+    void *ptr = &value;
+    
+    // cannot dereference ptr because it is a void pointer
+    
+    int *intPtr = (int*)ptr; // cast from void* to int*
+    
+    cout << *intPtr << endl; // can dereference intPtr
+
+In general, it is a good idea to avoid using void pointers unless absolutely necessary, as they effectively allow you to avoid type checking. This allows you to inadvertently do things that make no sense, and the compiler won’t complain about it.
+
+### NULL Pointer
+It is always a good practice to assign the pointer NULL to a pointer variable in case you do not have exact address to be assigned. This is done at the time of variable declaration. A pointer that is assigned NULL is called a null pointer. The NULL pointer is a constant with a value of zero defined in several standard libraries, including iostream. `int  *ptr = NULL;`
+
+To check for a null pointer you can use an if statement as follows:
+
+    if(ptr)     // succeeds if p is not null
+    if(!ptr)    // succeeds if p is null
 
 [Go to Top](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#c)
 ***
