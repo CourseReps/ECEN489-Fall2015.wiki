@@ -32,4 +32,4 @@ There are many issues with (non-LLVM) compilers that the LLVM project attempts t
 ### Programming language support
 Although it was originally intended to be used with C/C++, LLVM's flexible infrastructure has led to more widespread usage. LLVM currently supports compiling of Ada, C, C++, D, Delphi, Fortran, and Objective-C, using various front ends. 
 
-Clang is a compiler front end for many C-Family ( C, C++, Objective-C and Objective-C++ ) languages. 
+Clang is a compiler front end for many C-Family ( C, C++, Objective-C and Objective-C++ ) languages, that uses LLVM as the back-end. It is designed to offer an alternative to GCC, and to reduce the memory footprint and increase compile time.
