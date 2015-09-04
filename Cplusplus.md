@@ -10,7 +10,6 @@
 * [Pointers](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#pointers)
 * [Functions](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#functions)
 * [Preprocessor Macros](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#preprocessor-macros)
-* [Main Function](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#main-function)
 * [User-defined Data Types](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#user-defined-data-types)
 * [Inheritance](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#inheritance)
 * [Dynamic Memory Allocation](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#dynamic-memory-allocation)
@@ -937,8 +936,7 @@ Output
     After swap, value of a :200
     After swap, value of b :100
 
-### Call by Reference
-The call by reference method of passing arguments to a function copies the reference of an argument into the formal parameter. Inside the function, the reference is used to access the actual argument used in the call. This means that changes made to the parameter affect the passed argument.
+**Call by Reference:** The call by reference method of passing arguments to a function copies the reference of an argument into the formal parameter. Inside the function, the reference is used to access the actual argument used in the call. This means that changes made to the parameter affect the passed argument.
 
 To pass the value by reference, argument reference is passed to the functions just like any other value.
 
@@ -1027,16 +1025,271 @@ Output
 ***
 
 ## Preprocessor Macros
+The preprocessors are the directives, which give instruction to the compiler to preprocess the information before actual compilation starts.
 
-[Go to Top](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#c)
-***
+All preprocessor directives begin with #, and only white-space characters may appear before a preprocessor directive on a line. Preprocessor directives are not C++ statements, so they do not end in a semicolon (;).
 
-## Main Function
+You already have seen a #include directive in all the examples. This macro is used to include a header file into the source file.
+
+There are number of preprocessor directives supported by C++ like #include, #define, #if, #else, #line, etc.
+
+## \#define Preprocessor
+The #define preprocessor directive creates symbolic constants. The symbolic constant is called a macro and the general form of the directive is:
+
+    #define macro-name replacement-text
+
+Example
+
+    #define PI 3.14159
+
+    int main ()
+    {
+     
+        cout << "Value of PI :" << PI << endl; 
+
+        return 0;
+    }
+
+### Function-Like Macros
+
+    #define MIN(a,b) (((a)<(b)) ? a : b)
+
+    int main ()
+    {
+       int i, j;
+       i = 100;
+       j = 30;
+       cout <<"The minimum is " << MIN(i, j) << endl;
+
+        return 0;
+    }
+
+Output
+
+    The minimum is 30
+
+### Conditional Compilation
+
+    #ifndef NULL
+        #define NULL 0
+    #endif
 
 [Go to Top](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#c)
 ***
 
 ## User-defined Data Types
+
+### Structures
+C/C++ allow you to define variables that combine several data items of the same kind but structure is another user defined data type which allows you to combine data items of different kinds.
+
+Structures are used to represent a record, suppose you want to keep track of your books in a library. You might want to track the following attributes about each book:
+
+* Title
+* Author
+* Subject
+* Book ID
+
+**Defining a structure**
+
+    struct [structure tag]
+    {
+       member definition;
+       member definition;
+       ...
+       member definition;
+    } [one or more structure variables]; 
+
+Example
+
+    struct Books
+    {
+       char  title[50];
+       char  author[50];
+       char  subject[100];
+       int   book_id;
+    }book;  
+
+**Accessing Structure Members**
+
+To access any member of a structure, we use the **member access operator (.)**. The member access operator is coded as a period between the structure variable name and the structure member that we wish to access. You would use struct keyword to define variables of structure type.
+
+    struct Books
+    {
+       char  title[50];
+       char  author[50];
+       char  subject[100];
+       int   book_id;
+    };
+     
+    int main( )
+    {
+       struct Books Book1;        // Declare Book1 of type Book
+       struct Books Book2;        // Declare Book2 of type Book
+     
+       // book 1 specification
+       strcpy( Book1.title, "Learn C++ Programming");
+       strcpy( Book1.author, "Chand Miyan"); 
+       strcpy( Book1.subject, "C++ Programming");
+       Book1.book_id = 6495407;
+
+       // book 2 specification
+       strcpy( Book2.title, "Telecom Billing");
+       strcpy( Book2.author, "Yakit Singha");
+       strcpy( Book2.subject, "Telecom");
+       Book2.book_id = 6495700;
+     
+       // Print Book1 info
+       cout << "Book 1 title : " << Book1.title <<endl;
+       cout << "Book 1 author : " << Book1.author <<endl;
+       cout << "Book 1 subject : " << Book1.subject <<endl;
+       cout << "Book 1 id : " << Book1.book_id <<endl;
+
+       // Print Book2 info
+       cout << "Book 2 title : " << Book2.title <<endl;
+       cout << "Book 2 author : " << Book2.author <<endl;
+       cout << "Book 2 subject : " << Book2.subject <<endl;
+       cout << "Book 2 id : " << Book2.book_id <<endl;
+
+       return 0;
+    }
+
+Output
+
+    Book 1 title : Learn C++ Programming
+    Book 1 author : Chand Miyan
+    Book 1 subject : C++ Programming
+    Book 1 id : 6495407
+    Book 2 title : Telecom Billing
+    Book 2 author : Yakit Singha
+    Book 2 subject : Telecom
+    Book 2 id : 6495700
+
+### Structures as Function Arguments
+You can pass a structure as a function argument in very similar way as you pass any other variable or pointer. You would access structure variables in the similar way as you have accessed in the above example:
+
+    void printBook( struct Books book );
+
+    struct Books
+    {
+       char  title[50];
+       char  author[50];
+       char  subject[100];
+       int   book_id;
+    };
+     
+    int main( )
+    {
+       struct Books Book1;        // Declare Book1 of type Book
+       struct Books Book2;        // Declare Book2 of type Book
+     
+       // book 1 specification
+       strcpy( Book1.title, "Learn C++ Programming");
+       strcpy( Book1.author, "Chand Miyan"); 
+       strcpy( Book1.subject, "C++ Programming");
+       Book1.book_id = 6495407;
+
+       // book 2 specification
+       strcpy( Book2.title, "Telecom Billing");
+       strcpy( Book2.author, "Yakit Singha");
+       strcpy( Book2.subject, "Telecom");
+       Book2.book_id = 6495700;
+     
+       // Print Book1 info
+       printBook( Book1 );
+
+       // Print Book2 info
+       printBook( Book2 );
+
+       return 0;
+    }
+    void printBook( struct Books book )
+    {
+       cout << "Book title : " << book.title <<endl;
+       cout << "Book author : " << book.author <<endl;
+       cout << "Book subject : " << book.subject <<endl;
+       cout << "Book id : " << book.book_id <<endl;
+    }
+
+Output
+
+Book title : Learn C++ Programming
+Book author : Chand Miyan
+Book subject : C++ Programming
+Book id : 6495407
+Book title : Telecom Billing
+Book author : Yakit Singha
+Book subject : Telecom
+Book id : 6495700
+
+### Pointers to Structures
+You can define pointers to structures in very similar way as you define pointer to any other variable as follows:
+
+    struct Books *struct_pointer;
+
+Now, you can store the address of a structure variable in the above defined pointer variable.
+
+    struct_pointer = &Book1;
+
+To access the members of a structure using a pointer to that structure, you must use the **->** operator as follows:
+
+    struct_pointer->title;
+
+Example
+
+    void printBook( struct Books *book );
+
+    struct Books
+    {
+       char  title[50];
+       char  author[50];
+       char  subject[100];
+       int   book_id;
+    };
+     
+    int main( )
+    {
+       struct Books Book1;        // Declare Book1 of type Book
+       struct Books Book2;        // Declare Book2 of type Book
+     
+       // Book 1 specification
+       strcpy( Book1.title, "Learn C++ Programming");
+       strcpy( Book1.author, "Chand Miyan"); 
+       strcpy( Book1.subject, "C++ Programming");
+       Book1.book_id = 6495407;
+
+       // Book 2 specification
+       strcpy( Book2.title, "Telecom Billing");
+       strcpy( Book2.author, "Yakit Singha");
+       strcpy( Book2.subject, "Telecom");
+       Book2.book_id = 6495700;
+     
+       // Print Book1 info, passing address of structure
+       printBook( &Book1 );
+
+       // Print Book1 info, passing address of structure
+       printBook( &Book2 );
+
+       return 0;
+    }
+    // This function accept pointer to structure as parameter.
+    void printBook( struct Books *book )
+    {
+       cout << "Book title : " << book->title <<endl;
+       cout << "Book author : " << book->author <<endl;
+       cout << "Book subject : " << book->subject <<endl;
+       cout << "Book id : " << book->book_id <<endl;
+    }
+
+Output
+
+    Book title : Learn C++ Programming
+    Book author : Chand Miyan
+    Book subject : C++ Programming
+    Book id : 6495407
+    Book title : Telecom Billing
+    Book author : Yakit Singha
+    Book subject : Telecom
+    Book id : 6495700
 
 [Go to Top](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#c)
 ***
