@@ -11,20 +11,20 @@ Using Git on the command-line will allow you to work with several files simultan
 ## Creating a Repository
 The first thing you will likely want to do upon creating a GitHub account is to create a repository. To do this, simply go to your "Repositories" sidebar on the right, and click "+ New repository":
 
-![Repo sidebar](https://github.com/TravisTag/testwiki/blob/master/images/NewRepository.jpg?raw=true)
+![Repo sidebar](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/travistag/images/NewRepo.jpg?raw=true)
 
 This will take you to a page where you can name the repository, and choose some preliminary options, such as Public/Private, or automatically adding a README.md file.
 
-_Create New Repository Picture_
+![New repository](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/travistag/images/NewRepo2.jpg?raw=true)
 
 ## Creating/Editing Files
 After creating a repository, you will probably want to commit some code. One way to do this is to use the "HTTPS clone URL" provided on the right side of the window to commit your code from the command line.
 
-_HTTPS clone URL_
+![Clone URL](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/travistag/images/HTTPScloneURL.jpg?raw=true)
 
 You can also create and edit files within the browser window. To create a new file, simply click the blue **+** icon next to the repository name.
 
-_+ icon for creating file_
+![Plus icon](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/travistag/images/plusicon.jpg?raw=true)
 
 Editing a file within the browser can be done by simply clicking on the name of the file from the repository window, and then clicking the pencil icon at the top right of the file preview.
 
@@ -38,14 +38,14 @@ For a good overview, check out the [Markdown Basics](https://help.github.com/art
 ## GitHub Repository Toolbar
 When inside of a repository on GitHub, you will see the repository toolbar on the right side of the page. This contains many useful tools in a repository. The toolbar looks like this:
 
-_picture of that_
+![Toolbar](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/travistag/images/Toolbar.jpg?raw=true)
 
 From the top down, these icons are:
 
 ### Code
 The Code icon will take you to the main code page where you can view the contents of a repository. Aside from viewing the code in the current branch, you can view past commits and other data on the repository by using the bar above the code:
 
-_pic of that bar_
+![Code bar](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/travistag/images/commits_bar.jpg?raw=true)
 
 ### Issues
 Issues can be created and viewed using the Issues icon. Issues in GitHub are a way to track bugs request changes, or just communicate within a team working on a specific project.
@@ -72,12 +72,12 @@ Finally, the settings page allows you to change many of the repository settings 
 One of the key features of GitHub is the ability to discover and contribute to open-source projects, all without leaving GitHub itself. Using the search bar at the top, you can search for general terms and browse related public repositories. For example, a search for "artificial intelligence" resulted in the Open Cognition project. Their aim is to create a framework for Artificial General Intelligence.
 
 ## Social features
-GitHub provides a profile page where you can add a picture and choose to follow other users. The profile page also shows your GitHub contribution statistics.
+GitHub provides a profile page where you can add a picture and some general info. Using this profile, you can "follow" and "be followed" by other users, which allows you to see each other's activity. The profile page also shows your GitHub contribution statistics.
 
 ### GitHub Pages
 Along with the profile page, each GitHub account comes with a free hosted website which can be generatued by creating a repository named USERNAME.github.io , and accessed by navigating to USERNAME.github.io in a browser.
 
-You can choose to add your own HTML files to this repository, use [Jekyll](http://jekyllrb.com/)to generate the HTML, or use the GitHub automatic page generator. The GitHub automatic page generator is located under the settings for your USERNAME.github.io repository, and uses Markdown.
+You can choose to add your own HTML files to this repository, use [Jekyll](http://jekyllrb.com/) to generate the HTML, or use the GitHub automatic page generator. The GitHub automatic page generator is located under the settings for your USERNAME.github.io repository, and uses Markdown.
 
 ## Activity
 
@@ -95,7 +95,7 @@ Code:
     std::cout<<"Hello, world!\n"
     }
 
-* Commit the new file directly to the master branch
+* Commit the new file by merging directly to the master branch
 * Edit the file again, and add some comments
 * This time, create a new branch and pull request instead of merging directly with master
 * View your open pull requests by clicking the Pull Request icon in the repository toolbar
