@@ -22,4 +22,6 @@ There are many issues with (non-LLVM) compilers that the LLVM project attempts t
 
 ### What is LLVM? (revisited)
 * Primary Mission is to build a set of modular compiler components:
-**Reduces the time & cost to construct a particular compiler
+     * Reduces the time & cost to construct a particular compiler
+     * Components are shared across different compilers
+     * Allows choice of the right component for the jober
