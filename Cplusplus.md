@@ -252,15 +252,146 @@ An operator is a symbol that tells the compiler to perform specific mathematical
 
 ## Conditional Statements
 
+### if statement
+An if statement consists of a boolean expression followed by one or more statements.
+
+    if(boolean_expression)
+    {
+    // statement(s) will execute if the boolean expression is true
+    }
+
+### if...else statement
+An if statement can be followed by an optional else statement, which executes when the boolean expression is false.
+
+    if(boolean_expression)
+    {
+    // statement(s) will execute if the boolean expression is true
+    }
+    else
+    {
+    // statement(s) will execute if the boolean expression is false
+    }
+
+### if...else if statements
+You can use if another an else statement(s).
+
+    if( boolean_expression 1)
+    {
+        // Executes when the boolean expression 1 is true
+    }
+    else if(boolean_expression 2)
+    {
+        // Executes when the boolean expression 2 is true
+    }
+    else
+    {
+        // Executes when none of the expressions are true
+    }
+
+### switch statement
+A switch statement allows a variable to be tested for equality against a list of values.
+
+    switch(expression)
+    {
+        case constant-expression  :
+                statement(s);
+                break; //optional
+        case constant-expression  :
+                statement(s);
+                break; //optional
+    
+        // you can have any number of case statements.
+        default : //Optional
+                statement(s);
+    }
+
+### Nested if statements
+You can use one if or else if statement inside another if or else if statement(s).
+
+    if( boolean_expression 1)
+    {
+        // Executes when the boolean expression 1 is true
+        if(boolean_expression 2)
+        {
+            // Executes when the boolean expression 2 is true
+        }
+    }
+
+### Nested switch statements
+You can use one swicth statement inside another switch statement(s).
+
+    switch(ch1)
+    {
+    case 'A': 
+        cout << "This A is part of outer switch";
+        switch(ch2)
+        {
+            case 'A':
+                cout << "This A is part of inner switch";
+                break;
+            case 'B': // ...
+        }
+        break;
+    case 'B': // ...
+    }
+
+### while statement
+
+    while(condition)
+    {
+        statement(s);
+    }
+
+### do...while statement
+
+    do
+    {
+        statement(s);
+    }while( condition );
+
+### for statement
+
+    for ( init; condition; increment )
+    {
+        statement(s);
+    }
+
+### break statement
+When the break statement is encountered inside a loop, the loop is immediately terminated and program control resumes at the next statement following the loop. It can be used to terminate a case in the switch statement. If you are using nested loops (i.e., one loop inside another loop), the break statement will stop the execution of the innermost loop and start executing the next line of code after the block.
+
+### continue statement
+The continue statement works somewhat like the break statement. Instead of forcing termination, however, continue forces the next iteration of the loop to take place, skipping any code in between.
+
+For the for loop, continue causes the conditional test and increment portions of the loop to execute. For the while and do...while loops, program control passes to the conditional tests.
+
 [Go to Top](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#c)
 ***
 
 ## Type Casting
 
+\<To be updated\>
+
 [Go to Top](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#c)
 ***
 
 ## Arrays
+C++ provides a data structure, the array, which stores a fixed-size sequential collection of elements of the same type. An array is used to store a collection of data, but it is often more useful to think of an array as a collection of variables of the same type. Instead of declaring individual variables, such as number0, number1, ..., and number99, you declare one array variable such as numbers and use numbers[0], numbers[1], and ..., numbers[99] to represent individual variables. A specific element in an array is accessed by an index.
+
+All arrays consist of contiguous memory locations. The lowest address corresponds to the first element and the highest address to the last element.
+
+### Declaring Arrays
+
+    type arrayName [ arraySize ];
+
+This is called a single-dimension array. The arraySize must be an integer constant greater than zero and type can be any valid C++ data type.
+
+### Initializing Arrays
+
+    double balance[5] = {1000.0, 2.0, 3.4, 17.0, 50.0};
+
+If you omit the size of the array, an array just big enough to hold the initialization is created. Therefore, if you write:
+
+    double balance[] = {1000.0, 2.0, 3.4, 17.0, 50.0};
 
 [Go to Top](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#c)
 ***
