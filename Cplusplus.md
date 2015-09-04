@@ -1,6 +1,6 @@
 # C++
 
-* Variable Scope
+* [Variable Scope & Life-time](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#variable-scope)
 * [Storage Class](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#storage-class)
 * Standard Data Types
 * Qualifiers
@@ -19,6 +19,19 @@
 * Templates
 
 ***
+
+## Variable Scope & Life-time
+A scope is a region of the program and broadly speaking there are three places, where variables can be declared:
+* Inside a function or a block which is called local variables,
+* In the definition of function parameters which is called formal parameters.
+* Outside of all functions which is called global variables.
+
+Similarly, lifetime is the time duration where an object/variable is in a valid state.
+###Local Variables
+Variables that are declared inside a function or block are local variables. They can be used only by statements that are inside that function or block of code. Local variables are not known to functions outside their own. The lifetime of a local variable is only during the execution of function where the variable is declared.
+
+### Global Variables
+Global variables are defined outside of all the functions, usually on top of the program. The global variables will hold their value throughout the life-time of your program.They can be accessed by any function. That is, a global variable is available for use throughout your entire program after its declaration. The lifetime of a global variable is throughout the execution of the program.
 
 ## Storage Class
 A storage class defines scope (visibility) and life-time of variables and functions within a Program. These specifiers precede the type that they modify.
@@ -114,4 +127,3 @@ File2: support.cpp
     std::cout << "Count is " << count << std::endl;
     }
 
-### `mutable`
