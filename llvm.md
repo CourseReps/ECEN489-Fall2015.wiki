@@ -59,3 +59,8 @@ The LLDB is a debugger that is built using many of the tools from the LLVM proje
 * Runtime Performance. LLVM is closing the gap in performance between themselves and established compilers (GCC, for example), but it is not quite there. In particular, GCC produced code outperforms LLVm produced code on x86/x86-64 architectures.
 * Not the standard
 * Though LLVM has features that other compilers do not, it also lacks some features that other compilers provide (support for OpenMP).
+
+## References
+[LLVM Tutorial slides](http://llvm.org/pubs/2008-10-04-ACAT-LLVM-Intro.pdf)
+[LLVM Code Generator] (http://llvm.org/docs/CodeGenerator.html)
+[LLVM Optimization] (http://llvm.org/docs/Passes.html)
