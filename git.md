@@ -22,7 +22,9 @@ Git is a fast and scalable distributed revision Control System. Developed in 200
 	
 ## Git Storage  
   
-old VCS's store the differences or patches between different versions of files and when recalled, they *recreate* how the old file looks like from the differences whereas Git takes snapshots for each version. Every time you save the state of your project by committing, Git basically takes a picture of what all your files look like at that moment and stores a reference to that snapshot. Git thinks about its data more like a stream of snapshots.  
+old VCS's store the differences or patches between different versions of files and when recalled, they *recreate* how the old file looks like from the differences whereas Git takes snapshots for each version. Every time you save the state of your project by committing, Git basically takes a picture of what all your files look like at that moment and stores a reference to that snapshot. Git thinks about its data more like a stream of snapshots. Git identifies these snapshots (or commits) using a SHA-1 hash that looks something like this	
+	
+	bd15c0b4349b9fa50a4ad8fb3c5bbcbf73abcffe
   
 In Git (As in any VCS), you can lose or mess up changes you haven’t committed yet; but after you commit a snapshot into Git, it is very difficult to lose, especially if you regularly push your database to another repository.  
     
@@ -58,10 +60,9 @@ __Commit__ : To save changes in the local repository
 
 __Checkingout__ means to get a snapshot of a file or a set of files in a specific version to your working directory.  
 __Untracked__ basically means that Git sees a file you didn’t have in the previous snapshot (commit);  
-__Working directory__ is a single checkout of one version of the project. These files are pulled out of the compressed database in the .git directory and placed on disk for you to use or modify.  
-  
-## Git Basic Commands   
-   
+__Working directory__ is a single checkout of one version of the project. These files are pulled out of the compressed database in the .git directory and placed on disk for you to use or modify.	
+	
+__HEAD__ refers to a pointer pointing to the currently checked out commit. This HEAD pointer changes whenever you run a `git checkout -- ` command.     
   
 ## Git Basics  
    
@@ -123,9 +124,66 @@ To remove a remote added to your local repository, run
 	
 	git remote rm [shortname]	
   
-####  Pulling and Pushing to Remotes  
-  
-####  Branching 
+####  Pulling and Pushing to Remotes  	
+	
+After connecting a remote to your local repository, pull and push are used to sync your local repository and remote repository together.   	
+	
+Lets say, you have cloned a repository from github.com. After the initial clone, the commit history at your local computer and at the server(github.com) looks like
+  ![](https://git-scm.com/book/en/v2/book/03-git-branching/images/remote-branches-1.png)	
+		
+If you do some work on your local master branch, and, in the meantime, someone else pushes to github.com and updates its master branch, then your commit histories move forward differently. 
+![](https://git-scm.com/book/en/v2/book/03-git-branching/images/remote-branches-2.png)	
+	
+
+To synchronize your work, you run a `git fetch origin` command. This command looks up which server “origin” is (in this case, it’s github.com), and updates your origin/master pointer in your local repository to its new, more up-to-date position. (Note: Fetching doesn't merge the data)
+
+![](https://git-scm.com/book/en/v2/book/03-git-branching/images/remote-branches-3.png)		
+	
+Now, if you run `git merge origin master` , it gets the latest changes (i.e., changes between the commit pointed by the origin/master pointer before fetching and the commit pointed by master pointer at github.com) and tries to merge with the current commit.	
+	
+`git push [remote URL shortname] [branch at remote]` mirrors the latest commit at the local repository to the  branch specified at the remote repository.     
+    
+`git pull [remote URL shortname] [branch at remote]` gets the latest changes and tries to merge them to the local repository. 
+
+####  Branching 	
+	
+Another important feature of git is Branching. Branching is essentially creating a separate line of development that can eventually be merged back into master branch. This should be used for adding new features or files to an existing repository.
+
+To see available branches type
+
+>git branch
+
+To create a new branch type 
+
+>git branch newBranchName
+
+To delete a branch (after merging) type 
+
+>git brach -d branchToDelete
+
+Once a branch is created, in order to work on that branch you must check it out. The following command essentially allows you to switch between existing branches. 
+
+>git checkout existingBranchName
+
+Once on a new branch, this is a common workflow 
+ 
+Do your editing
+
+>git add file
+
+>git commit -m "my commit"
+
+Move back to main branch
+
+>git checkout master 
+
+And then merge
+
+>git merge existingBranchName
+
+>git branch -d existingBranchName
+
+
 
 ## References 	
 [Setting Git for the first time](http://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup)	
