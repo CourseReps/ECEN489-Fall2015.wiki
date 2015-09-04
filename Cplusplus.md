@@ -1,7 +1,7 @@
 # C++
 
 * Variable Scope
-* [Storage Class](https://github.com/CourseReps/ECEN489-Fall2015/wiki/C--#storage-class)
+* [Storage Class](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus#storage-class)
 * Standard Data Types
 * Qualifiers
 * Operators
