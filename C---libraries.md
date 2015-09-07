@@ -34,7 +34,7 @@ A noteworthy feature of the C++ Standard Library is that it not only specifies t
 2. **exception**: This header defines the base class for all exceptions thrown by the elements of the standard library: exception, along with several types and utilities to assist handling exceptions. <http://www.cplusplus.com/reference/exception/>  
 3. **string**: This header introduces string types, character traits and a set of converting functions. <http://www.cplusplus.com/reference/string/>  
 
-[My Unicorn](http://www.cplusplus.com/img/iostream.gif).  
+
 4. ios:
 iostream:
 istream:
