@@ -66,7 +66,7 @@ accumulate, inner_product, partial_sum, and adjacent_difference. <http://www.cpl
 **Iterator, Algorithm and General Subprogram:**  
 1. **algorithm**: The header <algorithm> defines a collection of functions especially designed to be used on ranges of elements. <http://www.cplusplus.com/reference/algorithm/>  
 2. **functional**: Function objects are objects specifically designed to be used with a syntax similar to that of functions. In C++, this is achieved by defining member function operator() in their class. <http://www.cplusplus.com/reference/functional/>  
-3. **iterator**: An iterator is any object that, pointing to some element in a range of elements (such as an array or a container), . <http://www.cplusplus.com/reference/iterator/>  
+3. **iterator**: An iterator is any object that, pointing to some element in a range of elements (such as an array or a container). <http://www.cplusplus.com/reference/iterator/>  
 4. **memory**: This header defines general utilities to manage dynamic memory. Template Class: autp_prt. Can use any class in the namespace std. <http://www.cplusplus.com/reference/memory/>  
 5. **utility**: This header contains utilities in unrelated domains. Template Class: pair. Provide comparison operation. <http://www.cplusplus.com/reference/>  
 # Reference
