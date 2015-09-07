@@ -55,7 +55,7 @@ CMake provides webinars for free that are hosted on vimeo and can be viewed by t
 
 The [Introduction to CMake Course](https://vimeo.com/32212195) is an excellent introduction to CMake. Over the course of an hour an a half, multiple tools are taught and basic configurations are explained. A basic knowledge of C++ is needed before watching the lecture.
 
-**5 Min Tutorial**
+**Tutorial**
 ---
 * Using the CMake GUI. Use the Project for Task 2 from CLion as your example. Locate the source code. On my machine, it is found at
     /Users/Bladeroybal/ClionProjects/Code1
