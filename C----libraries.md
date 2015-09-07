@@ -4,9 +4,9 @@ The C++ Standard Library provides several generic containers, functions to utili
 A noteworthy feature of the C++ Standard Library is that it not only specifies the syntax and semantics of generic algorithms, but also places requirements on their performance. These performance requirements often correspond to a well-known algorithm, which is expected but not required to be used.  
   
 ## C++ Libraries consist three parts
-* [C Library]   
-* [C++ Library]  
-* [STL Library]  
+* [C Library](https://github.com/CourseReps/ECEN489-Fall2015/wiki/C----libraries#c-library)  
+* [C++ Library](https://github.com/CourseReps/ECEN489-Fall2015/wiki/C----libraries#c++-library)  
+* [STL Library](https://github.com/CourseReps/ECEN489-Fall2015/wiki/C----libraries#STL-library)  
   
 
 ### C Library  
