@@ -78,6 +78,9 @@ The [Introduction to CMake Course](https://vimeo.com/32212195) is an excellent i
 
 If not using CLion to autogenerate the cmakelists.txt files, it is important to know how to write one. This [blog](http://preetisblog.com/programming/how-to-write-cmakelists-txt) contains a very well written and detailed explanation of all parts of the cmakelists.txt file.
 
+**How to Pull up the Configuration Dialog Box after initial use**
+---
+
 **Additional Links**
 ---
 * [Additional Examples](www.cmake.org/examples/)
