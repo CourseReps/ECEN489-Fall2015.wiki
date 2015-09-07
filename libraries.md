@@ -68,7 +68,7 @@ The class emulates an array of bool elements, but optimized for space allocation
 2. **functional**: Function objects are objects specifically designed to be used with a syntax similar to that of functions. In C++, this is achieved by defining member function operator() in their class. <http://www.cplusplus.com/reference/functional/>  
 3. **iterator**: An iterator is any object that, pointing to some element in a range of elements (such as an array or a container). <http://www.cplusplus.com/reference/iterator/>  
 4. **memory**: This header defines general utilities to manage dynamic memory. Template Class: autp_prt. Can use any class in the namespace std. <http://www.cplusplus.com/reference/memory/>  
-5. **utility**: This header contains utilities in unrelated domains. Template Class: pair. Provide comparison operation. <http://www.cplusplus.com/reference/>  
+5. **utility**: This header contains utilities in unrelated domains. Template Class: pair. Provide comparison operation. <http://www.cplusplus.com/reference/utility/>  
 # Reference
 <http://www.cplusplus.com/reference/>  
 <http://en.cppreference.com/w/cpp/links/libs>  
