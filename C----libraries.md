@@ -34,7 +34,6 @@ A noteworthy feature of the C++ Standard Library is that it not only specifies t
 1. **complex**: The complex library implements the complex class to contain complex numbers in cartesian form and several functions and overloads to operate with them. <http://www.cplusplus.com/reference/complex/>  
 2. **exception**: This header defines the base class for all exceptions thrown by the elements of the standard library: exception, along with several types and utilities to assist handling exceptions. <http://www.cplusplus.com/reference/exception/>  
 3. **string**: This header introduces string types, character traits and a set of converting functions. <http://www.cplusplus.com/reference/string/>  
-
 ![](http://www.cplusplus.com/img/iostream.gif)
 4. **ios**: Base class for streams (type-dependent components). <http://www.cplusplus.com/reference/ios/ios/>  
 5. **iostream**: This class inherits all members from its two parent classes istream and ostream, thus being able to perform both input and output operations. <http://www.cplusplus.com/reference/istream/iostream/>
