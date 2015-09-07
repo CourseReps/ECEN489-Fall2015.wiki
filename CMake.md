@@ -75,3 +75,4 @@ If not using CLion to autogenerate the cmakelists.txt files, it is important to 
 **Additional Links**
 ---
 * [Additional Examples](www.cmake.org/examples/)
+* [CMake tutorial powerpoint](http://www.cs.rpi.edu/courses/spring04/imagereg/cmake.ppt)
