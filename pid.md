@@ -1,0 +1,16 @@
+# PID Control
+
+PID control is a form of closed-loop control that determines its output based on the difference between the current value of a variable and the desired value. An advantage of the PID controller is that it requires no knowledge of the process it is attempting to control. All that is needed is a simple calibration of up to 3 coefficients.
+
+## Theory
+PID stands for "Proportional-Integral-Derivative". These refer to the three terms in the equation for determining the output of the controller.
+
+The proportional term is simply the difference between the input and the setpoint multiplied by a calibrated coefficient. This will get the output most of the way, but will hold just below the desired setpoint. As the setpoint is approached, the error goes to 0, which would in turn drive the output to 0. For this reason, the integral term is used.
+
+The integral term consists of a coefficient multiplied by the time integral of the error. This allows the controller to drive the process all the way to the setpoint, with little error.
+
+With P and I, the setpoint can be reached, but there will often be significant overshoot. A derivative term can significantly reduce overshoot and settling time. The derivative term is another coefficient multiplied by the slope of the error over time. Derivative terms are not always used as they are sensitive to noise and can cause stability problems.
+
+## Tuning
+For the most precise tuning, software tools can be purchased to calculate the necessary coefficients. This can be expensive however, and for simple/low-cost systems, manual tuning is often used. For a quick, rule-of-thumb calculation, the Ziegler-Nichols method can be used:
+
