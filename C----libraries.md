@@ -6,7 +6,7 @@ A noteworthy feature of the C++ Standard Library is that it not only specifies t
 ## C++ Libraries consist three parts
 * [C Library](https://github.com/CourseReps/ECEN489-Fall2015/wiki/C----libraries#c-library)  
 * [C++ Library](https://github.com/CourseReps/ECEN489-Fall2015/wiki/C----libraries#c-library-1)  
-* [STL Library](https://github.com/CourseReps/ECEN489-Fall2015/wiki/C----libraries#STL-library)  
+* [STL Library](https://github.com/CourseReps/ECEN489-Fall2015/wiki/C----libraries#stl-library)  
   
 
 ### C Library  
