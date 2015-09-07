@@ -78,3 +78,7 @@ accumulate, inner_product, partial_sum, and adjacent_difference. <http://www.cpl
 3. iterator: An iterator is any object that, pointing to some element in a range of elements (such as an array or a container), has the ability to iterate through the elements of that range using a set of operators (with at least the increment (++) and dereference (*) operators). <http://www.cplusplus.com/reference/iterator/>  
 4. memory: This header defines general utilities to manage dynamic memory. Template Class: autp_prt. Can use any class in the namespace std. <http://www.cplusplus.com/reference/memory/>  
 5. utility: This header contains utilities in unrelated domains. Template Class: pair. Provide comparison operation. <http://www.cplusplus.com/reference/>  
+# Reference
+<http://www.cplusplus.com/reference/>  
+<http://en.cppreference.com/w/cpp/links/libs>  
+<http://en.cppreference.com/w/cpp/header>  
