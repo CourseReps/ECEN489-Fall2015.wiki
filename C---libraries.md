@@ -35,20 +35,14 @@ A noteworthy feature of the C++ Standard Library is that it not only specifies t
 3. **string**: This header introduces string types, character traits and a set of converting functions. <http://www.cplusplus.com/reference/string/>  
 
 ![](http://www.cplusplus.com/img/iostream.gif)
-4. ios:
-iostream:
-istream:
-ostream:
-fstream:
-strstream>:
-iomanip>:
-new>:
-ptrdynarry>:
-sstream>:
-strembuf>:
-typeinfo>:
-wstring>:  
-  
+4. ios: Base class for streams (type-dependent components). <http://www.cplusplus.com/reference/ios/ios/>  
+5. iostream: This class inherits all members from its two parent classes istream and ostream, thus being able to perform both input and output operations. <http://www.cplusplus.com/reference/istream/iostream/>
+6. istream: Input stream objects can read and interpret input from sequences of characters. Specific members are provided to perform these input operations. The standard object cin is an object of this type. <http://www.cplusplus.com/reference/istream/istream/>  
+7. ostream: Output stream objects can write sequences of characters and represent other kinds of data. Specific members are provided to perform these output operations. The standard objects cout, cerr and clog are objects of this type. <http://www.cplusplus.com/reference/ostream/ostream/>  
+8. fstream: Input/output stream class to operate on files. Objects of this class maintain a filebuf object as their internal stream buffer, which performs input/output operations on the file they are associated with (if any). File streams are associated with files either on construction, or by calling member open. <http://www.cplusplus.com/reference/fstream/fstream/>  
+9. strstream: Stream class to operate on strings. <http://www.cplusplus.com/reference/sstream/stringstream/>  
+10. new: This header describes functions used to manage dynamic storage in C++. <http://www.cplusplus.com/reference/new/>  
+11. typeinfo: This header defines types used related to operators typeid and dynamic_cast. <http://www.cplusplus.com/reference/typeinfo/>  
   
 ### STL Library  
   
