@@ -30,27 +30,24 @@ A noteworthy feature of the C++ Standard Library is that it not only specifies t
 18. **cwctype**: (wctype.h) This header declares a set of functions to classify and transform individual wide characters, similar with cctype. <http://www.cplusplus.com/reference/cwctype/>  
 
 ### C++ Library  
+1. **complex**: The complex library implements the complex class to contain complex numbers in cartesian form and several functions and overloads to operate with them. <http://www.cplusplus.com/reference/complex/>  
+2. **exception**: This header defines the base class for all exceptions thrown by the elements of the standard library: exception, along with several types and utilities to assist handling exceptions. <http://www.cplusplus.com/reference/exception/>  
+3. **string**: This header introduces string types, character traits and a set of converting functions. <http://www.cplusplus.com/reference/string/>  
 
-bits:
-bitstring:
-<complex>:
-<defines>:
-<dynarray>:
-<exception>:
-<string>:
-<ios>:
-<iostream>:
-<istream>:
-<ostream>:
-<fstream>:
-<strstream>:
-<iomanip>:
-<new>:
-<ptrdynarry>:
-<sstream>:
-<strembuf>:
-<typeinfo>:
-<wstring>:  
+[My Unicorn](http://www.cplusplus.com/img/iostream.gif).  
+4. ios:
+iostream:
+istream:
+ostream:
+fstream:
+strstream>:
+iomanip>:
+new>:
+ptrdynarry>:
+sstream>:
+strembuf>:
+typeinfo>:
+wstring>:  
   
   
 ### STL Library  
@@ -58,7 +55,7 @@ bitstring:
 **General Containers:**  
 1. **bitset**: A bitset stores bits (elements with only two possible values: 0 or 1, true or false, ...).
 The class emulates an array of bool elements, but optimized for space allocation: generally, each element occupies only one bit (which, on most systems, is eight times less than the smallest elemental type: char). <http://www.cplusplus.com/reference/bitset/>  
-2. **dequ**e: Double ended queue. Deque (usually pronounced like "deck") is an irregular acronym of double-ended queue. Double-ended queues are sequence containers with dynamic sizes that can be expanded or contracted on both ends (either its front or its back). <http://www.cplusplus.com/reference/deque/deque/>  
+2. **deque**: Double ended queue. Deque (usually pronounced like "deck") is an irregular acronym of double-ended queue. Double-ended queues are sequence containers with dynamic sizes that can be expanded or contracted on both ends (either its front or its back). <http://www.cplusplus.com/reference/deque/deque/>  
 3. **list**: Lists are sequence containers that allow constant time insert and erase operations anywhere within the sequence, and iteration in both directions. <http://www.cplusplus.com/reference/list/>  
 4. **map**: Maps are associative containers that store elements formed by a combination of a key value and a mapped value, following a specific order. <http://www.cplusplus.com/reference/map/>  
 5. **queue**: Header that defines the queue and priority_queue container adaptor classes. <http://www.cplusplus.com/reference/queue/>  
