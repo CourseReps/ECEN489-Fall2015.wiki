@@ -43,6 +43,12 @@ A noteworthy feature of the C++ Standard Library is that it not only specifies t
 9. **strstream**: Stream class to operate on strings. <http://www.cplusplus.com/reference/sstream/stringstream/>  
 10. **new**: This header describes functions used to manage dynamic storage in C++. <http://www.cplusplus.com/reference/new/>  
 11. **typeinfo**: This header defines types used related to operators typeid and dynamic_cast. <http://www.cplusplus.com/reference/typeinfo/>  
+
+**Numerical Containers:**  
+1. **numerics**: This header describes a set of algorithms to perform certain operations on sequences of numeric values. Due to their flexibility, they can also be adapted for other kinds of sequences.  
+accumulate, inner_product, partial_sum, and adjacent_difference. <http://www.cplusplus.com/reference/numeric/>  
+2. **complex**: The complex library implements the complex class to contain complex numbers in cartesian form and several functions and overloads to operate with them. <http://www.cplusplus.com/reference/complex/>  
+3. **valarray**: This header declares the valarray class and its auxiliary classes and functions. <http://www.cplusplus.com/reference/valarray/>  
   
 ### STL Library  
   
@@ -56,13 +62,7 @@ The class emulates an array of bool elements, but optimized for space allocation
 6. **set**: Header that defines the set and multiset container classes. <http://www.cplusplus.com/reference/set/>  
 7. **stack**: Header that defines the stack container class. <http://www.cplusplus.com/reference/stack/>  
 8. **vector**: Header that defines the vector container class. Vectors are sequence containers representing arrays that can change in size. <http://www.cplusplus.com/reference/vector/>  
-
-**Numerical Containers:**  
-1. **numerics**: This header describes a set of algorithms to perform certain operations on sequences of numeric values. Due to their flexibility, they can also be adapted for other kinds of sequences.  
-accumulate, inner_product, partial_sum, and adjacent_difference. <http://www.cplusplus.com/reference/numeric/>  
-2. **complex**: The complex library implements the complex class to contain complex numbers in cartesian form and several functions and overloads to operate with them. <http://www.cplusplus.com/reference/complex/>  
-3. **valarray**: This header declares the valarray class and its auxiliary classes and functions. <http://www.cplusplus.com/reference/valarray/>  
-
+  
 **Iterator, Algorithm and General Subprogram:**  
 1. **algorithm**: The header <algorithm> defines a collection of functions especially designed to be used on ranges of elements. <http://www.cplusplus.com/reference/algorithm/>  
 2. **functional**: Function objects are objects specifically designed to be used with a syntax similar to that of functions. In C++, this is achieved by defining member function operator() in their class. <http://www.cplusplus.com/reference/functional/>  
