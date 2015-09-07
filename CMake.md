@@ -19,19 +19,19 @@ Windows: Use the appropriate link on the [download](www.cmake.org/download/) pag
 Linux, Mac OSX, UNIX & Cygwin: The [download](www.cmake.org/download/) page contains pre-compiled binaries. Download the appropriate binary. There are several approaching for building CMake from a source tree.
 
 If no existing CMake is on the machine, use a bootstrap script:
-    ./bootstrap
-    make
-    make install
+     ./bootstrap
+     make
+     make install
 The make install step is option. Cmake will run from the build directory.
-    cmake .
-    make
-    make install
+     cmake .
+     make
+     make install
 As before, make install is optional.
 
 On UNIX: If you are not using the GNU C++ compiler, you need to tell the bootstrap with compiler you want to use. For example on the SGI with the 7.3X compiler:
-    (setenv CXX CC; setenv CC cc; ./bootstrap)
-    make
-    make install
+     (setenv CXX CC; setenv CC cc; ./bootstrap)
+     make
+     make install
 For more options with bootstrap, run ./bootstrap --help
 
 More information and help can be found [here](www.cmake.org/install)
