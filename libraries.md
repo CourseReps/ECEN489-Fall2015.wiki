@@ -73,3 +73,4 @@ accumulate, inner_product, partial_sum, and adjacent_difference. <http://www.cpl
 <http://www.cplusplus.com/reference/>  
 <http://en.cppreference.com/w/cpp/links/libs>  
 <http://en.cppreference.com/w/cpp/header>  
+<https://en.wikipedia.org/wiki/C%2B%2B_Standard_Library>  
