@@ -54,7 +54,7 @@ The class emulates an array of bool elements, but optimized for space allocation
 3. **list**: Lists are sequence containers that allow constant time insert and erase operations anywhere within the sequence, and iteration in both directions. <http://www.cplusplus.com/reference/list/>  
 4. **map**: Maps are associative containers that store elements formed by a combination of a key value and a mapped value, following a specific order. <http://www.cplusplus.com/reference/map/>  
 5. **queue**: Header that defines the queue and priority_queue container adaptor classes. <http://www.cplusplus.com/reference/queue/>  
-6. **set**: Header that defines the set and multiset container classes. <http://www.cplusplus.com/reference/set/>
+6. **set**: Header that defines the set and multiset container classes. <http://www.cplusplus.com/reference/set/>  
 7. **stack**: Header that defines the stack container class. <http://www.cplusplus.com/reference/stack/>  
 8. **vector**: Header that defines the vector container class. Vectors are sequence containers representing arrays that can change in size. <http://www.cplusplus.com/reference/vector/>  
 
