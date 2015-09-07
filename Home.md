@@ -8,6 +8,7 @@ Throughout the semester, students will be giving tutorials on material pertinent
 * [GitHub](https://github.com/CourseReps/ECEN489-Fall2015/wiki/github)
 * [C++](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Cplusplus)
 * [LLVM] (https://github.com/CourseReps/ECEN489-Fall2015/wiki/llvm)
+* [CMake](https://github.com/CourseReps/ECEN489-Fall2015/wiki/CMake)
 
 
 
