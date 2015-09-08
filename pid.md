@@ -5,12 +5,24 @@ PID control is a form of closed-loop control that determines its output based on
 ## Theory
 PID stands for "Proportional-Integral-Derivative". These refer to the three terms in the equation for determining the output of the controller.
 
-The proportional term is simply the difference between the input and the setpoint multiplied by a calibrated coefficient. This will get the output most of the way, but will hold just below the desired setpoint. As the setpoint is approached, the error goes to 0, which would in turn drive the output to 0. For this reason, the integral term is used.
+The proportional term is simply the difference between the input and the setpoint multiplied by a calibrated coefficient, Kp. This will get the output most of the way, but will hold just below the desired setpoint. As the setpoint is approached, the error goes to 0, which would in turn drive the output to 0. For this reason, the integral term is used.
 
-The integral term consists of a coefficient multiplied by the time integral of the error. This allows the controller to drive the process all the way to the setpoint, with little error.
+The integral term consists of a coefficient, Ki, multiplied by the time integral of the error. This allows the controller to drive the process all the way to the setpoint, with little error.
 
-With P and I, the setpoint can be reached, but there will often be significant overshoot. A derivative term can significantly reduce overshoot and settling time. The derivative term is another coefficient multiplied by the slope of the error over time. Derivative terms are not always used as they are sensitive to noise and can cause stability problems.
+With P and I, the setpoint can be reached, but there will often be significant overshoot. A derivative term can significantly reduce overshoot and settling time. The derivative term is another coefficient, Kd, multiplied by the slope of the error over time. Derivative terms are not always used as they are sensitive to noise and can cause stability problems.
 
 ## Tuning
 For the most precise tuning, software tools can be purchased to calculate the necessary coefficients. This can be expensive however, and for simple/low-cost systems, manual tuning is often used. For a quick, rule-of-thumb calculation, the Ziegler-Nichols method can be used:
 
+With Ki and Kd set to zero, increase Kp until the output begins to oscillate. The Kp at this point is referred to as Ku and the oscillation period is referred to as Tu.  
+For a P controller: set Kp to 0.5Ku  
+For a PI controller: Kp = 0.45Ku, Ki = 1.2Kp/Tu  
+For a PID controller: Kp = 0.6Ku, Ki = 2Kp/Tu, Kd = KpTu/8  
+
+These can be used as starting points and then fine tuning can be performed as needed for the particular system of interest.
+
+##Arduino Example
+
+##References
+[PID Controller (Wikipedia)](https://en.wikipedia.org/wiki/PID_controller) - Overview of PID Control  
+[Arduino PID Library](http://playground.arduino.cc/Code/PIDLibrary) - Library of Arduino PID code with many useful functions. Also includes code examples
