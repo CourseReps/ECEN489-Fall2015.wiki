@@ -1,18 +1,15 @@
 #Definition
-In electronics, signal conditioning means manipulating an analog signal in such a way that it meets the requirements of the next stage for further processing.
+In electronics, signal conditioning means manipulating an analog signal in such a way that it meets the requirements of the next stage for further processing.  It is primarily utilized for data acquisition, in which sensor signals must be normalized and filtered to levels suitable for analog-to-digital conversion so they can be read by computerized devices. 
+![](http://www.ni.com/cms/images/devzone/tut/figure2_20090510063015.jpg)
+
 
 #Input&Output
 ##Input
-Signal conditioning stage receives the output of sensor. Signal inputs from sensors include:
-- DC Voltage
-- DC Current
-- AC Voltage
-- AC Current
-- Frequency
-- Electric Charge
+Signal conditioning stage receives the output of sensor. Signal inputs from sensors include:  
+DC Voltage, DC Current, AC Voltage, AC Current, Frequency, Electric Charge
 
-#### #Output
-- voltage, current, frequency, timer or counter, relay, resistance or potentiometer, and other specialized outputs.
+##Output
+Voltage, Current, frequency, timer or counter, relay, resistance or potentiometer, and other specialized outputs.
 
 #Signal conditioning processes
 ##Filtering
@@ -20,8 +17,13 @@ Filtering is the most common signal conditioning function, as usually not all th
 ![](https://upload.wikimedia.org/wikipedia/en/thumb/e/ec/Bandform_template.svg/600px-Bandform_template.svg.png)
 
 ##Amplifying
-Signal amplification performs two important functions: 
-1. increases the resolution of the input signal
-2. increases its signal-to-noise ratio. 
-For example, the output of an electronic temperature sensor, which is probably in the millivolts range is probably too low for an analog-to-digital converter (ADC) to process directly.In this case it is necessary to bring the voltage level up to that required by the ADC.
+Signal amplification performs two important functions:   
+1. Increases the resolution of the input signal  
+2. Increases its signal-to-noise ratio.
+
 Commonly used amplifiers on signal on conditioning include sample and hold amplifiers, peak detectors, log amplifiers, antilog amplifiers, instrumentation amplifiers and programmable gain amplifiers.
+
+  ![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Op-Amp_Inverting_Amplifier.svg/300px-Op-Amp_Inverting_Amplifier.svg.png)
+
+##Isolation
+Signal isolation must be used in order to pass the signal from the source to the measuring device without a physical connection: it is often used to isolate possible sources of signal perturbations. Also notable is that it is important to isolate the potentially expensive equipment used to process the signal after conditioning from the sensor.  
