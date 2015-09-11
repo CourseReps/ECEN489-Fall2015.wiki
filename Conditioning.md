@@ -1,5 +1,5 @@
 #Definition
-In electronics, signal conditioning means manipulating an analog signal in such a way that it meets the requirements of the next stage for further processing.  It is primarily utilized for data acquisition, in which sensor signals must be normalized and filtered to levels suitable for analog-to-digital conversion so they can be read by computerized devices. 
+In electronics, signal conditioning means manipulating an analog signal in such a way that it meets the requirements of the next stage for further processing.  
 ![](http://www.ni.com/cms/images/devzone/tut/figure2_20090510063015.jpg)
 
 
@@ -23,7 +23,12 @@ Signal amplification performs two important functions:
 
 Commonly used amplifiers on signal on conditioning include sample and hold amplifiers, peak detectors, log amplifiers, antilog amplifiers, instrumentation amplifiers and programmable gain amplifiers.
 
-  ![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Op-Amp_Inverting_Amplifier.svg/300px-Op-Amp_Inverting_Amplifier.svg.png)
+  ![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Op-Amp_Inverting_Amplifier.svg/300px-Op-Amp_Inverting_Amplifier.svg.png)  
+
+##Converting  
+The type of signal may not meet the input requirement of processor. Through converting the type, the signal will be easy to process.   
+For example, DC-AC converters(inverter), Current-to-Voltage converters, Analog-to-Digital converters(ADC).  
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/ADC_Symbol.svg/570px-ADC_Symbol.svg.png)
 
 ##Isolation
 Signal isolation must be used in order to pass the signal from the source to the measuring device without a physical connection: it is often used to isolate possible sources of signal perturbations. Also notable is that it is important to isolate the potentially expensive equipment used to process the signal after conditioning from the sensor.  
