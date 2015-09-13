@@ -26,6 +26,12 @@ Serial.begin (####); (Where #### is the baud rate).
 
 Arduino has multiple functions that work with serial communication the list can be found here: [Functions](https://www.arduino.cc/en/Reference/Serial)
 
+2 Important functions that are included in this list are read() and write().
+
+Serial.read(); is a function that stores the value that the user inputs and will communicate the data to the device if necessary (in example below, data an int that takes in user values). 
+
+Serial.write(); is a function that displays the value of the device to the user, simply the opposite of read. It takes whatever value desired from the device and writes it back to the user via serial monitor.
+
 
 ## Testing serial/UART Communication
 
