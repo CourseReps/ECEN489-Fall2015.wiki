@@ -3,6 +3,9 @@
 Serial Port and UART functions as a way of communication between the user (via. computer) and the device (e.g. microcontroller). It bridges user inputs with the functions of the device using digital RX/TX pins, which are receiver and transmitter ports, by sending bytes, from the user, which gets destructed into individual bits and then reconstructed at the target location. 
 Depending on the device, UART/Serial may be one way (only sending and receiving) or both ways (both sides can receive data and transmit data) or half (both send and receive one at a time). 
 
+The TX/RX pins can be located here:
+![](https://i.gyazo.com/8fb44665d9c8d51dd74dcb6813e53cc2.png)
+
 ## Setup of Serial/UART Communication
 
 Setting up serial ports consists of using an USB connector between a computer and the device to establish a TX/RX availability.
@@ -18,6 +21,9 @@ Now using Arduino's IDE, they have a integrated serial monitor:
 The Baud rate at the bottom right is basically the speed at which you send the information between the user and device. 9600 Baud Rate means the transmission of data can be sent at a maximum of 9600 bits per second. The can be changed accordingly and has to be initiated in the code:
 Serial.begin (####); (Where #### is the baud rate).
 
+## Serial/UART Functions
+
+Arduino has multiple functions that work with serial communication the list can be found here: [Functions](https://www.arduino.cc/en/Reference/Serial)
 
 ## Testing serial/UART Communication
 
