@@ -15,7 +15,8 @@ The USB will create a port on the computer designated to the device:
 ![](https://i.gyazo.com/37c4ef24b1da8413711b6863aa048557.png)
 
 In the case, it's **COM3**.
-Now using Arduino's IDE, they have a integrated serial monitor:
+
+Now using Arduino's IDE integrated serial monitor:
 
 ![](https://i.gyazo.com/7ecc54f9309a4d222eebf69d5822a099.png)
 
