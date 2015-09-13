@@ -32,6 +32,7 @@ Serial.read(); is a function that stores the value that the user inputs and will
 
 Serial.write(); is a function that displays the value of the device to the user, simply the opposite of read. It takes whatever value desired from the device and writes it back to the user via serial monitor.
 
+![](https://i.gyazo.com/b1ccd6c117cfeb28920ea79b5b70ecc3.png)
 
 ## Testing serial/UART Communication
 
