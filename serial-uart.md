@@ -14,3 +14,15 @@ In the case, it's COM3.
 Now using Arduino's IDE, they have a integrated serial monitor:
 
 ![](https://i.gyazo.com/7ecc54f9309a4d222eebf69d5822a099.png)
+
+The Baud rate at the bottom right is basically the speed at which you send the information between the user and device. 9600 Baud Rate means the transmission of data can be sent at a maximum of 9600 bits per second. The can be changed accordingly and has to be initiated in the code:
+Serial.begin (####); (Where #### is the baud rate).
+
+
+## Testing serial/UART Communication
+
+In this example, the user can input values to communicate with the Teensy 3.1 board, making the built in LED turn on or off based on the user's input.
+
+![](https://i.gyazo.com/4737b0ef69cf25b377c3ec488894fa1b.png)
+
+Using the functions of the arduino's serial monitor, the user can input any value other than '0' to turn the LED on, and then input 0 when the user wants to turn off the LED.
