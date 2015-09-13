@@ -4,6 +4,7 @@ Serial Port and UART functions as a way of communication between the user (via. 
 Depending on the device, UART/Serial may be one way (only sending and receiving) or both ways (both sides can receive data and transmit data) or half (both send and receive one at a time). 
 
 The TX/RX pins can be located here:
+
 ![](https://i.gyazo.com/8fb44665d9c8d51dd74dcb6813e53cc2.png)
 
 ## Setup of Serial/UART Communication
@@ -21,9 +22,10 @@ Now using Arduino's IDE, they have a integrated serial monitor:
 The Baud rate at the bottom right is basically the speed at which you send the information between the user and device. 9600 Baud Rate means the transmission of data can be sent at a maximum of 9600 bits per second. The can be changed accordingly and has to be initiated in the code:
 Serial.begin (####); (Where #### is the baud rate).
 
-## Serial/UART Functions
+#### Serial/UART Functions
 
 Arduino has multiple functions that work with serial communication the list can be found here: [Functions](https://www.arduino.cc/en/Reference/Serial)
+
 
 ## Testing serial/UART Communication
 
@@ -31,6 +33,17 @@ In this example, the user can input values to communicate with the Teensy 3.1 bo
 
 ![](https://i.gyazo.com/4737b0ef69cf25b377c3ec488894fa1b.png)
 
-Using the functions of the arduino's serial monitor, the user can input any value other than '0' to turn the LED on, and then input 0 when the user wants to turn off the LED.
+Using the functions of the Arduino's serial monitor, the user can input any value other than '0' to turn the LED on, and then input 0 when the user wants to turn off the LED.
 
 In the example, the baud rate is specified at 9600, which matches the serial monitor in the setup, and using the Serial function, the device can read the values at which the user inputs from the monitor to control the LED.
+
+
+###### References
+
+[Arduino Serial/UART](https://www.arduino.cc/en/Reference/Serial)
+
+[Serial Port Wiki](https://en.wikipedia.org/wiki/Serial_port)
+
+[Baud Rate](http://www.mathworks.com/help/matlab/matlab_external/baudrate.html)
+
+Teensy Picture Credit: [Photo](https://www.pjrc.com/teensy/pinout.html)
