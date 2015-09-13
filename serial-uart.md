@@ -3,7 +3,7 @@
 Serial Port and UART functions as a way of communication between the user (via. computer) and the device (e.g. microcontroller). It bridges user inputs with the functions of the device using digital RX/TX pins, which are receiver and transmitter ports, by sending bytes, from the user, which gets destructed into individual bits and then reconstructed at the target location. 
 Depending on the device, UART/Serial may be one way (only sending and receiving) or both ways (both sides can receive data and transmit data) or half (both send and receive one at a time). 
 
-The TX/RX pins can be located here:
+The **TX/RX** pins can be located here:
 
 ![](https://i.gyazo.com/8fb44665d9c8d51dd74dcb6813e53cc2.png)
 
@@ -14,12 +14,12 @@ The USB will create a port on the computer designated to the device:
 
 ![](https://i.gyazo.com/37c4ef24b1da8413711b6863aa048557.png)
 
-In the case, it's COM3.
+In the case, it's **COM3**.
 Now using Arduino's IDE, they have a integrated serial monitor:
 
 ![](https://i.gyazo.com/7ecc54f9309a4d222eebf69d5822a099.png)
 
-The Baud rate at the bottom right is basically the speed at which you send the information between the user and device. 9600 Baud Rate means the transmission of data can be sent at a maximum of 9600 bits per second. The can be changed accordingly and has to be initiated in the code:
+The **Baud rate** at the bottom right is basically the speed at which you send the information between the user and device. 9600 Baud Rate means the transmission of data can be sent at a maximum of 9600 bits per second. The can be changed accordingly and has to be initiated in the code:
 Serial.begin (####); (Where #### is the baud rate).
 
 #### Serial/UART Functions
@@ -28,9 +28,9 @@ Arduino has multiple functions that work with serial communication the list can 
 
 2 Important functions that are included in this list are read() and write().
 
-Serial.read(); is a function that stores the value that the user inputs and will communicate the data to the device if necessary (in example below, data an int that takes in user values). 
+**Serial.read()**; is a function that stores the value that the user inputs and will communicate the data to the device if necessary (in example below, data an int that takes in user values). 
 
-Serial.write(); is a function that displays the value of the device to the user, simply the opposite of read. It takes whatever value desired from the device and writes it back to the user via serial monitor.
+**Serial.write()**; is a function that displays the value of the device to the user, simply the opposite of read. It takes whatever value desired from the device and writes it back to the user via serial monitor.
 
 ![](https://i.gyazo.com/b1ccd6c117cfeb28920ea79b5b70ecc3.png)
 
