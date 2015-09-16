@@ -45,7 +45,7 @@ In this example, the user can input values to communicate with the Teensy 3.1 bo
 
 Using the functions of the Arduino's serial monitor, the user can input any value other than '0' to turn the LED on, and then input 0 when the user wants to turn off the LED.
 
-In the example, the baud rate is specified at 9600, which matches the serial monitor in the setup, and using the Serial function, the device can read the values at which the user inputs from the monitor to control the LED.
+In the example, the baud rate is specified at 9600, which matches the serial monitor in the setup, and using the Serial.read function, the device can read the values at which the user inputs from the monitor to control the LED.
 
 
 ###### References
