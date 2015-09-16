@@ -34,5 +34,10 @@ Once you've run CvPcb, regenerate the netlist to include the associated footprin
 Then next step is hitting the Pcbnew button, which will take you to KiCad's layout tool.
 
 ###PcbNew
+Read Netlist
+Place components
+Create board outline
+Draw traces/vias
+Generate gerber and drill files
 ###GerbView
 [tutorials](http://kicad-pcb.org/help/tutorials/#_tutorials_in_english)
