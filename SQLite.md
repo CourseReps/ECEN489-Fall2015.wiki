@@ -9,7 +9,7 @@ SQLite is an embedded SQL database engine, it is [self-contained](https://www.sq
 ###Basic commands
 * __Create a database__
 
-        sqlite3 name.db
+        sqlite3 <name>.db
 
 * __Create a table__
 
@@ -19,7 +19,6 @@ It have 5 [datatypes](http://www.sqlite.org/datatype3.html), _NULL_, _INTEGER_, 
 * __Insert a row__
 
         insert into tablename values(value 1, value 2, ..., value n);
-
 
 * __Delete a row__
 
