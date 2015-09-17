@@ -9,34 +9,48 @@ SQLite is an embedded SQL database engine, it is [self-contained](https://www.sq
 ###Basic commands
 * __Create a database__
 
-'''sqlite3 name.db'''
+'''
+sqlite3 name.db
+'''
 
 * __Create a table__
 
-'''create table tablename(col1name col1type, ..., colnname colntype);'''
+'''
+create table tablename(col1name col1type, ..., colnname colntype);
+'''
 
 It have 5 [datatypes](http://www.sqlite.org/datatype3.html), _NULL_, _INTEGER_, _REAL_, _TEXT_, _BLOB_
 * __Insert a row__
 
-'''insert into tablename values(value 1, value 2, ..., value n);'''
+'''
+insert into tablename values(value 1, value 2, ..., value n);
+'''
 
 * __Delete a row__
 
-'''delete from tablename where colname = colvalue;'''
+'''
+delete from tablename where colname = colvalue;
+'''
 
 * __Modify the table data__
 
-'''update tablename set columnn = newvalue where column1 = value'''
+'''
+update tablename set columnn = newvalue where column1 = value
+'''
 
 * __Fetch data in the table__
 
-'''select * from tablename; //get all the data in the table and display them'''
+'''
+select * from tablename; //get all the data in the table and display them
 
-'''select col1, col2..., coln from tablename; //get the data from the columns listed above and display them'''
+select col1, col2..., coln from tablename; //get the data from the columns listed above and display them
+'''
 
 * __Delete the table__
 
-'''drop table tablename;'''
+'''
+drop table tablename;
+'''
 
 ##References
 [http://sqlite.org/](http://sqlite.org/)
