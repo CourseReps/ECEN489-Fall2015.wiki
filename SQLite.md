@@ -8,9 +8,9 @@ SQLite is an embedded SQL database engine, it is [self-contained](https://www.sq
 
 ###Basic commands
 * _Create a database_
-    sqlite3 <name>.db
+    sqlite3 name.db
 * _Create a table_
-    create table <table name>(<col1name> <col1type>, ..., <colnname> <colntype>);
+    create table tablename(col1name col1type, ..., colnname colntype);
 It have 5 [datatypes](http://www.sqlite.org/datatype3.html), _NULL_, _INTEGER_, _REAL_, _TEXT_, _BLOB_.
 * _Insert a row_
     insert into <table name> values(<value 1>, <value 2>, ..., <value n>);
