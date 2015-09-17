@@ -38,6 +38,8 @@ It have 5 [datatypes](http://www.sqlite.org/datatype3.html), _NULL_, _INTEGER_, 
 
         drop table <table name>;
 
+You can find more commands [here](http://www.sqlite.org/cli.html)
+
 ##References
 [http://sqlite.org/](http://sqlite.org/)
 
