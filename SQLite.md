@@ -13,30 +13,30 @@ SQLite is an embedded SQL database engine, it is [self-contained](https://www.sq
 
 * __Create a table__
 
-        create table tablename(col1name col1type, ..., colnname colntype);
+        create table <table name>(<col1 name> <col1 type>, ..., <coln name> <coln type>);
 
 It have 5 [datatypes](http://www.sqlite.org/datatype3.html), _NULL_, _INTEGER_, _REAL_, _TEXT_, _BLOB_
 * __Insert a row__
 
-        insert into tablename values(value 1, value 2, ..., value n);
+        insert into <table name> values(<value 1>, <value 2>, ..., <value n>);
 
 * __Delete a row__
 
-        delete from tablename where colname = colvalue;
+        delete from <table name> where <col name> = <col value>;
 
 * __Modify the table data__
 
-        update tablename set columnn = newvalue where column1 = value
+        update <table name> set <columnn> = <new value> where <column1> = <value>
 
 * __Fetch data in the table__
 
-        select * from tablename; //get all the data in the table and display them
+        select * from <table name>; //get all the data in the table and display them
 
-        select col1, col2..., coln from tablename; //get the data from the columns listed above and display them
+        select <col1>, <col2>, ..., <coln> from <table name>; //get the data from the columns listed above and display them
 
 * __Delete the table__
 
-        drop table tablename;
+        drop table <table name>;
 
 ##References
 [http://sqlite.org/](http://sqlite.org/)
