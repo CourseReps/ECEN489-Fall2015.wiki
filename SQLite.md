@@ -40,4 +40,5 @@ It have 5 [datatypes](http://www.sqlite.org/datatype3.html), _NULL_, _INTEGER_, 
 
 ##References
 [http://sqlite.org/](http://sqlite.org/)
+
 [http://www.tutorialspoint.com/sqlite](http://www.tutorialspoint.com/sqlite)
