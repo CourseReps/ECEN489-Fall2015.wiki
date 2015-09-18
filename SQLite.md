@@ -20,6 +20,12 @@ It have 5 [datatypes](http://www.sqlite.org/datatype3.html), _NULL_, _INTEGER_, 
 
         insert into <table name> values(<value 1>, <value 2>, ..., <value n>);
 
+* __Fetch data in the table__
+
+        select * from <table name>; //get all the data in the table and display them
+
+        select <col1>, <col2>, ..., <coln> from <table name>; //get the data from the columns listed above and display them
+
 * __Delete a row__
 
         delete from <table name> where <col name> = <col value>;
@@ -28,11 +34,6 @@ It have 5 [datatypes](http://www.sqlite.org/datatype3.html), _NULL_, _INTEGER_, 
 
         update <table name> set <columnn> = <new value> where <column1> = <value>
 
-* __Fetch data in the table__
-
-        select * from <table name>; //get all the data in the table and display them
-
-        select <col1>, <col2>, ..., <coln> from <table name>; //get the data from the columns listed above and display them
 
 * __Delete the table__
 
