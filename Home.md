@@ -7,7 +7,7 @@ The company SolidWorks was founded in 1993 by MIT grad Jon Hirschtick. They rele
 As a student getting a copy of SolidWorks is quite easy just head to [TAMU's software website.](https://software.tamu.edu/) It is free and once you have gone through the TAMU website you will receive an e-mail with a link to SolidWorks website to go download and input your student information.
 #General Uses
 SolidWorks is a perfect tool for making parts to specifications. Once you have finished making a part you can prototype it easily by exporting your file to a 3-d printer to print it or if you are finished with your part you can also export it to a CNC machine and watch the magic as the CNC machine mills out your part.
-![SolidWorks](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/keabro/Solidworkstutorial/tamu.png)
+![SolidWorks](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/keabro/Solidworkstutorial/tamu.PNG)
 
 #References for use
 SolidWorks while extremely useful has a bit of a learning curve. The program has a ton of built in tutorials to walk you through how to use each tool and do what you need to. They are located just after you hit new project. They also have a [manual](https://www.solidworks.com/sw/docs/Student_WB_2011_ENG.pdf) that has anything and everything you will use and a lot of stuff you wont.
