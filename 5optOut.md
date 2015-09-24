@@ -20,4 +20,9 @@ Lets say there are 4 clients and one server. Clients will be using UDP to broadc
 6. What has to be done to ensure secure communication?    
 
      - The message can be encrypted     
-     - Client can authenticate itself to server before sending the relevant information 
+     - Client can authenticate itself to server before sending the relevant information    
+  
+Comments:  
+  
+   - Please enter the comments here   
+   - We can use SSH for the authentication of client (have to see whether it is feasible in C++)
