@@ -26,3 +26,5 @@ Lets say there are 4 clients and one server. Clients will be using UDP to broadc
   
    - Please enter the comments here   
    - We can use SSH for the authentication of client (have to see whether it is feasible in C++)
+   - Since most of us have the framework, I don't see much reason to stray from sending a JSON object as a string or byte array over UDP to identify the clients. (Travis)
+   - I am unfamiliar with the issue in #3, regarding determining message size. In my program, the receiving function tells how many bytes it read. Is this an issue when not using boost? (Travis)
