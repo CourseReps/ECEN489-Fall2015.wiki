@@ -10,17 +10,17 @@ Lets say there are 4 clients and one server. Clients will be using UDP to broadc
   
       - whatever the message the client sends,  it should be in one packet (only one send function).  
   
-3. How to determine the size of the receiving message at the server?  
-      - one way is to use string message and find the end of character   
-  
-4. As it is UDP, the server has to reply back to make sure the client message has received the server. So,the format of the reply message ?     
+3. As it is UDP, the server has to reply back to make sure the client message has received the server. So,the format of the reply message ?     
    
-5. As there are multiple clients, we have to implement asynchronous UDP server
+4. As there are multiple clients, we have to implement asynchronous UDP server
 
-6. What has to be done to ensure secure communication?    
+5. What has to be done to ensure secure communication?    
 
      - The message can be encrypted     
      - Client can authenticate itself to server before sending the relevant information    
+  
+6. How to determine the size of the buffer for receiving message at the server?  
+      - We can use some large constant buffer size, but if message size exceeds the buffer size, it will be truncated    
   
 ### Comments:  
   
@@ -28,7 +28,8 @@ Lets say there are 4 clients and one server. Clients will be using UDP to broadc
    - We can use SSH for the authentication of client (have to see whether it is feasible in C++)
    - Since most of us have the framework, I don't see much reason to stray from sending a JSON object as a string or byte array over UDP to identify the clients. (Travis)
    - I am unfamiliar with the issue in #3, regarding determining message size. In my program, the receiving function tells how many bytes it read. Is this an issue when not using boost? (Travis)    
-        - In boost, to determine the buffer size. In your case, we have to use a large buffer in case we try to send files instead of JSON messages. (pranay)    
+        - In boost, to determine the buffer size. In your case, we have to use a large buffer in case we try to send files instead of JSON messages in the later phase. (pranay)    
    - What type of messages are we trying to communicate? I know we will be using JSON objects during the initial phase but after that. (pranay)
         
-     - I believe the scenario he mentioned was for "sensing units" to be relaying data to a centralized database using this framework. So, I believe it would just be sensor data.  
+     - I believe the scenario he mentioned was for "sensing units" to be relaying data to a centralized database using this framework. So, I believe it would just be sensor data.    
+     - Thanks, then we can estimate the maximum size of buffer and use that for receiving JSON messages (I thought, if we send the database files, then estimating the max buffer size will be difficult )
