@@ -15,7 +15,8 @@ Lets say there are 4 clients and one server. Clients will be using UDP to broadc
 3. How to ensure secure communication?    
 
      - The message can be encrypted     
-     - Client can authenticate itself to server before sending the relevant information    
+     - Client can authenticate itself to server before sending the relevant information
+        - Send a secret encrypted with the server's public key
   
 4. How to determine the size of the buffer for receiving message at the server? [__Resolved__] 
       - We can use some large constant buffer size, but if message size exceeds the buffer size, it will be truncated    
