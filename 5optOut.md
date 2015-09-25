@@ -1,6 +1,29 @@
 ### Standardized Protocol    
      
-update this section for the corresponding Task
+As UDP is connectionless, the client has to be authenticated at the server during broadcasting and server has to be authenticated at the client while Acknowledging.  
+
+One way to do is to have  device key and server key pair at each sensing device and server. The device uses device key for authentication at server and server uses server key corresponding to the device while acknowledging.  
+     
+Note: The device key must be encrypted when broadcasting. 
+
+Clients BroadCast JSON Message  
+  
+    {  
+    	“DeviceId”:   "XXXX"   
+        "DeviceKey":  "encrypted Device Specific Key"   // Key is used for authentication of client
+     	“timestamp”:  "123456789"   
+        “ClientIP”:  "123456789"                
+         
+    }    
+   
+Server Acknowledge JSON Message  
+  
+    {  
+    	“Authentication”:   "Denied/Accepted"   
+        "ServerKey":  "server Key corresponding to device ID"   // used for authentication of server at client
+        “ServerIP”:  "123456789"                        
+    }  
+  
 
 ### Tasks
 Lets say there are 4 clients and one server. Clients will be using UDP to broadcast   
