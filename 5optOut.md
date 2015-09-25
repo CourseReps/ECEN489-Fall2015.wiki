@@ -41,6 +41,7 @@ Lets say there are 4 clients and one server. Clients will be using UDP to broadc
      - The message can be encrypted     
      - Client can authenticate itself to server before sending the relevant information
         - Send a secret encrypted with the server's public key
+        - If server has a public key, then any client can act as a server. So, I suggest we have a server-client key pair
   
 4. How to determine the size of the buffer for receiving message at the server? [__Resolved__] 
       - We can use some large constant buffer size, but if message size exceeds the buffer size, it will be truncated    
