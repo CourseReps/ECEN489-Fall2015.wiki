@@ -9,19 +9,19 @@ Note: The device key must be encrypted when broadcasting.
 Clients BroadCast JSON Message  
   
     {  
-    	“DeviceId”:   "XXXX"   
+    	"DeviceId":   "XXXX"   
         "DeviceKey":  "encrypted Device Specific Key"   // Key is used for authentication of client
-     	“timestamp”:  "123456789"   
-        “ClientIP”:  "123456789"                
+     	"timestamp":  "123456789"   
+        "ClientIP":  "123456789"                
          
     }    
    
 Server Acknowledge JSON Message  
   
     {  
-    	“Authentication”:   "Denied/Accepted"   
+    	"Authentication":   "Denied/Accepted"   
         "ServerKey":  "server Key corresponding to device ID"   // used for authentication of server at client
-        “ServerIP”:  "123456789"                        
+        "ServerIP":  "123456789"                        
     }  
   
 
