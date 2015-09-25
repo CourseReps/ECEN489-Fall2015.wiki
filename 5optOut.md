@@ -63,7 +63,9 @@ Lets say there are 4 clients and one server. Clients will be using UDP to broadc
    - What type of messages are we trying to communicate? I know we will be using JSON objects during the initial phase but after that. (pranay)
         
      - I believe the scenario he mentioned was for "sensing units" to be relaying data to a centralized database using this framework. So, I believe it would just be sensor data.    
-     - Thanks, then we can estimate the maximum size of buffer and use that for receiving JSON messages (I thought, if we send the database files, then estimating the max buffer size will be difficult )   
+     - Thanks, then we can estimate the maximum size of buffer and use that for receiving JSON messages (I thought, if we send the database files, then estimating the max buffer size will be difficult )
+
+- GPG is a good tool for encryption/decryption.  https://gpgtools.org/   
    
   
   
