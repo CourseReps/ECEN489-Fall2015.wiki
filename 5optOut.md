@@ -11,7 +11,7 @@ Lets say there are 4 clients and one server. Clients will be using UDP to broadc
       -  For the server to reply back, the content should contain current IP of the client     
   
 2. As it is UDP, the server has to reply back to make sure the client message has received the server. So,the format of the reply message ?
-   - A JSON object with attributes Success (true/false), client IP, and Error(if there isone)   
+   - A JSON object with attributes Success (true/false), client IP, and Error(if there is one). This could be encrypted as well.   
 
 3. How to ensure secure communication?    
 
