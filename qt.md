@@ -66,10 +66,10 @@ Next, got to the notepad.cpp file to modify the private function executed. Add *
 
 You can add dropdown menus to the window. Before doing this, the following 4 classes need to be included in the notepad.cpp file
 
-   #include <QFileDialog>
-   #include <QFile>
-   #include <QMessageBox>
-   #include <QTextStream>
+* **#include < QFileDialog >**
+* **#include < QFile >**
+* **#include < QMessageBox >**
+* **#include < QTextStream >**
 
 Now follow the steps to add menu items and tool buttons to the main window.
 1. Go to the Qt designer
