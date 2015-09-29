@@ -1,20 +1,13 @@
-#Definition
-In electronics, signal conditioning means manipulating an analog signal in such a way that it meets the requirements of the next stage for further processing.  
-![](http://www.ni.com/cms/images/devzone/tut/figure2_20090510063015.jpg)
+#What's Signal Conditioning
+Signal Conditioning is one process in signal processing. Before processed in MCU(Arduino), signals acquired from sensors must be conditioned to meet the demand of the MCU . Before used to control the devices, signals processed by MCU also must be conditioned to meet the demand of power system.
+
+![](https://lh6.googleusercontent.com/mOQz5mkdV34eB2-Kq9ZpdQCByrEk9ycReC_kMgfEBbqOE15JwLL-XE7LEEWXoz_eCC2ZxvQM-1XxpItUba32tnaNEnRDkUyhncek=w1831-h805)
+![](https://lh6.googleusercontent.com/kGWFwFUNi-uW-6VlYUoSp6iHMbBeA91qVfQZRcWNs8cPvusirRYAksdjd14HiGdmR5MCVzFMA5hkU9F6nph1WWqIYPtqvAeTQG9j=w1831-h805)
+
+#
+![](https://lh5.googleusercontent.com/_7BwtvuJDT9TKAWb2gbNFBcLaXOz6YlTkPK6iTohYVOGdMxlTaO_VU2ZFaGvjkrTZlT6NWSDSttRb30=w1831-h805)
 
 
-#Input&Output
-##Input
-Signal conditioning stage receives the output of sensor. Signal inputs from sensors include:  
-DC Voltage, DC Current, AC Voltage, AC Current, Frequency, Electric Charge
-
-##Output
-Voltage, Current, frequency, timer or counter, relay, resistance or potentiometer, and other specialized outputs.
-
-#Signal conditioning processes
-##Filtering
-Filtering is the most common signal conditioning function, as usually not all the signal frequency spectrum contains valid data. The common example is 60 Hz AC power lines, present in most environments, which will produce noise if amplified.
-![](https://upload.wikimedia.org/wikipedia/en/thumb/e/ec/Bandform_template.svg/600px-Bandform_template.svg.png)
 
 ##Amplifying
 Signal amplification performs two important functions:   
