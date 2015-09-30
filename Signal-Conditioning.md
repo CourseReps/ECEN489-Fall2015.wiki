@@ -4,7 +4,7 @@ Signal Conditioning is one process before and after signal processing. Before pr
 ![](https://github.com/wszk1992/hello-world/blob/master/pictures/Screenshot%20from%202015-09-29%2016_26_53.png?raw=true)
 
 #Example 1
-Generally, the output of sensors is resistance. To become an available input for Arduino, it's important to build a circuit to convert the change of resistance to the change of voltage(lower than 5V).  
+Generally, the output of sensors is resistance. To become an available input for Arduino, it's important to build a circuit to convert the change of resistance to the change of voltage(lower than 5V). It's better to add a resistor whose resistance is close to that of the sensor.  
 ![](https://github.com/wszk1992/hello-world/blob/master/pictures/Screenshot%20from%202015-09-29%2017_22_12.png?raw=true)
 
 #Example 2
