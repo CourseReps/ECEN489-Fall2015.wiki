@@ -1,18 +1,15 @@
 #What's Signal Conditioning
-Signal Conditioning is one process in signal processing. Before processed in MCU(Arduino), signals acquired from sensors must be conditioned to meet the demand of the MCU . Before used to control the devices, signals processed by MCU also must be conditioned to meet the demand of power system.
+Signal Conditioning is one process in signal processing. Before processed in MCU(Arduino), signals acquired from sensors must be conditioned to meet the demand of the MCU . Before used to control the devices, signals processed by MCU also must be conditioned to meet the demand of power system.  
+![](https://github.com/wszk1992/hello-world/blob/master/pictures/Screenshot%20from%202015-09-29%2016_26_32.png?raw=true)
+![](https://github.com/wszk1992/hello-world/blob/master/pictures/Screenshot%20from%202015-09-29%2016_26_53.png?raw=true)
 
-![](https://lh6.googleusercontent.com/mOQz5mkdV34eB2-Kq9ZpdQCByrEk9ycReC_kMgfEBbqOE15JwLL-XE7LEEWXoz_eCC2ZxvQM-1XxpItUba32tnaNEnRDkUyhncek=w1831-h805)
-![](https://lh6.googleusercontent.com/kGWFwFUNi-uW-6VlYUoSp6iHMbBeA91qVfQZRcWNs8cPvusirRYAksdjd14HiGdmR5MCVzFMA5hkU9F6nph1WWqIYPtqvAeTQG9j=w1831-h805)
+#Example 1
+Generally, the output of sensors is resistance. To become an available input for Arduino, it's important to build a circuit to convert the change of resistance to the change of voltage(lower than 5V).  
+![](https://github.com/wszk1992/hello-world/blob/master/pictures/Screenshot%20from%202015-09-29%2017_22_12.png?raw=true)
 
-#
-![](https://lh5.googleusercontent.com/_7BwtvuJDT9TKAWb2gbNFBcLaXOz6YlTkPK6iTohYVOGdMxlTaO_VU2ZFaGvjkrTZlT6NWSDSttRb30=w1831-h805)
-
-
-
-##Amplifying
-Signal amplification performs two important functions:   
-1. Increases the resolution of the input signal  
-2. Increases its signal-to-noise ratio.
+#Example 2
+As the only function of MCU is processing the signal, buffer is necessary to drive objects/devices(like LEDs and motors) with power system.  
+![](https://github.com/wszk1992/hello-world/blob/master/pictures/Capture.PNG?raw=true)
 
 Commonly used amplifiers on signal on conditioning include sample and hold amplifiers, peak detectors, log amplifiers, antilog amplifiers, instrumentation amplifiers and programmable gain amplifiers.
 
