@@ -13,4 +13,28 @@ As the only function of MCU is processing the signal, buffer, as a signal condit
 
 #Combined Examples
 Through combining Ex1 and Ex2, we get a complete project about using photoresistance to control LEDs.
- ![](https://github.com/wszk1992/hello-world/blob/master/pictures/Capture1.PNG?raw=true)
+ ![](https://github.com/wszk1992/hello-world/blob/master/pictures/Capture1.PNG?raw=true)  
+Codes in Arduino:
+```
+//Using photoresistance to control 2 LEDs.  
+const int VccPin = A9;  
+const int analogInPin = A5;  // Analog input pin that the potentiometer is attached to  
+int sensorValue = 0;        // value read from the pot  
+int outputValue = 0;        // value output to the PWM (analog out)  
+int ledPin = 9;  
+void setup() {  
+}  
+void loop() {  
+  analogWrite(VccPin,255);  
+  // read the analog in value:  
+  sensorValue = analogRead(analogInPin);   
+  // map it to the range of the analog out:  
+  outputValue = map(sensorValue, 0, 1023, 0, 255);  
+  if(outputValue>=100)  
+     analogWrite(ledPin, 255);  
+  else  
+    analogWrite(ledPin, 0);  
+  // wait 2 milliseconds before the next loop  
+  delay(2);  
+}    
+```
