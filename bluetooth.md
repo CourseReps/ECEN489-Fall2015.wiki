@@ -2,6 +2,8 @@
 ## Arduino HC-06 Bluetooth Module
 
 ### setup
+
+Code:
 `#include <SoftwareSerial.h>
 
 SoftwareSerial BTSerial(11,10);
