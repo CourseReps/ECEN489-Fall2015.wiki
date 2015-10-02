@@ -41,41 +41,26 @@ The project is now ready to use QCustomPlot. Place a regular QWidget on your for
 ![](http://i62.tinypic.com/2w3cdo9.png)  
 ![](http://i61.tinypic.com/6sx3xk.png)  
 
-Next we are going to use the Qt Designer to add widgets.
-
-1. double click notepad.ui file to launch the Qt designer
-2. drag and drop **Text Edit** and **Push Button** to the main form
-3. double-click the push button to change the text
-4. In the **properties** pane, change the **object name** value to **quitButton**
-5. Press **Ctrl+A or Cmd+A** to select widgets and click **Vertical Layout**
-
-![](http://doc.qt.io/qt-5/images/gs2.png)
+You won't see any immediate visual changes in QtCreator (or QtDesigner), but while running the application, you will see an empty plot with axes and grid lines.  
 
 ***
 
-###Adding Push Buttons
+###Basic Plotting
 
-We have to add a slot to the connect the **Quit button** we've already added.
+1. First, you create a graph with QCustomPlot::addGraph.  
+2. Then you assign the graph some data points (e.g. as a pair of QVector<double>s for x and y values) and define the look of the graph (line style, scatter symbol, color, line pen, scatter size, filling...).  
+3. Finally, call QCustomPlot::replot. Note that replot will be called automatically when the widget is resized and when the built-in user interactions are triggered (e.g. dragging axis ranges with mouse and zooming with mouse wheel). 
+**By default, QCustomPlot has four axes: xAxis, yAxis, xAxis2, yAxis2 of type QCPAxis, corresponding to the bottom, left, top and right axis. Their range (QCPAxis::setRange) defines which portion of the plot is currently visible.**
 
-1. Go to the Qt design window
-2. Right click on the button and select **Go to slot > clicked()**
+Here's a minimal example, customPlot is a pointer to the QCustomPlot widget:
+![](http://i58.tinypic.com/1905f7.png)  
 
-This adds a slot to the notepad.h header file.
-
-     private slots:
-         void on_quitButton_clicked();
-
-Next, got to the notepad.cpp file to modify the private function executed. Add **qApp->quit();** to the function body.
-
-     void Notepad::on_quitButton_clicked()
-     {
-         qApp->quit();
-     }
-
+The output should look something like shown below:  
+![](http://i58.tinypic.com/ngy4jb.png)  
 ***
 
-###Adding Menu Items
-
+###Example
+![](http://i58.tinypic.com/2z7om7k.png)  
 You can add dropdown menus to the window. Before doing this, the following 4 classes need to be included in the notepad.cpp file
 
 * **#include < QFileDialog >**
