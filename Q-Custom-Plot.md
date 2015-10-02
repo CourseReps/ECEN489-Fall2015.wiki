@@ -82,8 +82,8 @@ The screenshots below show what can be achieved with QCustomPlot in only a few l
            from ../JIGS-FILE-SHARING-master/MainFrame.cpp:5:
         /home/shaarad/Qt5.0.0/5.0.0/gcc_64/include/QtGui/qopengl.h:98: 
            error: GL/gl.h: No such file or directory  
-* Make Sure The Repo Sources Are Up to Date: **sudo apt-get update**  
-* **sudo apt-get install mesa-common-dev**  
+Make Sure The Repo Sources Are Up to Date: **sudo apt-get update**  
+**sudo apt-get install mesa-common-dev**  
   **sudo apt-get install libgl1-mesa-dev libglu1-mesa-dev**  
 3. Install **qmake-qt4** first if you want to compile through qmake.
 ***
