@@ -72,7 +72,16 @@ The screenshots below show what can be achieved with QCustomPlot in only a few l
 ###Caution
 1. If you are using Qt version 5.0 upwards, you need to add printsupport to the QT variable in your .pro file. In the case shown above, this is done after a greaterThan(QT_MAJOR_VERSION, 4) conditional.  
 ![](http://i59.tinypic.com/e6eyo7.png)  
-2. 
+2. {  
+    /home/shaarad/Qt5.0.0/5.0.0/gcc_64/include/QtGui/qopenglcontext.h:60:
+  In file included from ../../../Qt5.0.0/5.0.0/gcc_64/include/QtGui/qopenglcontext.h:60:0,
+/home/shaarad/Qt5.0.0/5.0.0/gcc_64/include/QtGui/QtGui:33:
+  from ../../../Qt5.0.0/5.0.0/gcc_64/include/QtGui/QtGui:33,
+/home/shaarad/Documents/JIGS/JIGS-FILE-SHARING-master/MainFrame.cpp:5:
+  from ../JIGS-FILE-SHARING-master/MainFrame.cpp:5:
+/home/shaarad/Qt5.0.0/5.0.0/gcc_64/include/QtGui/qopengl.h:98: 
+  error: GL/gl.h: No such file or directory                  
+   }    
 ***
 
 ##References
