@@ -21,9 +21,9 @@ Have a look at the Setting Up and the Basic Plotting tutorials to get started.
 
 ###Set Up
 
-Qt creator includes an application wizard that aids in the initial process. This is a basic tutorial on how to create a basic notepad widget.
+Download the QCP:
 
-![](http://doc.qt.io/qt-5/images/gs-project1.png)
+![](file:///home/henryyu/Pictures/Screenshot%20from%202015-10-02%2011:31:53.png)
 
 **Applications > Qt Widgets Application > Choose**
 
