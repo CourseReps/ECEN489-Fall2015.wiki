@@ -11,14 +11,15 @@ QCustomPlot can export to various formats such as vectorized PDF files and raste
   
 Have a look at the Setting Up and the Basic Plotting tutorials to get started.  
 
-###Q Custom Plot Essentials
-* [Qt Creator Manual]
-* [Module]
-* [Classes]
+##Q Custom Plot Tutorials && Instructions
+* Set Up
+* Basic Plotting
+* Example
+* Caution
 
 ***
 
-###Creating a Widget
+###Set Up
 
 Qt creator includes an application wizard that aids in the initial process. This is a basic tutorial on how to create a basic notepad widget.
 
