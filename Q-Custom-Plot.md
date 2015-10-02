@@ -1,9 +1,8 @@
-#About
+#Q Custom Plot
 
-Qt is an open-source, cross-platform application toolkit that used to develop application software. The term "cross-platform" refers to the idea that the software can be run on multiple device platforms.
+QCustomPlot is a Qt C++ widget for plotting and data visualization. It has no further dependencies and is well documented. This plotting library focuses on making good looking, publication quality 2D plots, graphs and charts, as well as offering high performance for realtime visualization applications. Have a look at the Setting Up and the Basic Plotting tutorials to get started.
 
-Qt uses standard C++ with an added language construct to make widget implementation easier. It includes about 1000 C++ library classes. It comes with its own IDE known as Qt Creator.
-
+QCustomPlot can export to various formats such as vectorized PDF files and rasterized images like PNG, JPG and BMP. All outputs look consistent across the supported formats. QCustomPlot is the solution for displaying of realtime data inside the application as well as producing high quality plots for other media.
 ###Qt Essentials
 * [Qt Creator Manual](http://doc.qt.io/qtcreator/index.html)
 * [Module](http://doc.qt.io/qt-5/qtmodules.html)
