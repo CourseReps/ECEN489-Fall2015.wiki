@@ -13,9 +13,9 @@ Have a look at the Setting Up and the Basic Plotting tutorials to get started.
 
 ##Q Custom Plot Tutorials && Instructions
 ###[Set Up](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Q-Custom-Plot#set-up-1)
-###[Basic Plotting](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Q-Custom-Plot#qtcreator-user)
-###[Example](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Q-Custom-Plot#basic-plotting-1)
-###Caution
+###[Basic Plotting](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Q-Custom-Plot#basic-plotting-1)
+###[Example](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Q-Custom-Plot#example-1)
+###[Caution](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Q-Custom-Plot#caution-1)
 
 ***
 
