@@ -25,17 +25,21 @@ Download the QCP:
 
 ![](http://i61.tinypic.com/1zl9kkh.png)
 
-**Applications > Qt Widgets Application > Choose**
+Getting QCustomPlot to work with your application is very easy:  
+* Get the latest version of QCustomPlot from the download section.  
+* Use the qcustomplot.h and qcustomplot.cpp file like any other ordinary class file.  
+  
+###QtCreator User  
+Right click on the root entry of your project in the left sidebar and choose Add Existing Files...
+![](http://i58.tinypic.com/2mxr9rc.png)
 
-![](http://doc.qt.io/qt-5/images/gs-project2.png)
+In the appearing file dialog, select the qcustomplot.h and qcustomplot.cpp files, to add them to your project. If this is done, your project structure and .pro file should look something like this:  
+![](http://i62.tinypic.com/a0w41u.png)  
+If you are using Qt version 5.0 upwards, you need to add printsupport to the QT variable in your .pro file. In the case shown above, this is done after a greaterThan(QT_MAJOR_VERSION, 4) conditional.  
 
-The Widgets App creates a project with the following files:
-
-- notepad.pro: the project file.
-- main.cpp: the main source file for the application.
-- notepad.cpp: the source file of the notepad class of the Notepad widget.
-- notepad.h: the header file of the notepad class for the Notepad widget.
-- notepad.ui: the UI form for the Notepad widget.
+The project is now ready to use QCustomPlot. Place a regular QWidget on your form in the desired location. Right click on it and hit Promote to...  
+![](http://i62.tinypic.com/2w3cdo9.png)  
+![](http://i61.tinypic.com/6sx3xk.png)  
 
 Next we are going to use the Qt Designer to add widgets.
 
