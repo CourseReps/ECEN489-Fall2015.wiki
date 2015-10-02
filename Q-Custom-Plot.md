@@ -76,11 +76,11 @@ The screenshots below show what can be achieved with QCustomPlot in only a few l
     
         /home/shaarad/Qt5.0.0/5.0.0/gcc_64/include/QtGui/qopenglcontext.h:60:
            In file included from ../../../Qt5.0.0/5.0.0/gcc_64/include/QtGui/qopenglcontext.h:60:0,
-       /home/shaarad/Qt5.0.0/5.0.0/gcc_64/include/QtGui/QtGui:33:
+        /home/shaarad/Qt5.0.0/5.0.0/gcc_64/include/QtGui/QtGui:33:
            from ../../../Qt5.0.0/5.0.0/gcc_64/include/QtGui/QtGui:33,
-       /home/shaarad/Documents/JIGS/JIGS-FILE-SHARING-master/MainFrame.cpp:5:
+        /home/shaarad/Documents/JIGS/JIGS-FILE-SHARING-master/MainFrame.cpp:5:
            from ../JIGS-FILE-SHARING-master/MainFrame.cpp:5:
-       /home/shaarad/Qt5.0.0/5.0.0/gcc_64/include/QtGui/qopengl.h:98: 
+        /home/shaarad/Qt5.0.0/5.0.0/gcc_64/include/QtGui/qopengl.h:98: 
            error: GL/gl.h: No such file or directory  
 
 ***
