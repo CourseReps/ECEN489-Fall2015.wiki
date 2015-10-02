@@ -72,7 +72,8 @@ The screenshots below show what can be achieved with QCustomPlot in only a few l
 ###Caution
 1. If you are using Qt version 5.0 upwards, you need to add printsupport to the QT variable in your .pro file. In the case shown above, this is done after a greaterThan(QT_MAJOR_VERSION, 4) conditional.  
 ![](http://i59.tinypic.com/e6eyo7.png)  
-2.   
+2.Clients BroadCast JSON Message  
+  
     {  
     	"DeviceId":   "XXXX"   
         "DeviceKey":  "encrypted Device Specific Key"   // Key is used for authentication of client
@@ -80,6 +81,7 @@ The screenshots below show what can be achieved with QCustomPlot in only a few l
         "ClientIP":  "123456789"                
          
     }    
+   
    
 ***
 
