@@ -11,7 +11,7 @@ QCustomPlot can export to various formats such as vectorized PDF files and raste
   
 Have a look at the Setting Up and the Basic Plotting tutorials to get started.  
 
-##Q Custom Plot Tutorials && Instructions
+##QCustomPlot Tutorials && Instructions
 ###[Set Up](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Q-Custom-Plot#set-up-1)
 ###[Basic Plotting](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Q-Custom-Plot#basic-plotting-1)
 ###[Example](https://github.com/CourseReps/ECEN489-Fall2015/wiki/Q-Custom-Plot#example-1)
