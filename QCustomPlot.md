@@ -21,7 +21,7 @@ Have a look at the Setting Up and the Basic Plotting tutorials to get started.
 
 ###Set Up
 
-Download the QCP:
+Download the QCP:  
 
 ![](http://i61.tinypic.com/1zl9kkh.png)
 
