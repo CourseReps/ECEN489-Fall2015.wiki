@@ -12,10 +12,10 @@ QCustomPlot can export to various formats such as vectorized PDF files and raste
 Have a look at the Setting Up and the Basic Plotting tutorials to get started.  
 
 ##Q Custom Plot Tutorials && Instructions
-* Set Up
-* Basic Plotting
-* Example
-* Caution
+* ###Set Up
+* ###Basic Plotting
+* ###Example
+* ###Caution
 
 ***
 
