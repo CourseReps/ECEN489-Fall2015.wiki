@@ -23,7 +23,7 @@ Have a look at the Setting Up and the Basic Plotting tutorials to get started.
 
 Download the QCP:
 
-![](file:///home/henryyu/Pictures/Screenshot%20from%202015-10-02%2011:31:53.png)
+![](http://i61.tinypic.com/1zl9kkh.png)
 
 **Applications > Qt Widgets Application > Choose**
 
