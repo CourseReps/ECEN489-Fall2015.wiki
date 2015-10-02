@@ -35,13 +35,13 @@ Right click on the root entry of your project in the left sidebar and choose Add
 
 In the appearing file dialog, select the qcustomplot.h and qcustomplot.cpp files, to add them to your project. If this is done, your project structure and .pro file should look something like this:  
 ![](http://i62.tinypic.com/a0w41u.png)  
-If you are using Qt version 5.0 upwards, you need to add printsupport to the QT variable in your .pro file. In the case shown above, this is done after a greaterThan(QT_MAJOR_VERSION, 4) conditional.  
 
 The project is now ready to use QCustomPlot. Place a regular QWidget on your form in the desired location. Right click on it and hit Promote to...  
 ![](http://i62.tinypic.com/2w3cdo9.png)  
 ![](http://i61.tinypic.com/6sx3xk.png)  
 
 You won't see any immediate visual changes in QtCreator (or QtDesigner), but while running the application, you will see an empty plot with axes and grid lines.  
+![](http://i60.tinypic.com/xmkem8.png)  
 
 * Running the examples  
 The QCustomPlot.tar.gz package in the download section contains the example projects ready to be compiled. Just extract the whole package to a new directory, navigate inside the example directories and run qmake; make. Alternatively you can open the .pro files in QtCreator and work with the examples from there.
@@ -70,8 +70,9 @@ The screenshots below show what can be achieved with QCustomPlot in only a few l
 ***
 
 ###Caution
-
-
+1. If you are using Qt version 5.0 upwards, you need to add printsupport to the QT variable in your .pro file. In the case shown above, this is done after a greaterThan(QT_MAJOR_VERSION, 4) conditional.  
+![](http://i59.tinypic.com/e6eyo7.png)  
+2. 
 ***
 
 ##References
