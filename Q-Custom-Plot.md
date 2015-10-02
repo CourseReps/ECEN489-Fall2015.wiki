@@ -1,12 +1,20 @@
 #Q Custom Plot
 
-QCustomPlot is a Qt C++ widget for plotting and data visualization. It has no further dependencies and is well documented. This plotting library focuses on making good looking, publication quality 2D plots, graphs and charts, as well as offering high performance for realtime visualization applications. Have a look at the Setting Up and the Basic Plotting tutorials to get started.
+QCustomPlot is a Qt C++ widget for plotting and data visualization.  
+  
+##Feature  
+* No further dependencies and is well documented  
+* Focuses on making good looking, publication quality 2D plots, graphs and charts
+* Offering high performance for realtime visualization applications  
+  
+QCustomPlot can export to various formats such as vectorized PDF files and rasterized images like PNG, JPG and BMP. All outputs look consistent across the supported formats. QCustomPlot is the solution for displaying of realtime data inside the application as well as producing high quality plots for other media.  
+  
+Have a look at the Setting Up and the Basic Plotting tutorials to get started.  
 
-QCustomPlot can export to various formats such as vectorized PDF files and rasterized images like PNG, JPG and BMP. All outputs look consistent across the supported formats. QCustomPlot is the solution for displaying of realtime data inside the application as well as producing high quality plots for other media.
-###Qt Essentials
-* [Qt Creator Manual](http://doc.qt.io/qtcreator/index.html)
-* [Module](http://doc.qt.io/qt-5/qtmodules.html)
-* [Classes](http://doc.qt.io/qt-5/modules-cpp.html)
+###Q Custom Plot Essentials
+* [Qt Creator Manual]
+* [Module]
+* [Classes]
 
 ***
 
