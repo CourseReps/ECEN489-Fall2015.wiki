@@ -43,6 +43,9 @@ The project is now ready to use QCustomPlot. Place a regular QWidget on your for
 
 You won't see any immediate visual changes in QtCreator (or QtDesigner), but while running the application, you will see an empty plot with axes and grid lines.  
 
+* Running the examples  
+The QCustomPlot.tar.gz package in the download section contains the example projects ready to be compiled. Just extract the whole package to a new directory, navigate inside the example directories and run qmake; make. Alternatively you can open the .pro files in QtCreator and work with the examples from there.
+
 ***
 
 ###Basic Plotting
@@ -57,83 +60,22 @@ Here's a minimal example, customPlot is a pointer to the QCustomPlot widget:
 
 The output should look something like shown below:  
 ![](http://i58.tinypic.com/ngy4jb.png)  
+
 ***
 
-###Example
+###Example  
+The screenshots below show what can be achieved with QCustomPlot in only a few lines. To view the code, click on the respective image.  
 ![](http://i58.tinypic.com/2z7om7k.png)  
-You can add dropdown menus to the window. Before doing this, the following 4 classes need to be included in the notepad.cpp file
-
-* **#include < QFileDialog >**
-* **#include < QFile >**
-* **#include < QMessageBox >**
-* **#include < QTextStream >**
-
-Now follow the steps to add menu items and tool buttons to the main window.
-1. Go to the Qt designer
-2. Double click the text **Type Here**
-3. Enter *File*
-4. In the dropdown menu, enter **Open** and **Save**
-5. Right click on an action and select **Go to slot > triggered()**
-
-![](http://doc.qt.io/qt-5/images/gs3.png)
-
-Edit the Open trigger slot in the notepad.cpp file to look like the following:
-
-     void Notepad::on_actionOpen_triggered()
-     {
-         QString fileName = QFileDialog::getOpenFileName(this, tr("Open File"), QString(),
-                 tr("Text Files (*.txt);;C++ Files (*.cpp *.h)"));
-
-         if (!fileName.isEmpty()) {
-             QFile file(fileName);
-             if (!file.open(QIODevice::ReadOnly)) {
-                 QMessageBox::critical(this, tr("Error"), tr("Could not open file"));
-                 return;
-             }
-             QTextStream in(&file);
-             ui->textEdit->setText(in.readAll());
-             file.close();
-         }
-     }
-
-Edit the Save trigger slot in the notepad.cpp file to look like the following:
-
-     void Notepad::on_actionSave_triggered()
-     {
-         QString fileName = QFileDialog::getSaveFileName(this, tr("Save File"), QString(),
-                 tr("Text Files (*.txt);;C++ Files (*.cpp *.h)"));
-
-         if (!fileName.isEmpty()) {
-             QFile file(fileName);
-             if (!file.open(QIODevice::WriteOnly)) {
-                 // error message
-             } else {
-                 QTextStream stream(&file);
-                 stream << ui->textEdit->toPlainText();
-                 stream.flush();
-                 file.close();
-             }
-         }
-     }
-
-
-This creates two dialogs allowing the user to open and save information.
-
-![](http://doc.qt.io/qt-5/images/gs4.png)  ![](http://doc.qt.io/qt-5/images/gs4.png)
 
 ***
 
-###Building and Running the Project
+###Caution
 
-You may build and run the project using through Qt Creator by selecting **Build > Build Project Notepad** or from a command line by adding the project file (___.pro) to the directory in which the .cpp is contained then inputing the following shell commands:
-
-     qmake
-     make
 
 ***
 
 ##References
 
-* [Qt App. Development Website](http://www.qt.io/application-development/#section-6)
-* [Qt Examples and Tutorials](http://doc.qt.io/qt-5/qtexamplesandtutorials.html)
-* [Dowload Qt](http://www.qt.io/download-open-source/)
+* [QCustomPlot Intro](http://www.qcustomplot.com/)
+* [Getting started graph with qtcustomplot in QT 5.1](https://www.youtube.com/watch?v=DdIGrS9OBtM)
+* [Dowload QCustomPlot](http://www.qcustomplot.com/index.php/download)
