@@ -7,7 +7,11 @@
 
 
 ## Hardware
-
+Calibrating water flow sensor
+Calibrating pump
+Using IR sensor
+Using relay
+Planning and soldering protoboard
 
 ## Interfaces and Networking
 
