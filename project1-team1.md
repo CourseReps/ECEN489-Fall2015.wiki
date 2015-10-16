@@ -1,7 +1,7 @@
 # Project 1 - Team 1
 ## Sensing, Actuation, and Data Visualization
 ### Members and Responsibilities
-* Kartic Kaveripuram Ramasamy
+* Kartic Bhargav
 * Abhay Anand
 * Cooper Rehn - hardware
 
