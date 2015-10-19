@@ -19,7 +19,20 @@ Currently the circuit is not soldered to the protoboard. this is due to the wron
 The Teensy sketch is located in /ECEN489-Fall2015/Students/Cooper95/Project 1, and this includes the bluetooth communication done by Abhay, and a temporary way to give serial commands for demonstration purposes.
 
 ## Interfaces and Networking
+* Programming IDE: Qt (NUC software) and Arduino IDE (Teensy)
+* Bluetooth Module: HC-06
+* Bluetooth connection protocol between HC-06 and NUC: RFCOMM
+* Client-Server communication among NUCs: TCP/IP
 
+The Bluetooth module (HC-06) is configured as a serial i/o device with the Teensy. Any communication between Teensy and HC-06 is just a Serial.Read/Write.
+The Teensy is programmed to listen to "get_data" from the bluetooth receive. Once this string is detected, the current IRRange, PumpRate, FlowRate and SolenoidState data are sent serially to HC-06, which in-turn, transmits it.
+
+The NUC runs a Qt program that connects to HC-06 reads the data and plots the values in one thread and another thread connects to a central server and sends these values in JSON format.
+
+### Thread 1
+"get_data" command is sent via Bluetooth to HC-06 and the application listens for IRRange, PumpRate, FlowRate and SolenoidState data (in that order). This data is parsed and stored locally in JSON format. Timestamp of this message is recorded and is added to the JSON file. These values are then plotted in 3 separate graphs showing the changes in IRRange, PumpRate and FlowRate over time.
+
+###Thread 2
+This thread reads the locally created JSON file and upon server request, sends these values as a JSON file to the requesting server.
 
 ## Data Visualization
-
