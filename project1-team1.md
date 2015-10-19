@@ -18,7 +18,7 @@ Currently the circuit is not soldered to the protoboard. this is due to the wron
 
 The Teensy sketch is located in /ECEN489-Fall2015/Students/Cooper95/Project 1, and this includes the bluetooth communication done by Abhay, and a temporary way to give serial commands for demonstration purposes.
 
-## Interfaces and Networking
+## Interfaces and Networking - Client
 * Programming IDE: Qt (NUC software) and Arduino IDE (Teensy)
 * Bluetooth Module: HC-06
 * Bluetooth connection protocol between HC-06 and NUC: RFCOMM
@@ -34,5 +34,7 @@ The NUC runs a Qt program that connects to HC-06 reads the data and plots the va
 
 ###Thread 2
 This thread reads the locally created JSON file and upon server request, sends these values as a JSON file to the requesting server.
+
+## Interfaces and Networking - Server
 
 ## Data Visualization
