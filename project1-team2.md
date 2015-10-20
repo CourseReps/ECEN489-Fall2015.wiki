@@ -22,3 +22,14 @@ The central server communicates with all the NUC's using tcp connection and poll
 
 
 ## Data Visualization
+IDE: Qt creator 3.5.0 (Qt 5.5.0 for Linux 64-bit) with QcustomPlot widget 
+
+In the part of Data Visualization, datas in database are shown in visualizing interface. There are three graphs and one switch in the interface:    
+
+* Graph 1: Show the curves of flow rate on time 
+* Graph 2: Show the curves of pump rate on time 
+* Graph 3: Show the curves of distance on time
+* Switch: Show the state(open/close) of solenoid
+
+For the client, each graph has one curve showing the data got from each local hardware.    
+For the central server, each graph has the whole curves from different clients.
