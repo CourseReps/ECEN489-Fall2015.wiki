@@ -31,7 +31,9 @@ The Bayes filter can be divided into two steps
 ![](http://i58.tinypic.com/2qa4oed.gif)
 	
 	
-The Bayes filter is just a general framework for recursive state estimation. It doesn't tell how to calculate those integrals and it doesn't tell about the models and the distributions involved. one specific implementation of Bayes Filter is the Kalman filter. Kalman filter can be explained from various viewpoints but here it is explained using the Bayesian framework.
+The Bayes filter is just a general framework for recursive state estimation. It doesn't tell how to calculate those integrals and it doesn't tell about the models and the distributions involved. 	
+	
+one specific implementation of Bayes Filter is the Kalman filter. Kalman filter can be explained from various viewpoints but here it is explained using the Bayesian framework.
 		
 ### Kalman Filter
 The kalman filter assumes that the distributions are Gaussian and the process model and the observation model are linear. If models are linear, then the kalman filter is the optimal estimator (i.e., there is no better way of estimating).	
@@ -58,7 +60,7 @@ So, Now we can write the process model P(ft|ft-1,pt) under the above gaussian no
 & the observation model P(Zt|ft) as		
 	
  
-The mean and covariance of the flow rate at time t is given by the following equations and  the estimated value of the flow rate at time t is given by mean.	
+After performing some calculations, the mean and covariance of the flow rate at time t is given by the following equations and the estimated value of the flow rate at time t is given by mean.	
 	
 __Prediction Step__ 	
 	
