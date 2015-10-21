@@ -9,7 +9,11 @@ PID stands for "Proportional-Integral-Derivative". These refer to the three term
 
 The proportional term is simply the difference between the input and the setpoint multiplied by a calibrated coefficient, Kp. This will get the output most of the way, but will hold just below the desired setpoint. As the setpoint is approached, the error goes to 0, which would in turn drive the output to 0. For this reason, the integral term is used.
 
+By adding a constant term to the proportional control, one can tune the controller to eliminate the error after a steady-state is reached. However, once a disturbance is introduced to this system, it will never recover back to the set point; there will always be an offset error.
+
 The integral term consists of a coefficient, Ki, multiplied by the time integral of the error. This allows the controller to drive the process all the way to the setpoint, with little error.
+
+As long as some error is present, the integral of that error will be changing. This means that a steady-state cannot be reached until the point value is equal to the set point.
 
 With P and I, the setpoint can be reached, but there will often be significant overshoot. A derivative term can significantly reduce overshoot and settling time. The derivative term is another coefficient, Kd, multiplied by the slope of the error over time. Derivative terms are not always used as they are sensitive to noise and can cause stability problems.
 
