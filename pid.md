@@ -17,6 +17,9 @@ As long as some error is present, the integral of that error will be changing. T
 
 With P and I, the setpoint can be reached, but there will often be significant overshoot. A derivative term can significantly reduce overshoot and settling time. The derivative term is another coefficient, Kd, multiplied by the slope of the error over time. Derivative terms are not always used as they are sensitive to noise and can cause stability problems.
 
+###Response to disturbance
+![Response](http://blog.opticontrols.com/wp-content/uploads/2011/03/P-PI-PID-Responses.png)
+
 ## Tuning
 For the most precise tuning, software tools can be purchased to calculate the necessary coefficients. This can be expensive however, and for simple/low-cost systems, manual tuning is often used. For a quick, rule-of-thumb calculation, the Ziegler-Nichols method can be used:
 
