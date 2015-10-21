@@ -23,7 +23,7 @@ For a PID controller: Kp = 0.6Ku, Ki = 2Kp/Tu, Kd = KpTu/8
 
 These can be used as starting points and then fine tuning can be performed as needed for the particular system of interest.
 
-### Discrete version
+## Discrete version
 Things like integrals and derivatives assume continuous time. In practice, though, we are often sampling values from an ADC or something similar. This leads us to a discrete-time equivalent: the PSD controller (proportional, sum, difference), as summation is the equivalent of integration, and a difference is equivalent to a derivative.
 
 ##Arduino Example
