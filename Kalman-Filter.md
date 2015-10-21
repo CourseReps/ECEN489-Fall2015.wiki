@@ -23,8 +23,12 @@ where
 	
 The Bayes filter can be divided into two steps 	
    1. Prediction Step		
+	
+![](http://i58.tinypic.com/29mkrbl.jpg)
    	
-   2. Correction Step	
+   2. Correction Step		
+	
+![](http://i58.tinypic.com/2qa4oed.gif)
 	
 	
 The Bayes filter is just a general framework for recursive state estimation. It doesn't tell how to calculate those integrals and it doesn't tell about the models and the distributions involved. one specific implementation of Bayes Filter is the Kalman filter. Kalman filter can be explained from various viewpoints but here it is explained using the Bayesian framework.
