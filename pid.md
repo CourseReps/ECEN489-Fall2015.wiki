@@ -2,6 +2,8 @@
 
 PID control is a form of closed-loop control that determines its output based on the difference between the current value of a variable and the desired value. An advantage of the PID controller is that it requires no knowledge of the process it is attempting to control. All that is needed is a simple calibration of up to 3 coefficients.
 
+![PID diagram](https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/PID_en_updated_feedback.svg/600px-PID_en_updated_feedback.svg.png)
+
 ## Theory
 PID stands for "Proportional-Integral-Derivative". These refer to the three terms in the equation for determining the output of the controller.
 
@@ -20,6 +22,9 @@ For a PI controller: Kp = 0.45Ku, Ki = 1.2Kp/Tu
 For a PID controller: Kp = 0.6Ku, Ki = 2Kp/Tu, Kd = KpTu/8  
 
 These can be used as starting points and then fine tuning can be performed as needed for the particular system of interest.
+
+### Discrete version
+Things like integrals and derivatives assume continuous time. In practice, though, we are often sampling values from an ADC or something similar. This leads us to a discrete-time equivalent: the PSD controller (proportional, sum, difference), as summation is the equivalent of integration, and a difference is equivalent to a derivative.
 
 ##Arduino Example
     /********************************************************
