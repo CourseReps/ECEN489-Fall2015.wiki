@@ -75,6 +75,6 @@ Where
 	B is the slope of the flow rate vs pump rate curve and	
 	C = 1 and	
 	Q and R are choosen randomly and	
-	Initial value of mean and covariance can be choosen random but not zero and 	
+	Initial value of mean is zero and covariance can be choosen random but not zero and 	
 	zt is the measurement from flow sensor at time t 
 	
