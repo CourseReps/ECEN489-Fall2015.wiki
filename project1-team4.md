@@ -19,7 +19,7 @@ Four sensors are used to read through the Teensy using the digitalRead/analogRea
 
 The four sensors are being read through Bluetooth communication, HC-06, and read using blueman functionalities on Ubuntu. The NUC reads and records the values every second and sends the Team ID, IR Sensor reading, Flow Rate, Pump PWM reading, and Solenoid state (relay) into the SQlite database. 
 
-The Flow Sensor was implemented using a hall sensor to detect the frequency of the rotations of the internal fan. There is a delay of 1 second in between measurements and the quantity is printed out in L/hour. The output was converted into L/min to compared to the results gathered from timing how long it took to fill a 500mL bottle. 
+The Flow Sensor is implemented using a hall sensor to detect the frequency of the rotations of the internal fan. There is a delay of 1 second in between measurements and the quantity is printed out in L/hour. The output was converted into L/min to compared to the results gathered from timing how long it took to fill a 500mL bottle. 
 
 The pump is controlled using Pulse Width Modulation (PWM) ranging from values 0-255. For the testing of the flow rate of the pump, the pump rate was maxed at a value of 255. A more robust version of the PWM code to control the flow rate was implemented after testing. No testing was completed on comparing the flow rate from the flow sensor to actual timing of filling a bottle for various flow rates. 
 
