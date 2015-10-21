@@ -1,13 +1,13 @@
 While calibrating the water flow sensor, we observed that the plot between flow rate and pump rate is not linear due to some noise or error in our measurements of flow rate or due to some process noise. The process model and the observation model of the flow rate after considering noise becomes
 		
 
-![models](http://i60.tinypic.com/33k3m2d.gif)			
+![models](http://i60.tinypic.com/16avfrm.gif)			
 	
-As there is some noise involved in our system, the flow rate at time t is not deterministic. So ,we need a method to estimate the true value of the flow rate at time t given sensor observations (z) and control inputs (pumprate (p)).	
+As there is some noise involved in our system, the flow rate at time t is not deterministic. So, we need a method to estimate the true value of the flow rate at time t given sensor observations (z) and control inputs (pumprate (p)).	
 		
 ### Bayes Filter	
 
-Bayes Filter is one technique to do state estimation. It estimates the probability distribution of the state of the system (i.e., flowrate) given a sequence of sensor observations(z) and sequence of control inputs(p).	
+Bayes Filter is one technique to do state estimation. It estimates the probability distribution of the state of the system (i.e., flowrate) given a sequence of sensor observations(z) and sequence of control inputs(p) i.e.,	
 	
 ![](http://i59.tinypic.com/2gv1mqa.gif)		
 	
