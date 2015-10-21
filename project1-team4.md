@@ -9,6 +9,7 @@
 
 ## Hardware
 The hardware used in this project consisted of the NUC, Teensy, and the circuit board for regulating and connecting the sensors to the Teensy. Ubuntu was installed onto the NUC along with the necessary software programs such as QT and blueman to help read the values from bluetooth consistently. 
+The schematic for the components and the micro-controller is [here.](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/kaimen.walters/projects/1project/Project1_Schematic.pdf) 
 
 ## Interfaces and Networking
 Four sensors are used to read through the Teensy using the digitalRead/analogRead function.
