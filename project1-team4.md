@@ -8,7 +8,7 @@
 
 
 ## Hardware
-The hardware used in this project consisted of the NUC, Teensy, and the circuit board for regulating and connecting the sensors to the Teensy. Ubuntu was installed onto the NUC along with the necessary software programs such as QT and blueman to help read the values from bluetooth consistently. 
+The hardware used in this project consisted of the NUC, Teensy, and the circuit board for regulating and connecting the sensors to the Teensy. Ubuntu was installed onto the NUC along with the necessary software programs such as SQLite, Boost libraries, and blueman to help read the values from bluetooth consistently. 
 The schematic for the components and the micro-controller is [here.](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/kaimen.walters/projects/1project/Project1_Schematic.pdf) 
 
 ## Interfaces and Networking
@@ -26,6 +26,12 @@ The pump is controlled using Pulse Width Modulation (PWM) ranging from values 0-
 
 To control the relay, a transistor is needed to supply the necessary voltage of 5v at the appropriate time since the relay would not function properly with the 3.3v supply from the Teensy.
 
-## Data Visualization
+## Data Storage and Visualization
 
 A storyboard of the layout was developed on paper and reviewed with team members as well as the other teams to determine a universal look.
+
+This is comprised of a single graph for each of the four sensors, with a plot/line for each of the "devices". This way, someone can view the relative values of all devices in pseudo-real time.
+
+The visualization component was written in C++ using QCustomPlot/Qt. It pulls its values from an SQLite database, which is populated by a client program. The client program polls the available NUCs, each of which is running a server program which will provide a set of the most recent readings for its connected sensors. This information is then pushed to the aforementioned database.
+
+Locally, each NUC should be keeping a database of only its local sensors' values, so that it is able to quickly respond to any requests for data.
