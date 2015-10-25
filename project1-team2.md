@@ -10,7 +10,9 @@
 
 To measure the flow rate from hall sensor, the teensy program uses a interrupt that is called upon receiving a rising edge from hall sensor and  counts the number of times that interrupt is called for one second. The count is multiplied with a constant(0.053) to get the flow rate in _ml/sec_.		
 	
-The hall sensor is calibrated by measuring the flow rate six times as the voltage supplied to pump increases from 2 to 9 periodically. The following plot between flow rate and the pump rate shows the measured flow rate values at different pump rates and a linear first degree polynomial that fits the data points. The curve fitting code and the database can be found [here]()	
+The hall sensor is calibrated by measuring the flow rate six times as the voltage supplied to pump increases from 2 to 9 periodically. The following plot between flow rate and the pump rate shows the measured flow rate values at different pump rates and a linear first degree polynomial that fits the data points. The curve fitting code and the database can be found [here](https://github.com/CourseReps/ECEN489-Fall2015/tree/master/Students/epranaykumar/project1)		
+	
+![](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/epranaykumar/project1/flowrate_curve.png)
 	
 
 	
@@ -39,7 +41,7 @@ The hall sensor is calibrated by measuring the flow rate six times as the voltag
 	
 3. The central server communicates with all the NUC's using tcp connection and polls the NUC's periodically to get the latest data from the NUC's database till that timestamp and upon receiving the latest data, it stores them into a database.
 	
-The programs for above can be found [here]().
+The programs for above can be found [here](https://github.com/CourseReps/ECEN489-Fall2015/tree/master/Students/epranaykumar/project1).
 
 ## Data Visualization
 IDE: Qt creator 3.5.0 (Qt 5.5.0 for Linux 64-bit) with QcustomPlot widget 
