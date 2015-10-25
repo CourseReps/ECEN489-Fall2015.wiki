@@ -76,5 +76,11 @@ Where
 	C = 1 and	
 	Q and R are choosen randomly and	
 	Initial value of mean is zero and covariance can be choosen random but not zero and 	
-	zt is the measurement from flow sensor at time t 
+	zt is the measurement from flow sensor at time t	
+	
+i.e.,	
+	
+![](http://i57.tinypic.com/1zyyp3a.gif)	
+	
+![](http://i58.tinypic.com/2hqcksw.gif)
 	
