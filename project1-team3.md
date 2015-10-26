@@ -18,4 +18,4 @@ The data visualization is realized with the help of Qt customPlot. The program i
 * Graph 2: The pump rate v.s. time.
 * Graph 3: The distance from the IR sensor v.s time.
 * Status: The solenoid switch status(on/off).
-The code for data visualization can be found (here)[https://github.com/CourseReps/ECEN489-Fall2015/tree/master/Students/HaiLi/project1]
+The code for data visualization can be found [here](https://github.com/CourseReps/ECEN489-Fall2015/tree/master/Students/HaiLi/project1)
