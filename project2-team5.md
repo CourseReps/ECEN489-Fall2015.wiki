@@ -5,3 +5,8 @@
 * Keaton Brown
 * Henry
 * Udaya
+
+##PCB
+##SolidWorks
+##PID
+## Qt/Bluetooth
