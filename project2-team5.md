@@ -3,10 +3,10 @@
 ### Members and Responsibilities
 * Cooper Rehn - PCB
 * Keaton Brown - Solidworks
-* Henry Xiangdong Yu - PID
-* Udaya Bhaskar Kothapalli - Qt/Bluetooth
+* Henry Xiangdong Yu - Qt/Bluetooth
+* Udaya Bhaskar Kothapalli - PID, Qt/Bluetooth
 
-##PCB
+##PCB 
 The PCB was created entirely in KiCad, from schematic through layout. The schematic was organized graphically into modular components using net names with local labels to easily see the function of each component, and how it connects to the Teensy. The Teensy and screw terminal blocks were both found in public libraries online [!ADD SOURCES]. All other devices and footprints were found in the default libraries. There were enough connections added for up to two flow rate sensors as well as an RGB LED if the project gets to that point. Three status LEDs were added to the board to indicate power good, solenoid state, as well as a low water level warning. The power good LED turns on from a digital write on the Teensy, which means that the whole power chain is functioning correctly. The LED gets 3.3V from a Teensy DIO, indicating that its internal regulator is functioning because the Teensy is being powered from the 5V regulator, and the regulator takes its input from the 12V power in. [!ADD SCHEMATIC PICTURES]
 
 Layout was done with an attempt to minimize board space. The 17 port screw terminal block was by far the longest component, making the board naturally oriented along it. The power traces were 40 mils, and all other traces were 20 mils, everything has a 20 mil clearance. The board was also laid out with an attempt to minimize the length of the +12V and +5V power traces, but the +5V trace stretched the length of the board to accomodate the Teensy and Bluetooth module. The status LEDs were set far from other components on one side of the board to make them easy to locate. 3 mounting holes were placed in order to accomadate standoffs from the 3D printed reservoir cap. A ground pour was made on both layers with proper thermal relief from pads for soldering. Gerber and drill files were generated and sent to the EIC for fabrication. Once fabricated, the components were soldered on, and the board was plugged in and tested for functionality. [!ADD PCB PICTURES]
