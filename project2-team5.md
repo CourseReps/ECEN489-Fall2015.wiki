@@ -2,9 +2,9 @@
 ## PCB, SolidWorks, PID, Qt/Bluetooth
 ### Members and Responsibilities
 * Cooper Rehn - PCB
-* Keaton Brown
-* Henry
-* Udaya
+* Keaton Brown - Solidworks
+* Henry - PID
+* Udaya - Qt/Bluetooth
 
 ##PCB
 ##SolidWorks
