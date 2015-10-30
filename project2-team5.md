@@ -1,7 +1,7 @@
 # Project 2 - Team 5
 ## PCB, SolidWorks, PID, Qt/Bluetooth
 ### Members and Responsibilities
-* Cooper Rehn
+* Cooper Rehn - PCB
 * Keaton Brown
 * Henry
 * Udaya
