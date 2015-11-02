@@ -2,7 +2,8 @@
 * Pranay Kumar
 * Kan Zhang
 * Jinpeng You
-# Responsibilities
+
+## Responsibilities
 * Create working PID Arduino Code for Teensy 3.1
 * Communicate between Nuc (via QT) and Teensy to determine setpoints and read values.
 * Fabrication of PCB and 3-D Printing of water plant model.
