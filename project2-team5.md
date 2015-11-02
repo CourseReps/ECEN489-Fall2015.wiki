@@ -13,6 +13,14 @@ Layout was done with an attempt to minimize board space. The 17 port screw termi
 ##SolidWorks
 In order to create a working reservoir we were given three different pieces of acrylic tubing 3.5in, 1.25in, and .375in in diameter. The 3.5in piece is to be used as the reservoir, the 1.25in piece is to be the support, and the .375in was used as a return tube for the liquid. The tubing alone cannot be use as a reservoir so I needed to make a top and bottom to the cylinder so that we could fill the apparatus with liquid. This was 3-d modeled in solidworks which we sent in to get 3d printed. The bottom piece I created is essentially a funnel. Besides being a cone shape a bracket was created in order to hold the support tubing. On the top of the cylinder I created a cap with another piece to hold the support tube. The cap has holes for the PCB standoffs as well as a slot for the infrared sensor and a hole for the return tube. The overall thickness of the material was 1.5mm.
 ##PID  
-We initialize the 3 coefficients for the proportional, integral, and derivative terms to be 2, 3, and 1. We set up the PID controller output from 0 to 250. And the set point was initially to be 6.5, and will be changed according to the calibration equation (voltage to distance) of our IR sensor, which can control the flow rate to adjust the water level in the tube. 
+
+A PID based water level controller was implemented. A PID controller calculates an 'error' value as the difference between a measured Input [IR sensor reading] and a desired setpoint [desired water level]. The controller attempts to minimize the error by adjusting an Output [PWM voltage to pump]. This adjusting of the output to drive the input towards a setpoint is achieved by 3 tuning parameters. They are:
+Proportionate gain - Kp;  
+Intergral gain - Ki;
+Differential gain - Kd;
+
+The rate at which the PID drives the input towards the setpoint depends upon the tuning parameters defined. Each application has its own optimal parameter values. For this project the PID gives optimal solution when the Kp, Ki and  Kd are set to 2, 3 and 1 respectively. A setpoint of 6.5cm is initialized as a default and can be changed through the QT plot. In this project, the IR reading scale is used for both the input and setpoint and the output of the PID is the PWM value to control the motor speed.  
+
+
 ## Qt/Bluetooth  
 Similarly to the project one, we just added one real-time diagram to express the status of our water level controlled by the IR sensor.
