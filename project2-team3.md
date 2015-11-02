@@ -18,13 +18,13 @@ PID controls will then provide the appropriate pump voltage to increase or decre
 We used very passive coefficients for our PID control to ensure that the pump does not jump from highest voltage to 0 whenever the setpoint is not met. It will gradually decrease in voltage once the setpoint is almost met, and will have a consistent pump speed once the setpoint is hit. 
 
 Our code is shown here:
-![](https://gyazo.com/344650662b5a1b2eb7f279445a107254)
+![](https://i.gyazo.com/344650662b5a1b2eb7f279445a107254.png)
 This is the PID portion of the program. The Coefficients and the initialization are displayed in the setup.
 
-![](https://gyazo.com/a9203b1bacb410e71da63cfc5d2fd28d)
+![](https://i.gyazo.com/a9203b1bacb410e71da63cfc5d2fd28d.png)
 This is the main portion of the code for computing the PID and executing the loop.
 
-![](https://gyazo.com/82079fafb07009a3c56cbbddd9ca8e5c)
+![](https://i.gyazo.com/82079fafb07009a3c56cbbddd9ca8e5c.png)
 This is the portion for reading in the values for height to be used to compare to the setpoint.
 
 Using bluetooth communication with the Nuc, the setpoint can be changed according to the user.
