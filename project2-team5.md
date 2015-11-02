@@ -15,9 +15,9 @@ In order to create a working reservoir we were given three different pieces of a
 ##PID  
 
 A PID based water level controller was implemented. A PID controller calculates an 'error' value as the difference between a measured Input [IR sensor reading] and a desired setpoint [desired water level]. The controller attempts to minimize the error by adjusting an Output [PWM voltage to pump]. This adjusting of the output to drive the input towards a setpoint is achieved by 3 tuning parameters. They are:
-    Proportionate gain - Kp;  
-    Intergral gain - Ki;
-    Differential gain - Kd;
+    - Proportionate gain - Kp;  
+    - Intergral gain - Ki;
+    - Differential gain - Kd;
 
 The rate at which the PID drives the input towards the setpoint depends upon the tuning parameters defined. Each application has its own optimal parameter values. For this project the PID gives optimal solution when the Kp, Ki and  Kd are set to 2, 3 and 1 respectively. A setpoint of 6.5cm is initialized as a default and can be changed through the QT plot. In this project, the IR reading scale is used for both the input and setpoint and the output of the PID is the PWM value to control the motor speed.  
 
