@@ -36,5 +36,7 @@ The NUC runs a Qt program that connects to HC-06 reads the data and plots the va
 This thread reads the locally created JSON file and upon server request, sends these values as a JSON file to the requesting server.
 
 ## Interfaces and Networking - Server
+The Server is responsible for the multiple client integration. Each Client connects to the server individually and establishes a secure TCP connection. 
 
-## Data Visualization
+###Thread 1
+Once the handshaking is complete with each client, the Server polls each NUC-Client in time-based slots. The Clients accordingly communicate their current parameters (IRRange, PumpRate and FlowRate)
