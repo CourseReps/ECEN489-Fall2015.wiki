@@ -10,7 +10,7 @@ This project will be build on top of Project 1 using an additional heigh adjustm
 #### QT Configuration 
 
 
-#### 3D Printing 
+#### 3D Printing and Structure Layout
 
 
 
@@ -18,5 +18,9 @@ This project will be build on top of Project 1 using an additional heigh adjustm
 
 
 
-#### Structure Design
+#### IR Sensing and PID Controls
+
+To properly relate the IR to distance, the output of the serial port needed to be taken with relation the distance it was measured at. Multiple readings were taken every 2 cm and plotted via Matlab and Microsoft Excel. A power function was fit to the data points to generate accurate estimations for all distances not manually entered. The generated power function is used in the arduino code to determine accurate distance readings.
+
+The PID controls...
 
