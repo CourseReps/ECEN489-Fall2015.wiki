@@ -22,8 +22,24 @@ The second model acts as a cap for the floating reservoir. It attaches to the ma
 
 While the parts are currently being constructed, an improvised version of the setup was built using two plastic cups separated vertically by a piece of plywood. The tubing goes from the bottom cup filled with water through the pump to the top of the upper cup. The upper cup has a hole cut in the bottom to allow draining. Different draining speeds is controlled by covering up the hole with different amounts of duct tape. An IR sensor is held above the water level while testing is occurring. 
 
-#### PCB Design   
+#### PCB Design
+   
+First step of PCB design is to create a schematics in order to visualize the circuit. More importantly circuit should have been tested throughly to make sure our final product works fine.
+Components that do not have saved design in library should be newly drawn. Mark all the pins are not used as X and connected pins should follow electrical rules in order to create netlist.
 
+![](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/buttonsense/project2_images/schematics.png)
+
+After creating netlist we need to select footprint for each component then export to pcb new for actual Printed Circuit Board Design.
+
+![](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/buttonsense/project2_images/footprint_select.png)
+
+Now we are readly to read from the saved netlist. When you read from netlist it will automatically extract footprints and connection from previous steps. Spread out components with minimum crossover. We can manually connect traces but in this case the circuit is simple enough that we can use autoroute. Green traces are in the back copper plane and red traces are in the front copper plane. Edge cuts determine the size of the board.
+
+![](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/buttonsense/project2_images/pcb.png)
+
+Set front and back planes as ground planes; adjust no connect zone properly to avoid unexpected crossovers. Finally we can create Gerber files of two copper sides, edge cuts, and a drill file to be sent for printing.
+
+![](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/buttonsense/project2_images/pcb_zones.png)
 
 
 #### IR Sensing and PID Controls
