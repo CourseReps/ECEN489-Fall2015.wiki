@@ -27,7 +27,7 @@ A PID based water level controller was implemented. A PID controller calculates 
 *      Differential gain - Kd
 
 The rate at which the PID drives the input towards the setpoint depends upon the tuning parameters defined. Each application has its own optimal parameter values. For this project the PID gives optimal solution when the Kp, Ki and  Kd are set to 2, 3 and 1 respectively. A setpoint of 6.5cm is initialized as a default and can be changed through the QT plot. In this project, the IR reading scale is used for both the input and setpoint and the output of the PID is the PWM value to control the motor speed.  
-
+The PID controller sketch project files can be found on this GitHub at [Students/ubkthapalli/Project2/PID_code](https://github.com/CourseReps/ECEN489-Fall2015/tree/master/Students/ubkothapalli/Project2/PID_code).
 
 ## Qt/Bluetooth  
 Similarly to the project one, we just added one real-time diagram to express the status of our water level controlled by the IR sensor.
