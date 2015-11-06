@@ -11,5 +11,13 @@ We are given three acrylic tubes. There sizes are 3.5 inches, 1.25 inches, and 0
 The cap is half circle shape. Same as the funnel, the cap has a bracket attached to the support tube. The cap has a slot for the IR sensor and a hole for the return tube.
 ![cap](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/HaiLi/image/lid_v2.JPG)
 
+## Arduino Code
+Our Arduino Code for Project 2 was largely similar to the Arduino Code for Project 1. Our main loop in the Arduin Code does 4 things:
+1. Read values from the various sensors
+2. Use the PID Controller to adjust the pump rate
+3. Check for incoming data on the bluetooh module (to set a new Setpoint)
+4. Write the sensor values out from the bluetooh module
+
+
 ## PID Control
 We used a PID Controller to control the rate of the pump to adjust the height of the water. We used the Arduino libaries for PID controllers, which take care of everything except for finding the coefficients. For our coefficient calculation, we used the Ziegler-Nichols Method. Using this method, we obtained a Proportional value of 2.7, an Integral value of 5, and a Derivative value of 1.125. We tried two different methods for the input value to the PID controller: The height of the water, and the analog value from the IR sensor. We chose the analog value for the reason that it greatly reduced the amount of calculation done. Rather than conver the analog value to a height every loop, we simply did this once to set the Setpoint on the PID controller. 
