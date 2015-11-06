@@ -13,10 +13,10 @@ The cap is half circle shape. Same as the funnel, the cap has a bracket attached
 
 ## Arduino Code
 Our Arduino Code for Project 2 was largely similar to the Arduino Code for Project 1. Our main loop in the Arduin Code does 4 things:
-1. Read values from the various sensors
-2. Use the PID Controller to adjust the pump rate
-3. Check for incoming data on the bluetooh module (to set a new Setpoint)
-4. Write the sensor values out from the bluetooh module
+* Read values from the various sensors
+* Use the PID Controller to adjust the pump rate
+* Check for incoming data on the bluetooh module (to set a new Setpoint)
+* Write the sensor values out from the bluetooh module
 
 
 ## PID Control
