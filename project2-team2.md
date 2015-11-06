@@ -7,3 +7,5 @@
 
 ## 3D printing 
 We are given three acrylic tubes. There sizes are 3.5 inches, 1.25 inches, and 0.375 inches in diameter. The 3.5 inches one is used to make reservoir. The 1.25 inches one serves as the support and the 0.375 inches one is used as the return tube. Our object is to design a funnel and a cap for the reservoir. The funnel is cone shape connecting the bottom of the reservoir and the top of the drop tube. Also in order to hold the funnel a bracket is added on the right side of the funnel which is attached to the support tube. The cap is half circle shape. Same as the funnel, the cap has a bracket attached to the support tube. The cap has a slot for the IR sensor and a hole for the return tube.
+![funnel](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/HaiLi/image/funnel2.JPG)
+![cap](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/HaiLi/image/lid_v2.JPG)
