@@ -31,3 +31,5 @@ The rate at which the PID drives the input towards the setpoint depends upon the
 
 ## Qt/Bluetooth  
 Similarly to the project one, we just added one real-time diagram to express the status of our water level controlled by the IR sensor.
+
+![QT Control Plot](https://drive.google.com/file/d/0B_vhvAe0GT7Tc3dHQXNhZ3QzUXM/view?usp=sharing)
