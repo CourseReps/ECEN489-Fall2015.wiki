@@ -8,7 +8,11 @@ This project will be build on top of Project 1 using an additional heigh adjustm
 
 #Components of Project  
 #### QT Configuration 
+The QT and QCustomPlot code is very similar to that of Project 1. There is still a server which is connected to the Teensy via Bluetooth, and then provides data packets (in JSON format) upon request. Clients can then poll a number of servers, and place their information into a SQLite database.
 
+The QT application then reads from this database in order to provide (pseudo)real-time plots of pump rate, IR range, and possibly flow rate/solenoid state. When the database contains data from more than one "device", a different curve is plotted on each of these four graphs.
+
+One key addition to the QT application for this project is the ability to send a new PID setpoint (representing the water height in this case) to the Teensy. This was implemented using a textbox and a pushbutton. Upon the button being pressed, the textbox is read, and, if possible, the value is converted to a double in order to be sent to the Teensy.
 
 #### 3D Printing and Structure Layout
 
@@ -47,4 +51,4 @@ Set front and back planes as ground planes; adjust no connect zone properly to a
 To properly relate the IR to distance, the output of the serial port needed to be taken with relation the distance it was measured at. Multiple readings were taken every 2 cm and plotted via Matlab and Microsoft Excel. A power function was fit to the data points to generate accurate estimations for all distances not manually entered. The generated power function is used in the arduino code to determine accurate distance readings.
 
 The PID controls...
-
+For the PID, we used the standard Arduino PID library linked from [this website.](http://playground.arduino.cc/Code/PIDLibrary).  A "controller" is constructed with references to doubles for Input, Output, and Setpoint, as well as constant values for P, I, and D. 
