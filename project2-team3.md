@@ -8,7 +8,38 @@
 * Communication between Nuc (via QT) and Teensy to determine setpoints and relay values.
 * Fabrication of PCB and 3-D Printing of water plant model.
 
-## Water Management
+## Water Management System		
+		
+#### Overview		
+	
+The purpose of project2 is to build a water management system for controlling the water level remotely. The water management system consists of a working water reservoir system, a PCB that integrates various sensors to a teensy development board and a Qt interface for visualizing and setting the state of physical entities like water level and pump rate in pseudo real time. Building this system involves the following tasks		
+	
+   1. 3D modeling of components required to build a working water reservoir system
+   2. Designing PCB for integrating various sensors to a teensy development board	
+   3. Implementing PID control in teensy for managing a consistent water level	
+   4. Developing Qt interface for visualizing and setting the water level and pump rate.	
+	
+The hardware used for this project consists of a IR sensor for measuring the water level in the reservoir, a pump, a Bluetooth module and a teensy development board. 
+	
+	
+#### Water Reservoir system 	
+
+The water reservoir system shown below is built using a	
+  1. Reservoir - a acrylic tube of diameter 3.5 inches, 	
+  2. Return tube for liquid of diameter 0.375 inches, 	
+  3. Support - a acrylic tube of diameter 1.25 inches 
+  4. A base tank filled with water and 
+  4. Two custom designed holders for holding the reservoir, return tubes & sensors.  	
+
+The custom designed holders are modelled using SolidWorks. One of the holders is designed as a funnel with small brackets on its surface. The small brackets hold the floating reservoir and return tubes and the funnel connects the reservoir tube to small tube that controls the water flow to the base tank.
+	
+	
+
+#### PCB Design		
+	
+	
+#### PID Control	
+	
 Project 2 consists of programming the controls for managing desired water levels. 
 PID library was used to program the Teensy board through Arduino IDE. We used the IR sensor as input value for the PID control function, voltage to pump as output and desired height as setpoint. 
  
@@ -20,4 +51,10 @@ We used very passive coefficients for our PID control to ensure that the pump do
 To meet the desired setpoints in centimeter precision, we calibrated and tested the IR sensor to every centimeter, from 2 to 15, then hard coded the value range for each in order to provide the same range to the user. 
 
 In order to interact with the user, Bluetooth is used to communicate with the user's Qt GUI. 
+
+
+	
+	
+#### Qt Interface		
+	
 
