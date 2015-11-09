@@ -51,4 +51,5 @@ Set front and back planes as ground planes; adjust no connect zone properly to a
 To properly relate the IR to distance, the output of the serial port needed to be taken with relation the distance it was measured at. Multiple readings were taken every 2 cm and plotted via Matlab and Microsoft Excel. A power function was fit to the data points to generate accurate estimations for all distances not manually entered. The generated power function is used in the arduino code to determine accurate distance readings.
 
 The PID controls...
-For the PID, we used the standard Arduino PID library linked from [this website.](http://playground.arduino.cc/Code/PIDLibrary).  A "controller" is constructed with references to doubles for Input, Output, and Setpoint, as well as constant values for P, I, and D. 
+
+For the PID, we used the standard Arduino PID library linked from [this website.](http://playground.arduino.cc/Code/PIDLibrary).  A "controller" is constructed with references to doubles for Input, Output, and Setpoint, as well as constant values for P, I, and D. From there, each loop of the Teensy code will assign the IR reading to the Input variable, and write the Output value to the pump. When it receives data from the Bluetooth serial port, it will parse the value and write it to the Setpoint.
