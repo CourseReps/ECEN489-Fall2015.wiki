@@ -26,7 +26,10 @@ The hardware used for this project consists of a IR sensor for measuring the wat
 
 The water reservoir system is built using a 1. Reservoir - a acrylic tube of diameter 3.5 inches,  2. Return tube for liquid of diameter 0.375 inches, 3. Support - a acrylic tube of diameter 1.25 inches, 4. A base tank filled with water and 5. Two custom designed holders for holding the reservoir, return tubes & sensors.  	
 
-The custom designed holders are modelled using SolidWorks. One of the holders is designed as a funnel with small brackets on its surface. The small brackets hold the floating reservoir and return tubes and the funnel connects the reservoir tube to small tube that controls the water flow to the base tank.
+The custom designed holders are modelled using SolidWorks. One of the holders is used at the end of the floating reservoir and is designed as a funnel with small brackets on its surface. The small brackets hold the floating reservoir at the bottom and return tube at the middle and the funnel connects the reservoir tube to small tube that controls the water flow to the base tank.	
+	
+
+The other holder is used at the top and is designed to hold IR sensor, PCB, reservoir and return tube.
 	
 	
 
@@ -57,5 +60,7 @@ In order to interact with the user, Bluetooth is used to communicate with the us
 	
 	
 #### Qt Interface		
+	
+The Qt interface for visualizing and setting the water level and pump rate is shown below. The Interface consists of three plots for IR Sensor value, pumprate(in voltage) and lowrate w.r.t time in hh::mm:ss format and three frames to control relay state, to start/stop teensy and to set water level at the desired height.  
 	
 
