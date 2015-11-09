@@ -45,8 +45,11 @@ Eeschema design
 #### PID Control	
 	
 Project 2 consists of programming the controls for managing desired water levels. 
-PID library was used to program the Teensy board through Arduino IDE. We used the IR sensor as input value for the PID control function, voltage to pump as output and desired height as setpoint. 
- 
+PID library was used to program the Teensy board through Arduino IDE. We used the IR readings as input for the PID control function, pump voltage as output and desired height as setpoint. 
+
+![](https://adamwsonu.files.wordpress.com/2010/03/pid-feedback-nct-int-correct.png)
+
+The error is the difference between the setpoint height and actual height of water. The coefficients that are being used, Kp, Ki, Kd, will determine how the setpoint is reached and the change at which pump rate increases/decreases.
 The IR sensor is reading distance using analog pins, returning a value between 0-1023. The value is then calibrated and converted to centimeter values in order to determine how far away the water level is from the setpoint. 
 PID controls will then provide the appropriate pump voltage to increase or decrease the water level to meet the setpoint. 
 
@@ -63,4 +66,3 @@ In order to interact with the user, Bluetooth is used to communicate with the us
 	
 The Qt interface for visualizing and setting the water level and pump rate is shown below. The Interface consists of three plots for IR Sensor value, pumprate(in voltage) and lowrate w.r.t time in hh::mm:ss format and three frames to control relay state, to start/stop teensy and to set water level at the desired height. The graphs are plotted in pseudo real time with the data received from the teensy over Bluetooth.
 	
-
