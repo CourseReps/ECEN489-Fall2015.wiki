@@ -40,6 +40,6 @@ The three gain values were tuned using Ziegler–Nichols method and the updated 
 ## Qt/Bluetooth  
 The water level detected by using the IR sensor and the readings are transmitted to the Qt controller via Bluetooth. The Qt controller plots the readings and also saves them into a local SQLite database. The below is the GUI created using Qt.  
 ![QT Control Plot](http://i68.tinypic.com/ka1a3q.png)  
-We set a slider bar to change the setpoint, which is the distance between the IR sensor and water level. To enhance the detection of the IR sensor, we put a EPS piece on the water. The overlook are as below:
+We set a slider bar on Qt to change the setpoint in the PID contoller, which is the distance between the IR sensor and water level. To enhance the detection of the IR sensor, we put a EPS piece on the water. The overlook are as below:
 ![Simulation1](http://i63.tinypic.com/2zgg0w6.jpg)  
 ![SImulation2](http://i65.tinypic.com/296okep.jpg)  
