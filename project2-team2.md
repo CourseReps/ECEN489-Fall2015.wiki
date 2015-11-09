@@ -36,7 +36,7 @@ On another computer, we ran a client that would periodically send the "get_data"
 ## Data Visualization
 We used a Qt application very similar to Project 1 to visualize the data for Project 2. This Qt application ran on the same computer as the above-mentioned client, and read directly from that database. Our Qt application had 4 graphs: IR sensor value, pump rate, setpoint for height, and solenoid state. It also has a selection box on the top of the graph, where the user can select a height to set the water to. Once the "Set Height" button is pressed, the height value is sent with the "send_data" command to the server, which in turn sends the value via bluetooth to the teensy (which makes sure that it is a valid height, and then sets the PID setpoint to that value). 
 
-(https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/ATaghavi/Project2/Project2qt.png)
+![qt](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/ATaghavi/Project2/Project2qt.png)
 ## PCB Design 
 We used KiCAD to build and design our PCB. We built a schematic based on the working model of our breadboard design. Using the KiCAD Tutorial as a guideline, we built the PCB. A copper ground-plane was implemented on the front and back of the board according to standard practice. Care was taken to space out the heat generating parts such as the voltage regulator and the transistor used for PWM from other sensitive parts such as the Teensy. The schematic is shown [here](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/kaimen.walters/projects/2project/Schematic.png):
 ![schematic](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/kaimen.walters/projects/2project/Schematic.png)
