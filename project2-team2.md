@@ -21,3 +21,9 @@ Our Arduino Code for Project 2 was largely similar to the Arduino Code for Proje
 
 ## PID Control
 We used a PID Controller to control the rate of the pump to adjust the height of the water. We used the Arduino libaries for PID controllers, which take care of everything except for finding the coefficients. For our coefficient calculation, we used the Ziegler-Nichols Method. Using this method, we obtained a Proportional value of 2.7, an Integral value of 5, and a Derivative value of 1.125. We tried two different methods for the input value to the PID controller: The height of the water, and the analog value from the IR sensor. We chose the analog value for the reason that it greatly reduced the amount of calculation done. Rather than conver the analog value to a height every loop, we simply did this once to set the Setpoint on the PID controller. 
+
+## PCB Design 
+We used KiCAD to build and design our PCB. We built a schematic based on the working model of our breadboard design. Using the KiCAD Tutorial as a guideline, we built the PCB. A copper ground-plane was implemented on the front and back of the board according to standard practice. Care was taken to space out the heat generating parts such as the voltage regulator and the transistor used for PWM from other sensitive parts such as the Teensy. The schematic is shown here:
+![schematic](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/kaimen.walters/projects/2project/Schematic.png)
+The PCB design is shown here:
+![pcb](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/kaimen.walters/projects/2project/PCB.png)
