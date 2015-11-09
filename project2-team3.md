@@ -61,6 +61,6 @@ In order to interact with the user, Bluetooth is used to communicate with the us
 	
 #### Qt Interface		
 	
-The Qt interface for visualizing and setting the water level and pump rate is shown below. The Interface consists of three plots for IR Sensor value, pumprate(in voltage) and lowrate w.r.t time in hh::mm:ss format and three frames to control relay state, to start/stop teensy and to set water level at the desired height.  
+The Qt interface for visualizing and setting the water level and pump rate is shown below. The Interface consists of three plots for IR Sensor value, pumprate(in voltage) and lowrate w.r.t time in hh::mm:ss format and three frames to control relay state, to start/stop teensy and to set water level at the desired height. The graphs are plotted in pseudo real time with the data received from the teensy over Bluetooth.
 	
 
