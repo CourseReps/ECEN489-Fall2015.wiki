@@ -24,7 +24,7 @@ The hardware used for this project consists of a IR sensor for measuring the wat
 	
 #### 3D Modeling	
 
-The water reservoir system is built using a 1. Reservoir - a acrylic tube of diameter 3.5 inches,  2. Return tube for liquid of diameter 0.375 inches, 3. Support - a acrylic tube of diameter 1.25 inches, 4. A base tank filled with water and 5. Two custom designed holders for holding the reservoir, return tubes & sensors.  	
+The water reservoir system is built using a 1. Reservoir - a acrylic tube of diameter 3.5 inches,  2. Return tube for liquid of diameter 0.375 inches, 3. Support - a acrylic tube of diameter 1.25 inches, 4. Base tank filled with water and 5. Two custom designed holders for holding the reservoir, return tubes & sensors.  	
 
 The custom designed holders are modelled using SolidWorks. One of the holders is used at the end of the floating reservoir and is designed as a funnel with small brackets on its surface. The small brackets hold the floating reservoir at the bottom and return tube at the middle and the funnel connects the reservoir tube to small tube that controls the water flow to the base tank.	
 	
