@@ -22,6 +22,17 @@ Our Arduino Code for Project 2 was largely similar to the Arduino Code for Proje
 ## PID Control
 We used a PID Controller to control the rate of the pump to adjust the height of the water. We used the Arduino libaries for PID controllers, which take care of everything except for finding the coefficients. For our coefficient calculation, we used the Ziegler-Nichols Method. Using this method, we obtained a Proportional value of 2.7, an Integral value of 5, and a Derivative value of 1.125. We tried two different methods for the input value to the PID controller: The height of the water, and the analog value from the IR sensor. We chose the analog value for the reason that it greatly reduced the amount of calculation done. Rather than conver the analog value to a height every loop, we simply did this once to set the Setpoint on the PID controller. 
 
+## Communication
+We used a bluetooth module on our board to communicate with our computers. This bluetooth module would write out the following:
+* Water Height (as judged by the IR sensor)
+* Pump rate
+* Solenoid State
+* Team Name
+
+In comma separated value format. We also had a computer that was connected to the bluetooth module, and used a bluetooth manager for Linux to be able to use the bluetooth connection as a regular serial port. On this computer, we ran a server that would listen for requests. The two requests it listened for were "get_data" and "send_data". "get_data" would read the latest values from the bluetooth port, extract the values, and send back the values packed in a JSON object. "send_data" would send an integer value to the bluetooth, signifying the height for the water to be set at. 
+
+On another computer, we ran a client that would periodically send the "get_data" command to the server, and parse the resulting JSON object for the values to write to a MySQL database.
+
 ## PCB Design 
 We used KiCAD to build and design our PCB. We built a schematic based on the working model of our breadboard design. Using the KiCAD Tutorial as a guideline, we built the PCB. A copper ground-plane was implemented on the front and back of the board according to standard practice. Care was taken to space out the heat generating parts such as the voltage regulator and the transistor used for PWM from other sensitive parts such as the Teensy. The schematic is shown [here](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/kaimen.walters/projects/2project/Schematic.png):
 ![schematic](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/kaimen.walters/projects/2project/Schematic.png)
