@@ -31,7 +31,13 @@ The custom designed holders are modelled using SolidWorks. One of the holders is
 	
 
 #### PCB Design		
-	
+In total, There are three steps to design a PCB board:
+   1. Eeschema design
+   2. Footprint edit
+   3. PCB design
+
+Eeschema design
+
 	
 #### PID Control	
 	
