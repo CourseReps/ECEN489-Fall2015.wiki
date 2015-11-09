@@ -14,6 +14,8 @@ The QT application then reads from this database in order to provide (pseudo)rea
 
 One key addition to the QT application for this project is the ability to send a new PID setpoint (representing the water height in this case) to the Teensy. This was implemented using a textbox and a pushbutton. Upon the button being pressed, the textbox is read, and, if possible, the value is converted to a double in order to be sent to the Teensy.
 
+![QT App](http://i.imgur.com/HE7akxI.png)
+
 #### 3D Printing and Structure Layout
 
 The complete design is to be constructed using clear plexiglass tubes of varying dimensions held together with custom 3D printed parts. In order to build a free-standing structure to support the system, we created two models to be 3D printed using Solidworks CAD software. The first of two is a funnel which attaches to the main support by the center bracket. The funnel is attached beneath the floating reservoir to allow the liquid to flow directly into a small tube that directs the water into a base tank. On the opposite side of the funnel is a smaller bracket which attaches to a small tube directing liquid flow back into the floating reservoir. 
