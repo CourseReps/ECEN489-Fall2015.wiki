@@ -34,12 +34,21 @@ The other holder is used at the top and is designed to hold IR sensor, PCB, rese
 	
 
 #### PCB Design		
+Tool: KiCad
 In total, There are three steps to design a PCB board:
    1. Eeschema design
    2. Footprint edit
    3. PCB design
 
-Eeschema design
+Eeschema design    
+As is shown below, the circuit contains many electrical components, which may be in libraries or not. If the component is not in libraries, it should be created by ourselves using library editor. 
+![](http://i.imgur.com/t4WPvJ8.png)    
+
+Footprint edit    
+For each component, there is a specific footprint for PCB design. The footprint of component may also exist in libraries or not. So if the footprint of component is not shown in libraries, we need to draw the footprint ourselves. For example, following picture shows the footprint of Teensy.
+![](http://i.imgur.com/N1YDdEP.png)
+
+PCB design     
 
 	
 #### PID Control	
