@@ -49,7 +49,8 @@ For each component, there is a specific footprint for PCB design. The footprint 
 ![](http://i.imgur.com/N1YDdEP.png)
 
 PCB design     
-
+Through placing footprint, track and zone on the board, we finally get the PCB file which can be print on PCB machine.
+![](http://i.imgur.com/IeTRA87.png)
 	
 #### PID Control	
 	
