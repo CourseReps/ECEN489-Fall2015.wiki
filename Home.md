@@ -22,7 +22,6 @@ Welcome to the ECEN489-Fall2015 wiki!
 * [Team 2](https://github.com/CourseReps/ECEN489-Fall2015/wiki/project3-team2)
 * [Team 3](https://github.com/CourseReps/ECEN489-Fall2015/wiki/project3-team3)
 * [Team 4](https://github.com/CourseReps/ECEN489-Fall2015/wiki/project3-team4)
-* [Team 5](https://github.com/CourseReps/ECEN489-Fall2015/wiki/project3-team5)
 
 
 # Tutorials
