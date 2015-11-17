@@ -39,4 +39,7 @@ This thread reads the locally created JSON file and upon server request, sends t
 The Server is responsible for the multiple client integration. Each Client connects to the server individually and establishes a secure TCP connection. 
 
 ###Thread 1
-Once the handshaking is complete with each client, the Server polls each NUC-Client in time-based slots. The Clients accordingly communicate their current parameters (IRRange, PumpRate and FlowRate)
+Once the handshaking is complete with each client, the Server polls each NUC-Client in time-based slots. The Clients accordingly communicate their current parameters (IRRange, PumpRate and FlowRate). These values are then 'emitted' to the main thread (Thread 2)
+
+###Thread 2
+The current values of the parameters are updated in the database as well as periodically plotted vs time using qCustomPlot.
