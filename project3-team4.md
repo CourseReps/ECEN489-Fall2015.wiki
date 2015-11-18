@@ -48,3 +48,29 @@ The PID equation can be modeled as shown below:
     prevInput = Input of previous sample
 
 This output is the variable that controls the pump and hence the Qi.
+
+####Sudo-code:
+
+Algo-1: Based on Height measured from IR readings. In this approach the IR readings are stored once the level is greater than a threshold value. To find the time taken to discharge a time measurement between the rise in water level and drop in water level to the steady state.
+ 
+    WHILE (IRreading > threshold)
+       Initialize count[], IRreading[] and FlowRates[] arrays;
+    ENDWHILE
+    TIME = count(MaxIRreading) - count(SetpointHeight);
+    
+    LoopOver TIME {
+    Netflow = Difference FlowRates[];
+    Volume = Volume + Netflow; 
+    }
+
+Algo-2: Based on cycle time measurement. Here in this approach the time taken for the water level to rise and drop from the steady state is measured. 
+
+    WHILE (IRreading > threshold)
+      Compute Qnet;
+      Volume = Volume + Qnet*SampleTime;
+    ENDWHILE
+
+   
+    
+
+
