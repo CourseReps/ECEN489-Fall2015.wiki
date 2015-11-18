@@ -120,3 +120,5 @@ The volume for every sample time will be the integral from 0 to SampleTime of th
        h2 = Volume2 / (A2)      // Calculating current height. A2 is area of tank2 
      ENDWHILE
 
+##Reference
+* http://www.control-systems-principles.co.uk/whitepapers/coupled-tanks-systems.pdf
