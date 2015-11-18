@@ -32,8 +32,13 @@
 ###Case 2:     
      
 ![](http://i68.tinypic.com/35c0ww4.png)
-####Method 1
 
+### Model Equations     
+     
+![](http://i67.tinypic.com/313iv52.jpg)    
+    
+####Method 1     
+     
 #####Basic formula:
 ![](http://s18.postimg.org/bunrgr0yh/Screenshot_from_2015_11_17_21_42_48.png)
 
