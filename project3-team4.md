@@ -49,7 +49,7 @@ The PID equation can be modeled as shown below:
 
 This output is the variable that controls the pump and hence the Qi.
 
-####Sudo-code:
+####Pseudo-code:
 
 Algo-1: Based on Height measured from IR readings. In this approach the IR readings are stored once the level is greater than a threshold value. To find the time taken to discharge a time measurement between the rise in water level and drop in water level to the steady state.
  
@@ -108,7 +108,7 @@ The rate of change in Volume for both the tanks is given by the below equations 
 
 The volume for every sample time will be the integral from 0 to SampleTime of the Qnet. From this volume measured we can find the updated heights h1 and h2  for each sample time. The process continues until the heights h1 and h2 equals the setpoint heights H1 and H2. 
 
-#### Sudo-Code: 
+#### Pseudo-Code: 
 
      Declare setpointHeights
      While(h1<=H1 & h2<=H2)     // till current heights equal to Setpoint Heights. 
