@@ -7,8 +7,8 @@
 * Thomas Branyon
 
 ## Responsibilities
-### 1.Mathematical Modelling of Flow
-####Case 1 - Measuring the Volume of an object
+### 1. Mathematical Modelling of Flow
+####_Case 1 - Measuring the Volume of an object_
 **Basic Principle:** The Volume of an object can be calculated by integrating the flow rate with time.
  
 ![](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/karticbhargav/Project3/images/V.PNG)  
@@ -28,12 +28,17 @@ We can calculate the outgoing flow rate (from the bottom of the tank) by the fol
     
 
 
+
 **Results:**
 ![Q2 vs t](http://i67.tinypic.com/afa987.png)
 
 
 
-####Case 2 - Flow Stabilization between interconnected tanks
+
+
+
+
+####_Case 2 - Flow Stabilization between interconnected tanks_
 **Basic Principle:** Flowrate (Q) in the interconnecting pipe between 2 tanks can be modeled with the pressure difference that exists between its two ends.
 
 ![](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/karticbhargav/Project3/images/Qint.PNG)
@@ -65,15 +70,16 @@ Hence the Netflow across each Tank would be Inflow - Outflow = Qin - Qout (+) Qi
 
 **Results/UI:**
 
-![Qt UI](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/karticbhargav/Project3/Screenshot%20from%202015-11-17%2018_18_36.png)
+![Qt UI](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/karticbhargav/Project3/images/Screenshot%20from%202015-11-17%2018_18_36.png)
 
 
 
 
 
-####Case 3 - Measuring the Volume of 2 objects simultaneously
+####_Case 3 - Measuring the Volume of 2 objects simultaneously_  
+  
+  
 
-
-## PCB
+### 2. PCB Layout Design
 ![](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/tbranyon/Project3/board.bmp)
 This board has connections for two pumps, two IR sensors, and one flow meter through two 4-pin screw terminals. Decoupling/regulation caps have been added to power traces and GND vias are placed around the board for EMI/EMC performance.
