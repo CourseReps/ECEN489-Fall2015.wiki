@@ -72,3 +72,8 @@ Hence the Netflow across each Tank would be Inflow - Outflow = Qin - Qout (+) Qi
 
 
 ####Case 3 - Measuring the Volume of 2 objects simultaneously
+
+
+## PCB
+![](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/tbranyon/Project3/board.bmp)
+This board has connections for two pumps, two IR sensors, and one flow meter through two 4-pin screw terminals. Decoupling/regulation caps have been added to power traces and GND vias are placed around the board for EMI/EMC performance.
