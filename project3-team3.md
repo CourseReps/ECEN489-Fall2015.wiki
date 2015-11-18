@@ -13,9 +13,25 @@
 
 ![schematic](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/kaimen.walters/projects/3project/team3pcb2.png)
 
-##2.Mathematical Model
+##2.Mathematical Model   
+      
 
-###Case 2:
+### Measuring Volume of Object:     
+       
+![](http://i64.tinypic.com/ta4hmc.png)       
+    
+     
+##### FlowChart:     
+     
+![](http://i66.tinypic.com/10fs1ut.png)       
+   
+##### Pseudo Code:    
+   
+![](http://i68.tinypic.com/j08bk7.png)
+
+###Case 2:     
+     
+![](http://i68.tinypic.com/35c0ww4.png)
 ####Method 1
 
 #####Basic formula:
