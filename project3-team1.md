@@ -20,7 +20,10 @@ We can calculate the outgoing flow rate (from the bottom of the tank) by the fol
 ![Qint](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/karticbhargav/Project3/images/Qout.PNG)
 
 **Code:**
-
+* We assumed the 2 tanks are at heights h1 and h2. 
+* Regardless of the PID control as dropping the object will increase the water level for sure, we will have the net flow rate to be:  
+![Q2(t)Equation](http://i65.tinypic.com/71hema.png)
+    
     Q2.extend([(math.pi*pow(D, 2)/4)*phi*math.sqrt(2*g*(h2))])
     V = V - Q2[i]*(T[i]-T[i-1])
     h2 = V/A;
