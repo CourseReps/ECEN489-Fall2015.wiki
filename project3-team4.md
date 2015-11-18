@@ -34,7 +34,7 @@ Let us assume that the input flow rate (Qi) is linearly proportional to the pump
     g = Acceleration due to gravity
     H = current height of water
 
-Once both these values are known, summation of the difference between Qi and Qo multiplied by the sample time will give the volume of water in the tank.
+Theoretically for a cylindrical valve the Cd = 0.61. Once both these values are known, summation of the difference between Qi and Qo multiplied by the sample time will give the volume of water in the tank.
 
 The PID equation can be modeled as shown below:
 
