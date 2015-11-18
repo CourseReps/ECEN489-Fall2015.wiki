@@ -100,8 +100,9 @@ For the interconnecting tube between tanks. Let us assume that the heights are u
     
 
 The rate of change in Volume for both the tanks is given by the below equations (1) and (2).
-    dV1/dt = (Qin1 - Qout1 +/- Q12)    - (1)
-    dV2/dt = (Qin2 - Qout2 -/+ Q12)    - (2)
+    
+    dV1/dt = (Qi1 - Qo1 +/- Q12)    - (1)
+    dV2/dt = (Qi2 - Qo2 -/+ Q12)    - (2)
 
 The volume for every sample time will be the integral from 0 to SampleTime of the Qnet. From this volume measured we can find the updated heights h1 and h2  for each sample time. The process continues until the heights h1 and h2 equals the setpoint heights H1 and H2. 
 
