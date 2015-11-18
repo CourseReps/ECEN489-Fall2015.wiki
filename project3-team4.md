@@ -30,7 +30,7 @@ Let us assume that the input flow rate (Qi) is linearly proportional to the pump
     Qo = Cd * A * sqrt(2*g*H)
 
     Cd = Discharge coefficient
-    A = Cross-sectional area of tank
+    A = Cross-sectional area of tube
     g = Acceleration due to gravity
     H = current height of water
 
