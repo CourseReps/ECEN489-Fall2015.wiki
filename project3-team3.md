@@ -1,4 +1,4 @@
-#Project 3- Team 4
+#Project 3- Team 3
 ##Members:
 * Kaimen Walters
 * Steven Jinpeng You
