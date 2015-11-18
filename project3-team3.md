@@ -1,11 +1,19 @@
-## PCB Design
+#Project 3- Team 4
+##Members:
+* Kaimen Walters
+* Steven Jinpeng You
+* Hai Li
+* Pranay Eedara
+
+##Responsibilities:
+## 1.PCB Design
 
 
 ![schematic](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/kaimen.walters/projects/3project/team3pcb1.png)
 
 ![schematic](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/kaimen.walters/projects/3project/team3pcb2.png)
 
-##Mathematical Model
+##2.Mathematical Model
 
 ###Case 2:
 ####Method 1
