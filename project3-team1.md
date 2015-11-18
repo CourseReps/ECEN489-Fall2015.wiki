@@ -21,8 +21,15 @@ We can calculate the outgoing flow rate (from the bottom of the tank) by the fol
 
 **Code:**
 
-**Results:**
+    Q2.extend([(math.pi*pow(D, 2)/4)*phi*math.sqrt(2*g*(h2))])
+    V = V - Q2[i]*(T[i]-T[i-1])
+    h2 = V/A;
+    VolOfStone = VolOfStone + Q2[i]*(T[i]-T[i-1])
+    
 
+
+**Results:**
+![Q2 vs t](http://i67.tinypic.com/afa987.png)
 
 
 
