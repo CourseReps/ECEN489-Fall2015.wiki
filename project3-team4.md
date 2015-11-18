@@ -19,5 +19,32 @@ The biggest functional change came in three new switches, one toggle switch for 
 ![3D View](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Project3/Team4/KiCad/3D.png)
 ##Mathematical Model
 ###Scenario 1: Single Tank Model
-![Single Tank Model](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/abhaysanand/3project/Images.jpg)
+![Single Tank Model](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/abhaysanand/3project/Image_SingleTank.jpg)
 
+In this sub-section, a mathematical modelling of a single tank, as shown above, will be explained.
+
+The user may input a desired setpoint for the water level in the tank (measured from the bottom). The pump output is controlled by a PID controller which takes in the current IR sensor height as the input, and controls the pump PWM to reach the desired setpoint. This is the scenario that is being modeled here.
+
+Let us assume that the input flow rate (Qi) is linearly proportional to the pump PWM value and that the maximum flow rate supported by the in-flow tube is 5 liters/min. The output flow rate (Qo) can be calculated using the formula:
+
+    Qo = Cd * A * sqrt(2*g*H)
+
+    Cd = Discharge coefficient
+    A = Cross-sectional area of tank
+    g = Acceleration due to gravity
+    H = current height of water
+
+Once both these values are known, summation of the difference between Qi and Qo multiplied by the sample time will give the volume of water in the tank.
+
+The PID equation can be modeled as shown below:
+
+    output = (Kp * error) + summation(ST*Ki*error) - (Kd * (input-prevInput) / ST)
+
+    Kp = Proportional constant
+    Ki = Integral constant
+    Kd = Differential constant
+    error = setpoint - input
+    ST = Sample time
+    prevInput = Input of previous sample
+
+This output is the variable that controls the pump and hence the Qi.
