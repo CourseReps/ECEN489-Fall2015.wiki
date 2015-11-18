@@ -53,24 +53,67 @@ This output is the variable that controls the pump and hence the Qi.
 
 Algo-1: Based on Height measured from IR readings. In this approach the IR readings are stored once the level is greater than a threshold value. To find the time taken to discharge a time measurement between the rise in water level and drop in water level to the steady state.
  
-    WHILE (IRreading > threshold)
-       Initialize count[], IRreading[] and FlowRates[] arrays;
+    WHILE (IRreading > threshold)                              // Looping till the IR reading is greater than the threshold
+       Initialize count[], IRreading[] and FlowRates[] arrays; // Initializing the IR readings and flow rate arrays along with corresponding sample time count. 
     ENDWHILE
-    TIME = count(MaxIRreading) - count(SetpointHeight);
+    TIME = count(MaxIRreading) - count(SetpointHeight);        // Finding the number of sample times taken for the rise in height to drop from the max value to steady state value
     
-    LoopOver TIME {
-    Netflow = Difference FlowRates[];
-    Volume = Volume + Netflow; 
+    LoopOver TIME {                                            // For each sample time count
+    Netflow = Difference FlowRates[];                          // Finding the net flow rates from the stored value in flowrate array. 
+    Volume = Volume + Netflow;                                 // Volume is updated for each sample time. 
     }
 
 Algo-2: Based on cycle time measurement. Here in this approach the time taken for the water level to rise and drop from the steady state is measured. 
 
-    WHILE (IRreading > threshold)
-      Compute Qnet;
-      Volume = Volume + Qnet*SampleTime;
-    ENDWHILE
+    WHILE (IRreading > threshold)         // Looping till the IR reading is greater than the threshold 
+      Compute Qnet;                       // Computing the Net flow rate
+      Volume = Volume + Qnet*SampleTime;  // Computing the volume per sample time ST
+    ENDWHILE              
 
    
     
 
+##Scenario 2: Two Tank Model
+
+
+In this sub-section, a mathematical modelling of two tanks system, as shown, will be explained.
+
+The user may input a desired setpoints for the water levels in both the tanks (measured from the bottom). The pumps output is controlled by PID controllers which takes in the current IR sensors heights as the input, and controls the pump PWM to reach the desired setpoints. This is the scenario that is being modeled here. 
+
+Let the setpoints be at H1 and H2. Let us assume that the input flow rates are Qin1 and Qin2 are linearly proportional to the pump PWM value and that the maximum flow rate supported by the in-flow tube is 5 liters/min. The output flow rate Qo1 and Qo2 can be calculated using the formula:
+
+    Qo1 = Cd * A1 * sqrt(2*g*h1)       &        Qo2 = Cd * A2 * sqrt(2*g*h2)
+
+    Cd = Discharge coefficient
+    A1 & A2 = Cross-sectional areas of each tank
+    g = Acceleration due to gravity
+    h1 & h2 = current heights of water levels
+
+For the interconnecting tube between tanks. Let us assume that the heights are unequal. The flow rate Q12 can be calculated using the formula: 
+
+    Q12 = Cd12 * A12 * sqrt(2*g*(h1-h2))
+   
+    Cd12 = Discharge coefficient of the interconnecting tube
+    A12 = Cross-sectional area of the tube
+    g = Acceleration due to gravity
+    h1 & h2 = current heights of water levels. Assuming h1 > h2. 
+    
+
+The rate of change in Volume for both the tanks is given by the below equations (1) and (2).
+    dV1/dt = (Qin1 - Qout1 +/- Q12)    - (1)
+    dV2/dt = (Qin2 - Qout2 -/+ Q12)    - (2)
+
+The volume for every sample time will be the integral from 0 to SampleTime of the Qnet. From this volume measured we can find the updated heights h1 and h2  for each sample time. The process continues until the heights h1 and h2 equals the setpoint heights H1 and H2. 
+
+#### Sudo-Code: 
+
+     Declare setpointHeights
+     While(h1<=H1 & h2<=H2)     // till current heights equal to Setpoint Heights. 
+       dv1 = Qnet1 * ST         // Calculating net change in volume for a sampletime ST in tank1
+       dv2 = Qnet2 * ST         // Calculating net change in volume for a sampletime ST in tank2
+       Volume1 = Volume1 + dv1  // Calculating current volume in tank1
+       Volume2 = Volume2 + dv2  // Calculating current volume in tank2
+       h1 = Volume1 / (A1)      // Calculating current height. A1 is area of tank1
+       h2 = Volume2 / (A2)      // Calculating current height. A2 is area of tank2 
+     ENDWHILE
 
