@@ -78,6 +78,8 @@ Algo-2: Based on cycle time measurement. Here in this approach the time taken fo
 
 In this sub-section, a mathematical modelling of two tanks system, as shown, will be explained.
 
+![Coupled Tanks](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/abhaysanand/3project/Image_CoupledTank.jpg)
+
 The user may input a desired setpoints for the water levels in both the tanks (measured from the bottom). The pumps output is controlled by PID controllers which takes in the current IR sensors heights as the input, and controls the pump PWM to reach the desired setpoints. This is the scenario that is being modeled here. 
 
 Let the setpoints be at H1 and H2. Let us assume that the input flow rates are Qin1 and Qin2 are linearly proportional to the pump PWM value and that the maximum flow rate supported by the in-flow tube is 5 liters/min. The output flow rate Qo1 and Qo2 can be calculated using the formula:
