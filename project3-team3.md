@@ -47,7 +47,7 @@ leaky hole1 and leaky hole2 respectively. H1, H2 are heights of the reservoirs.
 
 #####Flowchart:
 
-![](http://s18.postimg.org/snj0sx315/Screenshot_from_2015_11_17_22_24_46.png)
+![](http://s17.postimg.org/4jfe20w8v/image.png)
 
 #####Pseudo code:
 
@@ -83,7 +83,7 @@ The relation between the flow rate and water level height is linear.
 
 #####Flowchart:
 
-![](http://s18.postimg.org/ykmw9qk61/Screenshot_from_2015_11_17_22_47_05.png)
+![](http://s17.postimg.org/q4kgpmszj/image.png)
 
 #####Pseudo code:
 
