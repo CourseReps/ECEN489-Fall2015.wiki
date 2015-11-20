@@ -40,11 +40,7 @@
 ####Method 1     
      
 #####Basic formula:
-![](http://s18.postimg.org/bunrgr0yh/Screenshot_from_2015_11_17_21_42_48.png)
-
-![](http://s18.postimg.org/ucs40ziqh/Screenshot_from_2015_11_17_21_43_49.png)
-
-![](http://s18.postimg.org/a6om23n2x/Screenshot_from_2015_11_17_21_49_43.png)
+![](http://s27.postimg.org/47wxn8m83/Screenshot_from_2015_11_20_13_12_40.png)
 
 K is a constant. V1 is the voltage of the pump1. C1, C2 are constants. A1 and A2 are areas of the
 
