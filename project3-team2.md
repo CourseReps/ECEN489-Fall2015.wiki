@@ -19,11 +19,32 @@ First, we can find the flow out of the leaky bucket. To do this, we can set the 
 Similarly, we can find the area of the top portion of the system by measuring the flow out at different heights. For example, we can set the Setpoint to height 5, and wait for the water level to steady. Then, we can set the Setpoint to height 10, and use the above mentioned function to get the amount of volume added to the top chamber by increasing the height 5 cm. From here, we can divide this volume by the height change and find the Area and Diameter of the top portion.
 
 ## Pseudocode
+    //Calibrate to find flow out of bucket
+    Calibrate PID
+    PID setpoint = 5
+    loop while not steady:
+        compute PID output
+        PID input = read height
+        pump rate = PID output
 
-
+    //Set outflow equal to flowrate in steady state
+    outflow = read flowrate
+    
+    //Find volume of object
+    loop while not steady:
+        PID stuff
+    //Drop object in
+    obect volume = 0
+    loop while not steady:
+        PID stuff
+        object volume += (outflow-read flowrate)*time_per_step
+    //take negative of this "integral" to obtain object volume
+    object volume*=-1
 #Problem 2
 
 
 ## Calibration and Finding Values
 
-For this problem, the main value to find (that is not covered in problem 1) will be the flow between the  two cylinders. To find this, we can set one rig to be at the max height, and the other to be at the min height, and wait for both water levels to steady. Then, take note of the difference between the flow in rate to each system. For rig 1, Flow in - Flow out - Flow between = 0, and for rig 2, Flow in - Flow out + Flow between = 0. By doing a flow out measurement similar to the one described in problem 1, it becomes easy to find the flow between the two rigs given that both water levels are steady. Then, we can simply take these measurements for many values of different heights for the two rigs, and derive a function of flow between given the heights of each system (we suspect that this function will really just be a function of the difference of the two heights). 
+For this problem, the main value to find (that is not covered in problem 1) will be the flow between the  two cylinders. To find this, we can set one rig to be at the max height, and the other to be at the min height, and wait for both water levels to steady. Then, take note of the difference between the flow in rate to each system. For rig 1, Flow in - Flow out - Flow between = 0, and for rig 2, Flow in - Flow out + Flow between = 0. By doing a flow out measurement similar to the one described in problem 1, it becomes easy to find the flow between the two rigs given that both water levels are steady. Then, we can simply take these measurements for many values of different heights for the two rigs, and derive a function of flow between given the heights of each system (we suspect that this function will really just be a function of the difference of the two heights).
+
+## Pseudocode 
