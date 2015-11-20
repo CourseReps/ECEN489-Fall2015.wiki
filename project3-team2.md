@@ -12,7 +12,7 @@ We will call the flow rate into the bucket, with respect to time, fin(t) and the
 
 ![equation1](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/ATaghavi/Project3/Problem1Equation.png)
 
-If this integral has a negative value, then that volume of water was removed from the bucket in that time interval. If an object is added into the bucket, it will displace water equal to it’s volume in the bucket. Thus, the PID controller will react and remove that volume of water from the bucket, so that the height goes back to the setpoint. This allows for a simple way to calculate the volume of an object: The value of the above integral with ta
+If this integral has a negative value, then that volume of water was removed from the bucket in that time interval. If an object is added into the bucket, it will displace water equal to it’s volume in the bucket. Thus, the PID controller will react and remove that volume of water from the bucket, so that the height goes back to the setpoint. This allows for a simple way to calculate the volume of an object: The value of the above integral with ta = time that object was dropped in, and tb = time that water level steadies (or any time after).
 ## Calibrating and Finding Values
 
 Because we may not be able to (or want to) measure various values, we can perform some tests to find these values. 
@@ -47,10 +47,13 @@ Similarly, we can find the area of the top portion of the system by measuring th
 
 ## Description
 The second scenario we are modeling is the two-bucket water height control. This involves two connected leaky buckets, each of which needs to maintain its own setpoint.
+
+## Mathematical Model
 In order to create a mathematical model, we have to define relevant variables, and functions that define the values that those variables take over time. In our case, we have the flow into each of the buckets fin1 and fin2, the flow out of each bucket (assumed to be contant) fout1 and fout2, the set points SP1 and SP2, the water heights h1 and h2, and the flow from bucket 1 to bucket 2 (which can be negative) fb. From these variables, we also define error variables e1 and e2, which are useful for simplifying the PID equations.
 Everything other than S P1 , S P2 , fout1 , and fout2 is a function of time, 2
 and can be defined as follows for each bucket:
 
+![equation2](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/ATaghavi/Project3/Problem2PID.png)
 ## Calibration and Finding Values
 
 For this problem, the main value to find (that is not covered in problem 1) will be the flow between the  two cylinders. To find this, we can set one rig to be at the max height, and the other to be at the min height, and wait for both water levels to steady. Then, take note of the difference between the flow in rate to each system. For rig 1, Flow in - Flow out - Flow between = 0, and for rig 2, Flow in - Flow out + Flow between = 0. By doing a flow out measurement similar to the one described in problem 1, it becomes easy to find the flow between the two rigs given that both water levels are steady. Then, we can simply take these measurements for many values of different heights for the two rigs, and derive a function of flow between given the heights of each system (we suspect that this function will really just be a function of the difference of the two heights).
