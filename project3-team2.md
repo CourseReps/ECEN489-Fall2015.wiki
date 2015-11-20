@@ -42,6 +42,11 @@ Similarly, we can find the area of the top portion of the system by measuring th
     object volume*=-1
 #Problem 2
 
+## Description
+The second scenario we are modeling is the two-bucket water height control. This involves two connected leaky buckets, each of which needs to maintain its own setpoint.
+In order to create a mathematical model, we have to define relevant variables, and functions that define the values that those variables take over time. In our case, we have the flow into each of the buckets fin1 and fin2, the flow out of each bucket (assumed to be contant) fout1 and fout2, the set points SP1 and SP2, the water heights h1 and h2, and the flow from bucket 1 to bucket 2 (which can be negative) fb. From these variables, we also define error variables e1 and e2, which are useful for simplifying the PID equations.
+Everything other than S P1 , S P2 , fout1 , and fout2 is a function of time, 2
+and can be defined as follows for each bucket:
 
 ## Calibration and Finding Values
 
