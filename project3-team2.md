@@ -81,3 +81,10 @@ For this problem, the main value to find (that is not covered in problem 1) will
             PID1, PID2
         //Take average of the "unaccounted for" flow in each bucket
         FlowLUT[i, j] = (read flow 1 - outflow 1)/2-(read flow 2 - outflow 2)/2
+##Problem 3
+##Mathematical Model
+##Pseudocode
+##Data Acquisition
+In order to use our previous mathematical models we need to perform some experiments with our test rig. We are going to create a data sheet for the system at different set points then recording the flow rate in at steady state. Since the system is in equilibrium when we record the flow rate in we now have the flow rate out. Our data is below.
+
+With this data we are able to fit an equation following our mathematical model for problem one.
