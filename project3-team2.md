@@ -52,7 +52,11 @@ For this problem, the main value to find (that is not covered in problem 1) will
     Calibrate PID1 with side 2 empty
     Calibrate PID2 with side 1 set at half height
     Recalibrate PID1 with side 2 at half height
-    
+    set PID1 setpoint = PID2 setpoint = half height
+    loop while not steady:
+        PID1, PID2
+    outflow 1 = read flow 1
+    outflow 2 = read flow 2
     //Find flow between buckets as a function of h1, h2
     FlowLUT = array(10, 10)
     for i, j in range(1, 10):
@@ -60,4 +64,5 @@ For this problem, the main value to find (that is not covered in problem 1) will
         PID2 setpoint = max_height/10*j
         loop while not (steady1 and steady 2):
             PID1, PID2
-        FlowLUT[i, j] = (read flow 1)-(read flow 2)
+        //Take average of the "unaccounted for" flow in each bucket
+        FlowLUT[i, j] = (read flow 1 - outflow 1)/2-(read flow 2 - outflow 2)/2
