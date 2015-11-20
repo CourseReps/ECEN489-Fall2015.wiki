@@ -54,6 +54,10 @@ Everything other than S P1 , S P2 , fout1 , and fout2 is a function of time, 2
 and can be defined as follows for each bucket:
 
 ![equation2](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/ATaghavi/Project3/Problem2PID.png)
+
+ In real life, and in our simulations, all of these calculations will be done in discrete time. This simplifies the equations to the following:
+
+![equation2](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/ATaghavi/Project3/Problem2Equation.png)
 ## Calibration and Finding Values
 
 For this problem, the main value to find (that is not covered in problem 1) will be the flow between the  two cylinders. To find this, we can set one rig to be at the max height, and the other to be at the min height, and wait for both water levels to steady. Then, take note of the difference between the flow in rate to each system. For rig 1, Flow in - Flow out - Flow between = 0, and for rig 2, Flow in - Flow out + Flow between = 0. By doing a flow out measurement similar to the one described in problem 1, it becomes easy to find the flow between the two rigs given that both water levels are steady. Then, we can simply take these measurements for many values of different heights for the two rigs, and derive a function of flow between given the heights of each system (we suspect that this function will really just be a function of the difference of the two heights).
