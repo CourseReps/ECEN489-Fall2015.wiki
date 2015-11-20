@@ -8,8 +8,11 @@ This problem involves a single rig, and finding the volume of an object dropped 
 
 ## Mathematical Model
 
+We will call the flow rate into the bucket, with respect to time, fin(t) and the flow rate out fout. The volume of water added in the top chamber from ta to tb:
 
+![equation1](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/ATaghavi/Project3/Problem1Equation.png)
 
+If this integral has a negative value, then that volume of water was removed from the bucket in that time interval. If an object is added into the bucket, it will displace water equal to it’s volume in the bucket. Thus, the PID controller will react and remove that volume of water from the bucket, so that the height goes back to the setpoint. This allows for a simple way to calculate the volume of an object: The value of the above integral with ta
 ## Calibrating and Finding Values
 
 Because we may not be able to (or want to) measure various values, we can perform some tests to find these values. 
