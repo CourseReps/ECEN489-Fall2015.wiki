@@ -52,7 +52,7 @@ leaky hole1 and leaky hole2 respectively. H1, H2 are heights of the reservoirs.
 
 #####Pseudo code:
 
-![](http://i63.tinypic.com/1zbe1qg.png)
+![](http://s7.postimg.org/xn94l0wiz/Screenshot_from_2015_11_20_13_39_44.png)
 
 ####Method 2
 
