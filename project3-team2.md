@@ -4,9 +4,9 @@
 
 * Austin: Model, Arduino Code, Simulation Code
 * Travis: Model, Arduino Code, Simulation Code
-* Blade: Rig Stuff, Simluation
+* Blade: Rig Stuff, Calibration Code
 * Anthony: PCB
-* Keaton: Rig Stuff
+* Keaton: Rig Stuff, Calibration
 
 
 ## Description
