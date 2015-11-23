@@ -1,4 +1,14 @@
 # Problem 1
+
+## Responsibilities
+
+* Austin: Model, Arduino Code, Simulation Code
+* Travis: Model, Arduino Code, Simulation Code
+* Blade: Rig Stuff, Simluation
+* Anthony: PCB
+* Keaton: Rig Stuff
+
+
 ## Description
 
 ![diagram1](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/ATaghavi/Project3/Problem1.png)
