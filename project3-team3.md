@@ -82,17 +82,23 @@ Given Volume: 275 mL
 
 Measured Volume: 246 mL
 
+Error: 11%
+
 2)
 
 Given Volume: 130-140 mL (Estimate)
 
 Measured Volume: 134 mL
 
+Error: 4-6%
+
 3)
 
 Given Volume: 200 mL
 
 Measured Volume: 194 mL
+
+Error: 3%
 
 The readings seemed to deviate slightly as the volume increases, however after adjusting the milliliter  per tick value after re calibrating the flowrate, the numbers were much closer.
 
