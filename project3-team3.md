@@ -77,15 +77,21 @@ The accuracy of our imposed system was within 5-10% of the given volume.
 #### Test Results 
 
 1)
+
 Given Volume: 275 mL
+
 Measured Volume: 246 mL
 
 2)
+
 Given Volume: 130-140 mL (Estimate)
+
 Measured Volume: 134 mL
 
 3)
+
 Given Volume: 200 mL
+
 Measured Volume: 194 mL
 
 The readings seemed to deviate slightly as the volume increases, however after adjusting the milliliter  per tick value after re calibrating the flowrate, the numbers were much closer.
@@ -101,7 +107,9 @@ When the object is dropped the height of the water level is observed and the pum
 
 The height of the water level at any given time is measured as the blue plot while the setpoint is the green plot. 
 Steady state is reached when the difference between the 2 heights are within 10 points, millimeter precision, and retains that height over a period of 10 readings.
+
 The flowrate is measured at all times below the height chart which will help visually display the measured flowrate before, during, and after the object is dropped.
+
 Setpoint is determined by adjusting the bar in the middle to the desired height. The height is measured from the bottom of the tub, 1 being 1 cm from the bottom, 2 is 2 cm from the bottom and so on.
 The values of the object's volume will be displayed on the lower right corner along with the other calculated values needed to determine the volume, providing as much data and info as possible.
 
