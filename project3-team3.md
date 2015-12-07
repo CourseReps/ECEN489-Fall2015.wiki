@@ -13,6 +13,8 @@
 
 ![schematic](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/kaimen.walters/projects/3project/team3pcb2.png)
 
+This PCB was not used for the final design.
+
 ##2.Mathematical Model   
       
 
