@@ -54,8 +54,9 @@ Similarly, we can find the area of the top portion of the system by measuring th
     //take negative of this "integral" to obtain object volume
     object volume*=-1
 
-## Hardware
+## Hardware and problems encountered
 ![Rig](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/keabro/Project3/20151207_160740.jpg)
+Depicted above is the set up of two reservoirs that are hooked up to two pumps a flow rate sensor and two IR sensors all of which are connected to screw terminals on the PCB. During testing the Infrared sensor gave us some significant issues. We noticed even though our set point had not changed the water level in the reservoir was at a different point than the previous time we ran it. After draining it and restarting, the IR sensor seemed to behave correctly again. Whenever we dropped an object into the reservoir the IR sensor gave some inaccurate readings. We also had difficulty getting the PCB to work. Once that problem was solved our code ran quite well although not with extreme accuracy.
 #Problem 2
 
 ## Description
