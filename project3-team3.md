@@ -102,12 +102,13 @@ Measured Volume: 194 mL
 
 Error: 3%
 
-The readings seemed to deviate slightly as the volume increases, however after adjusting the milliliter  per tick value after re calibrating the flowrate, the numbers were much closer.
+The readings seemed to deviate slightly as the volume increases, however after adjusting the milliliter  per tick value after recalibrating the flowrate, the numbers were much closer.
 
 #### Volume Qt Display
 
 The values and status of the water level system is displayed on the Qt display:
 
+![Qt interface](http://s24.postimg.org/op0f6qjol/scren.png)
 
 The water level and setpoint is shown to indicate if steady state is reached, by calculating the difference between current height and setpoint height, and when the system is ready for the object to be dropped.
 
