@@ -79,7 +79,8 @@ From then on, the NetFlow rate is calculated by our first equation. A summation 
 We perform this Volume computation on the Teensy and transmit the value to the Qt when calculated. The Qt application running on the NUC, receives the Volume data (as well as the sensed parameter-data) on a real time basis and displays them on the UI. 
 
 
-![QtScreenshot](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Project3/Team1/Screenshot%20from%202015-12-07%2016_27_57.png)
+
+![](https://raw.githubusercontent.com/CourseReps/ECEN489-Fall2015/master/Project3/Team1/project3_qt.png)
 
 
 
@@ -122,7 +123,6 @@ Hence the Netflow across each Tank would be Inflow - Outflow = Qin - Qout (+) Qi
 **Simulation Results/UI:**
 
 
-![](https://raw.githubusercontent.com/CourseReps/ECEN489-Fall2015/master/Project3/Team1/project3_qt.png)
   
 
 ### 4. PCB Layout Design
