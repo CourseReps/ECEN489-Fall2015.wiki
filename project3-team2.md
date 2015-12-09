@@ -53,6 +53,7 @@ Similarly, we can find the area of the top portion of the system by measuring th
         object volume += (outflow-read flowrate)*time_per_step
     //take negative of this "integral" to obtain object volume
     object volume*=-1
+##Implementation
 
 ## Hardware and problems encountered
 ![Rig](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/keabro/Project3/20151207_160740.jpg)
