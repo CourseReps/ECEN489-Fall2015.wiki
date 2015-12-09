@@ -45,28 +45,22 @@ For simulation purposes, we calculate the outgoing flow rate (from the bottom of
 ### 3. Implementation
   
 For our implementation, we have a Teensy hooked up to a Bluetooth module as well as connected to a Flow Sensor (to measure the flow rate), a pump (to inject water into the tank) and an IRSensor (to estimate the current height of the water column). A picture of the rig is shown below. 
-***
+
 ![Rig](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/karticbhargav/Project3/images/RigSetup.jpg)
 
-***
 
 
 Once every 500 loop counts (time delay between loops = 1msec), the sensed values are transmitted via Bluetooth to the NUC. They are also simultaneously displayed on the serial monitor for verification purposes. A screenshot of the Serial Monitor is showed below. 
 
-***
-
 ![SerialMonitor](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Project3/Team1/teensy-serialmonitor.png)
 
 
-***
 
 For a given height setpoint, we estimate the Inflow Rate (as measured by the Flow Sensor) when the flow stabilizes. This is repeated for different values of h. The values of input flow rate vs height are then plotted to arrive at a calibration curve (displayed in the figure below).
 
-***
 
 //CalibrationGraph
 
-***
 
 
 Now, at steady state, InFlow = OutFlow in a tank. The only varying parameter that determines the OutFlow Rate is the height of the water column (Qout varies with the square root of height). Hence these values of Inflow for different heights are used as the OutFlow Rates when the system is not in steady state. In our case, this would correspond to the scenario of an object drop. The InFlow Rate at different points of time is estimated by the flow sensor. 
@@ -84,11 +78,9 @@ From then on, the NetFlow rate is calculated by our first equation. A summation 
 
 We perform this Volume computation on the Teensy and transmit the value to the Qt when calculated. The Qt application running on the NUC, receives the Volume data (as well as the sensed parameter-data) on a real time basis and displays them on the UI. 
 
-***
 
 ![QtScreenshot](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Project3/Team1/Screenshot%20from%202015-12-07%2016_27_57.png)
 
-***
 
 
 **A video taping the whole system in action can be found at this [location](https://youtu.be/jBHoyYPOUpU). **
