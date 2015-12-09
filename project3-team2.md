@@ -137,3 +137,6 @@ For this problem, the main value to find (that is not covered in problem 1) will
             PID1, PID2
         //Take average of the "unaccounted for" flow in each bucket
         FlowLUT[i, j] = (read flow 1 - outflow 1)/2-(read flow 2 - outflow 2)/2
+
+
+https://www.youtube.com/watch?v=SAimKNj47PA
