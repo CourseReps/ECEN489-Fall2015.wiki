@@ -58,6 +58,25 @@ In order to test our code we started the rig and waited for our PID to achieve a
 ## Hardware and problems encountered
 ![Rig](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/keabro/Project3/20151207_160740.jpg)
 Depicted above is the set up of two reservoirs that are hooked up to two pumps a flow rate sensor and two IR sensors all of which are connected to screw terminals on the PCB. During testing the infrared sensor gave us some extraneous values. We noticed even though our set point had not changed the water level in the reservoir was at a different point than the previous time we ran it. After draining it and restarting, the IR sensor seemed to behave correctly again. Whenever we dropped an object into the reservoir the IR sensor gave some inaccurate readings possibly due to the plate used as a reflective surface tilting while pouring water into the reservoir. There were also some discrepancies with the PCB and components not working as intended. Once that problem was solved our code ran quite well although not with extreme accuracy.
+
+##Simulation and Experimental Results
+Since our simulation is deterministic, the estimation for a given initial height and object volume will always be the same.
+
+| Initial Height| Object Volume |Estimate|
+| ------------- |---------------| -------|
+| 6cm           | 200 ml         | 201.26 ml |
+| 6cm           | 100 ml         |100.77 ml |
+| 3cm           | 200 ml         | 231.88 ml |
+| 3cm           | 100 ml         | 99.32 ml |
+
+As time became limited, we were only able to run one initial height/object volume test. However, we were able to get a few data points to better understand our system's accuracy:
+
+| Initial Height| Object Volume |Estimate|
+| ------------- |---------------| -------|
+| 8cm           | 200 ml         | 196 ml |
+| 8cm           | 200 ml         |225 ml |
+| 8cm           | 200 ml         | 158 ml |
+
 #Problem 2
 
 ## Description
