@@ -125,7 +125,7 @@ The accuracy of our imposed system was within 5-10% of the given volume.
 
 | Given Volume  | Measured Volume |  Error |
 | ------------- |---------------  | -------|
-|    275ml      |   256 ml        |   7%  |
+|    275ml      |   246 ml        |   10%  |
 |  130-140ml    |   134 ml        |   4-6% |
 |    200ml      |   194 ml        |   3%   |
 
