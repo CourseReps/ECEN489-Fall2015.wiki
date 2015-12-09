@@ -69,11 +69,11 @@ Now, at steady state, InFlow = OutFlow in a tank. The only varying parameter tha
 
 From then on, the NetFlow rate is calculated by our first equation. A summation of these values multiplied with the interval between measurements gives us the required Volume of Object. A table below shows the precision of our measurements.
 
-| Steady-State Setpoint | Actual Volume |Calculated Volume|
-| --------------------- |---------------| -------|
-| 7cm                   | 100 ml        | 100.09 ml |
-| 7cm                   | 200 ml        | 209.14 ml |
-| 6cm                   | 150 ml        | 163 ml |
+| Steady-State Setpoint | Actual Volume |Calculated Volume|Percentage Error|
+| --------------------- |---------------| -------| ----------|
+| 7cm                   | 100 ml        | 100.09 ml |  0.09 %   |
+| 7cm                   | 200 ml        | 209.14 ml |  4.57 %   |
+| 6cm                   | 150 ml        | 163 ml |    8.67 %    |
 
 
 We perform this Volume computation on the Teensy and transmit the value to the Qt when calculated. The Qt application running on the NUC, receives the Volume data (as well as the sensed parameter-data) on a real time basis and displays them on the UI. 
