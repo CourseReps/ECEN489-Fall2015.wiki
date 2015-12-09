@@ -133,4 +133,4 @@ Hence the Netflow across each Tank would be Inflow - Outflow = Qin - Qout (+) Qi
 This board has connections for two pumps, two IR sensors, and one flow meter through two 4-pin screw terminals. Decoupling/regulation caps have been added to power traces and GND vias are placed around the board for EMI/EMC performance.  
 
 Reference:  
-[Project3Video](https://www.youtube.com/watch?v=jysRjg2buMM)
+[Final Project Video](https://www.youtube.com/watch?v=jysRjg2buMM)
