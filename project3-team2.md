@@ -63,7 +63,7 @@ Depicted above is the set up of two reservoirs that are hooked up to two pumps a
 
 Each team was tasked with submitting a PCB design to the rest of class that was to be voted on and used for the main project rigs. Our initial PCB submission was incomplete in that the second pump was left out of the design. Hence, our design was not in the running for main rig use. Our PCB, however, was updated for the sake of project completion and to compare our design to the PCB voted on by the class. The completed PCB is pictured below.
 
-![TEAM2pcb](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/ATaghavi/Project3/Problem1.png)
+![TEAM2pcb](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/agramir16/Project3/pcbproj3.png)
 
 The dimensions of the design are 6cm x 6cm. Each pump set up is separated to easily distinguish between pump 1 and pump 2, especially if only one pump is needed for use. IR sensors are also grouped together. Computer input to the Teensy and external power source input are opposite one another in the event that both power sources are used simultaneously. It it a very simple design based off a successful project 2 design. 
 
