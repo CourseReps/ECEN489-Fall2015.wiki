@@ -175,7 +175,18 @@ The object is dropped when the water level is at a steady state setpoint. When t
 Similar to the project-2 Qt interface, the Qt interface running on the NUC receives the data from the Teensy using the bluetooth serial communication.  In the Qt interface, two sliders are provided with one of them controlling the setpoint height and the other displaying the current water level in the tank. Two graphs for Inflow rate and outflow rate are plotted against the timestamp. Two buttons are provided for starting and stopping the bluetooth communication.
 ![QT](http://i64.tinypic.com/1zgckuc.jpg) 
 
-### Demo Video Link
+The screenshot of the QT interface displayed above is the case where the object volume dropped is 200ml and the measured volume is 189.81ml.  
+
+###Scenario 2: Balancing the heights in two tank model
+
+For the project presentation, due to the time limitation we could not complete the second part of the project. In this case the Coupled tank flow rate can be measured by the difference of the inflow rate and outflow rate at a given setpoint. 
+
+    Coupled flow rate = Inflow rate - Outflow rate
+
+But the direction of flow depends on the height of water in both the tanks. 
+
+
+### Demo Video Link of Scenario-1 
 
 [Project Demo Video](https://youtu.be/A_qlXw1sgeE)
 
