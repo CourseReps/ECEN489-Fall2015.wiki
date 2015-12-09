@@ -133,7 +133,11 @@ The volume for every sample time will be the integral from 0 to SampleTime of th
 
 ### Calibrations
 
-The IR sensor was calibrated in the test-rig environment to avoid any discrepancies in the IR readings. A circular plate was dropped into the water to have a reflective surface for the sensor but this has caused erroneous values for the same height when measured at different instances. This was because of the tilt in the plate that was caused due to the water pumped in from the top, so the tube was adjusted to pump water at lower heights such that it doesn't tilt the plate. Also a filter was employed to reduce the fluctuations in the IR sensor readings. A voltage to distance measurement equation was found. 
+The IR sensor was calibrated in the test-rig environment to avoid any discrepancies in the IR readings. A circular plate was dropped into the water to have a reflective surface for the sensor but this has caused erroneous values for the same height when measured at different instances. This was because of the tilt in the plate that was caused due to the water pumped in from the top, so the tube was adjusted to pump water at lower heights such that it doesn't tilt the plate. Also a filter was employed to reduce the fluctuations in the IR sensor readings.
+
+     Filtered = ((Input - PrevFiltered) * Alpha) + PrevFiltered  // Pseudo code for the filter.  alpha = 0.0042
+
+A voltage to distance measurement equation was found. 
 
     // IR reading in Voltage to Height in cm. 
     Height = .0293*pow(IRreading,5) - 0.5663*pow(IRreading,4) + 4.4136*pow(IRreading,3) - 17.7419*pow(IRreading,2) + 38.7313*IRreading - 28.8534;
@@ -164,6 +168,12 @@ The screenshot of the QT interface displayed above is the case where the object 
 
 The object is dropped when the water level is at a steady state setpoint. When the level of the water changes by about 0.3cm the volume calculation is triggered. From this triggering point till the water level drops back to the setpoint level a difference between the outflow and inflow rates is measured for this time interval. 
 
+A state machine representation of the algorithm is displayed in the image below. 
+
+![StateMachine](http://i68.tinypic.com/i4k675.jpg)
+
+
+##### pseudo code
     IF (waterLevel - setpointLevel >= 0.3)  // Object Detected Volume measurement starts
       WHILE (Object detected)
         Volume = Outflow rate - Inflow rate.  // This is measured for every 250msec
