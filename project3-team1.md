@@ -1,29 +1,31 @@
 # Project 3 - Team 1
 # Managing Water Resources - Interconnected tanks
-## Team Members
-* Kartic Bhargav
-* Xiangdong Yu
-* Kan Zhang
-* Thomas Branyon
+## Team Members & Responsibilities
+* Kartic Bhargav - Model, Simulation, Calibration
+* Xiangdong Yu - Qt, Simulation (Part1)
+* Kan Zhang - Qt, Simulation
+* Thomas Branyon - Arduino, PCB
 
-## Responsibilities
-### 1. Mathematical Modelling of Flow
-####_Case 1 - Measuring the Volume of an object_
+##Problem 1 - Measuring the Volume of an object
+
+### 1. Mathematical Modelling
 **Basic Principle:** The Volume of an object can be calculated by integrating the flow rate with time.
  
 ![](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/karticbhargav/Project3/images/V.PNG)  
 
-Here t is the time taken by the flow to once again reach steady state. 
+Here t is the time taken by the flow to once again reach steady state. Qout and Qin are the Out and In Flow rates respectively. Qout is calibrated as a function of height by using the approach described in the implementation section. 
 
 
 ![](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/karticbhargav/Project3/images/Tank1.PNG)
 
 
-We can calculate the outgoing flow rate (from the bottom of the tank) by the following continuity equation (A.v is a constant). The incoming flow rate would almost be close to zero. [Phi is a constant = 0.95]
+
+### 2. Simulation
+For simulation purposes, we calculate the outgoing flow rate (from the bottom of the tank) by the following continuity equation (A.v is a constant). The incoming flow rate would almost be close to zero. [Phi is a constant = 0.95]
 
 ![Qout](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/karticbhargav/Project3/images/Qout.PNG)
 
-**Code:**
+**Simulation Code:**
 * We assumed the 2 tanks are at heights h1 and h2.  
 * Regardless of the PID control as dropping the object will increase the water level for sure, we will have the net flow rate to be: 
 * From the equation, we can get a updating net flow rate with processing time moving.  
@@ -34,20 +36,66 @@ We can calculate the outgoing flow rate (from the bottom of the tank) by the fol
     `VolOfStone = VolOfStone + Q2[i]*(T[i]-T[i-1]);`  
 
 
+**Simulation Results:**
 
-
-**Results:**
-
-
-![Q2 vs t](http://i67.tinypic.com/afa987.png)
+![Q2 vs t](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/karticbhargav/Project3/images/SimulationGraph.PNG)
 
 
 
+### 3. Implementation
+  
+For our implementation, we have a Teensy hooked up to a Bluetooth module as well as connected to a Flow Sensor (to measure the flow rate), a pump (to inject water into the tank) and an IRSensor (to estimate the current height of the water column). A picture of the rig is shown below. 
+***
+![Rig](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/karticbhargav/Project3/images/RigSetup.jpg)
+
+***
+
+
+Once every 500 loop counts (time delay between loops = 1msec), the sensed values are transmitted via Bluetooth to the NUC. They are also simultaneously displayed on the serial monitor for verification purposes. A screenshot of the Serial Monitor is showed below. 
+
+***
+
+![SerialMonitor](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Project3/Team1/teensy-serialmonitor.png)
+
+
+***
+
+For a given height setpoint, we estimate the Inflow Rate (as measured by the Flow Sensor) when the flow stabilizes. This is repeated for different values of h. The values of input flow rate vs height are then plotted to arrive at a calibration curve (displayed in the figure below).
+
+***
+
+//CalibrationGraph
+
+***
+
+
+Now, at steady state, InFlow = OutFlow in a tank. The only varying parameter that determines the OutFlow Rate is the height of the water column (Qout varies with the square root of height). Hence these values of Inflow for different heights are used as the OutFlow Rates when the system is not in steady state. In our case, this would correspond to the scenario of an object drop. The InFlow Rate at different points of time is estimated by the flow sensor. 
+
+**Detection of object drop**: Initially we bring the system to steady state with a given setpoint h. Dropping an object would disturb the equilibrium and we detect this event by observing an event of threshold breach (>4cm).
+
+From then on, the NetFlow rate is calculated by our first equation. A summation of these values multiplied with the interval between measurements gives us the required Volume of Object. A table below shows the precision of our measurements.
+
+| Steady-State Setpoint | Actual Volume |Calculated Volume|
+| --------------------- |---------------| -------|
+| 7cm                   | 100 ml        | 100.09 ml |
+| 7cm                   | 200 ml        | 209.14 ml |
+| 6cm                   | 150 ml        | 163 ml |
+
+
+We perform this Volume computation on the Teensy and transmit the value to the Qt when calculated. The Qt application running on the NUC, receives the Volume data (as well as the sensed parameter-data) on a real time basis and displays them on the UI. 
+
+***
+
+![QtScreenshot](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Project3/Team1/Screenshot%20from%202015-12-07%2016_27_57.png)
+
+***
+
+
+**A video taping the whole system in action can be found at this [location](https://youtu.be/jBHoyYPOUpU). **
 
 
 
-
-####_Case 2 - Flow Stabilization between interconnected tanks_
+##Problem 2 - Flow Stabilization between interconnected tanks
 **Basic Principle:** Flowrate (Q) in the interconnecting pipe between 2 tanks can be modeled with the pressure difference that exists between its two ends.
 
 ![](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/karticbhargav/Project3/images/Qint.PNG)
@@ -79,18 +127,15 @@ Hence the Netflow across each Tank would be Inflow - Outflow = Qin - Qout (+) Qi
 
 
 
-**Results/UI:**
+**Simulation Results/UI:**
 
 ![Qt UI](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/karticbhargav/Project3/images/Screenshot%20from%202015-11-17%2018_18_36.png)
 
 
 
 
-
-####_Case 3 - Measuring the Volume of 2 objects simultaneously_  
-  
   
 
-### 2. PCB Layout Design
+### 4. PCB Layout Design
 ![](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/tbranyon/Project3/board.bmp)
 This board has connections for two pumps, two IR sensors, and one flow meter through two 4-pin screw terminals. Decoupling/regulation caps have been added to power traces and GND vias are placed around the board for EMI/EMC performance.
