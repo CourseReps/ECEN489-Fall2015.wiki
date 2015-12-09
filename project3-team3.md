@@ -36,7 +36,7 @@ This PCB was not used for the final design.
    
 ##### Pseudo Code:    
    
-![](http://i68.tinypic.com/j08bk7.png)
+![](http://i65.tinypic.com/10pab9e.png)
 
 ####Coupled Tank System:     
      
