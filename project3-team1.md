@@ -122,7 +122,7 @@ Hence the Netflow across each Tank would be Inflow - Outflow = Qin - Qout (+) Qi
 
 **Simulation Results/UI:**
 
-
+![](https://raw.githubusercontent.com/CourseReps/ECEN489-Fall2015/master/Project3/Team1/simulator.png)
   
 
 ### 4. PCB Layout Design
