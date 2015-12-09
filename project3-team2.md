@@ -2,7 +2,7 @@
 
 ## Responsibilities
 
-* Austin: Model, Arduino Code, Simulation Code
+* Austin: Model, Arduino Code, Qt
 * Travis: Model, Arduino Code, Simulation Code
 * Blade: Rig Stuff, Calibration Code
 * Anthony: PCB
