@@ -59,13 +59,13 @@ Once every 500 loop counts (time delay between loops = 1msec), the sensed values
 For a given height setpoint, we estimate the Inflow Rate (as measured by the Flow Sensor) when the flow stabilizes. This is repeated for different values of h. The values of input flow rate vs height are then plotted to arrive at a calibration curve (displayed in the figure below).
 
 
-//CalibrationGraph
+![Qout Calibration](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Project3/Team1/Qout_cal.png)
 
 
 
 Now, at steady state, InFlow = OutFlow in a tank. The only varying parameter that determines the OutFlow Rate is the height of the water column (Qout varies with the square root of height). Hence these values of Inflow for different heights are used as the OutFlow Rates when the system is not in steady state. In our case, this would correspond to the scenario of an object drop. The InFlow Rate at different points of time is estimated by the flow sensor. 
 
-**Detection of object drop**: Initially we bring the system to steady state with a given setpoint h. Dropping an object would disturb the equilibrium and we detect this event by observing an event of threshold breach (>4cm).
+**Detection of object drop**: Initially we bring the system to steady state with a given setpoint h. Dropping an object would disturb the equilibrium and we detect this event by observing an event of threshold breach (>4mm).
 
 From then on, the NetFlow rate is calculated by our first equation. A summation of these values multiplied with the interval between measurements gives us the required Volume of Object. A table below shows the precision of our measurements.
 
@@ -83,7 +83,7 @@ We perform this Volume computation on the Teensy and transmit the value to the Q
 
 
 
-**A video taping the whole system in action can be found at this [location](https://youtu.be/jBHoyYPOUpU). **
+**A video taping the whole system in action can be found at this [location](https://www.youtube.com/watch?v=jysRjg2buMM) **
 
 
 
@@ -122,8 +122,6 @@ Hence the Netflow across each Tank would be Inflow - Outflow = Qin - Qout (+) Qi
 **Simulation Results/UI:**
 
 ![Qt UI](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/karticbhargav/Project3/images/Screenshot%20from%202015-11-17%2018_18_36.png)
-
-
 
 
   
