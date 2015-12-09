@@ -15,7 +15,13 @@
 
 This PCB was not used for the final design.
 
-##2.Mathematical Model   
+##2.Test Rig
+![testrig1](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/kaimen.walters/projects/3project/WP_20151208_14_57_44_Pro.jpg)
+
+![testrig2](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/kaimen.walters/projects/3project/WP_20151208_14_57_30_Pro.jpg)
+
+
+##3.Mathematical Model   
       
 
 ### Measuring Volume of Object:     
@@ -70,7 +76,7 @@ The relation between the flow rate and water level height is linear.
 
 ![](http://i68.tinypic.com/23lcnld.png)
 
-## 3. Volume Measurements
+## 4. Volume Measurements
 Project 3 assignment 1 involves using the flowrate sensor paired with the IR sensor to create an add-on to the current system to compute the volume of any given object after placing inside the water rig.
 The calculations involve measuring the flowrate at steady state and then subtracting the steady flowrate with the measured flowrate after the object is dropped and multiplying it with the time taken to reach set point again.
 The difference of flowrates multiplied with the time taken represents the integral of flowrate * time. 
