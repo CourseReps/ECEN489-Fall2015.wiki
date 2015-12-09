@@ -129,5 +129,50 @@ The volume for every sample time will be the integral from 0 to SampleTime of th
        h2 = Volume2 / (A2)      // Calculating current height. A2 is area of tank2 
      ENDWHILE
 
+## Experimental model
+
+### Calibrations
+
+The IR sensor was calibrated in the test-rig environment to avoid any discrepancies in the IR readings. A circular plate was dropped into the water to have a reflective surface for the sensor but this has caused erroneous values for the same height when measured at different instances. This was because of the tilt in the plate that was caused due to the water pumped in from the top, so the tube was adjusted to pump water at lower heights such that it doesn't tilt the plate. Also a filter was employed to reduce the fluctuations in the IR sensor readings. A voltage to distance measurement equation was found. 
+
+    // IR reading in Voltage to Height in cm. 
+    Height = .0293*pow(IRreading,5) - 0.5663*pow(IRreading,4) + 4.4136*pow(IRreading,3) - 17.7419*pow(IRreading,2) + 38.7313*IRreading - 28.8534;
+
+For calibrating the flow sensor the water flow was measured for every 250m.sec. The flow rate measurement was done in a similar way performed in earlier projects. The inflow is obtained by measuring the flow sensor reading. 
+
+
+The PID gain coefficients was calibrated again because of the PID used in the earlier projects was calibrated for a different rig dimensions. The three gain values were tuned using Ziegler–Nichols method and the updated gain values are: 
+
+*     Kp = 20
+*     Ki = 4
+*     Kd = 2
+
+The outflow rate of the tank at a steady setpoint height is nothing but the inflow rate measured by the flow sensor. So to calibrate the outflow of the rig at different water levels, the PID was set to different setpoint ranging from 2cms to 12cms of height from the bottom of the tank. At the steady state for each setpoint height, the inflow rate was measured. A relationship between the setpoint height and the outflow rate was obtained by the following equation.   
+
+     // Height is in cm. 
+     OutFlowRate = -.00215*pow(Height,4)+0.0699*pow(Height,3)-0.8287*pow(Height,2)+4.4372*Height-5.2091;
+
+
+###Scenario 1: Object Volume Measurement with Single Tank Model 
+
+The object is dropped when the water level is at a steady state setpoint. When the level of the water changes by about 0.3cm the volume calculation is triggered. From this triggering point till the water level drops back to the setpoint level a difference between the outflow and inflow rates is measured for this time interval. 
+
+    IF (waterLevel - setpointLevel >= 0.3)  // Object Detected Volume measurement starts
+      WHILE (Object detected)
+        Volume = Outflow rate - Inflow rate.  // This is measured for every 250msec
+      END WHILE
+    END IF
+ The following table shows the experimental results obtained. 
+
+| Setpoint Water Level | Actual Volume | Calculated Volume| Error |
+| --------------------- |---------------| -------| -------- | 
+| 5cm                   | 150 ml        | 156 ml | 4%  |
+| 5cm                   | 200 ml        | 204 ml | 2%  |
+| 5cm                   | 250 ml        | 263 ml | 5.2% |
+
+### Qt interface
+Similar to the project-2 Qt interface, the Qt interface running on the NUC receives the data from the Teensy using the bluetooth serial communication.  In the Qt interface, two sliders are provided with one of them controlling the setpoint height and the other displaying the current water level in the tank. Two graphs for Inflow rate and outflow rate are plotted against the timestamp. Two buttons are provided for starting and stopping the bluetooth communication.
+![QT](http://i64.tinypic.com/1zgckuc.jpg) 
+
 ##Reference
 * http://www.control-systems-principles.co.uk/whitepapers/coupled-tanks-systems.pdf
