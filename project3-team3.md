@@ -99,7 +99,7 @@ Flow rate through the leaky hole is measured at different water levels and an in
 
 The values and status of the water level system is displayed on the Qt display:
 
-![Qt interface](http://s24.postimg.org/op0f6qjol/scren.png)
+![Qt interface](http://s24.postimg.org/9hqwtkxat/Screenshot_from_2015_12_09_14_59_49.png)
 
 The water level and setpoint is shown to indicate if steady state is reached, by calculating the difference between current height and setpoint height, and when the system is ready for the object to be dropped.
 
