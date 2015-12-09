@@ -192,9 +192,12 @@ A state machine representation of the algorithm is displayed in the image below.
 
 ###Scenario 2: Balancing the heights in two tank model
 
-For the project presentation, due to the time limitation we could not complete the second part of the project. In this case the Coupled tank flow rate can be measured by the difference of the inflow rate and outflow rate at a given setpoint. 
+For the project presentation, due to the time limitation and hardware issues, we could not complete the second part of the project. In this case the Coupled tank flow rate can be measured by the difference of the inflow rate and outflow rate at a given setpoint due to each tank. An expression relating height and coupled flowrate can be calculated for each tank.
 
-    Coupled flow rate = Inflow rate - Outflow rate
+    Coupled flow rate 1 = Inflow rate 1 - Outflow rate 1 -> @ a particular height
+    Coupled flow rate 2 = Inflow rate 2 - Outflow rate 2 -> @ a particular height
+
+    Net flow rate  = Coupled flow rate 1 - Coupled flow rate 1 -> from tank 1 to tank 2
 
 But the direction of flow depends on the height of water in both the tanks. 
 
