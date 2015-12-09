@@ -59,6 +59,24 @@ In order to test our code we started the rig and waited for our PID to achieve a
 ![Rig](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/keabro/Project3/20151207_160740.jpg)
 Depicted above is the set up of two reservoirs that are hooked up to two pumps a flow rate sensor and two IR sensors all of which are connected to screw terminals on the PCB. During testing the infrared sensor gave us some extraneous values. We noticed even though our set point had not changed the water level in the reservoir was at a different point than the previous time we ran it. After draining it and restarting, the IR sensor seemed to behave correctly again. Whenever we dropped an object into the reservoir the IR sensor gave some inaccurate readings possibly due to the plate used as a reflective surface tilting while pouring water into the reservoir. There were also some discrepancies with the PCB and components not working as intended. Once that problem was solved our code ran quite well although not with extreme accuracy.
 
+##PCB Design and Testing
+
+Each team was tasked with submitting a PCB design to the rest of class that was to be voted on and used for the main project rigs. Our initial PCB submission was incomplete in that the second pump was left out of the design. Hence, our design was not in the running for main rig use. Our PCB, however, was updated for the sake of project completion and to compare our design to the PCB voted on by the class. The completed PCB is pictured below.
+
+![TEAM2pcb](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/ATaghavi/Project3/Problem1.png)
+
+The dimensions of the design are 6cm x 6cm. Each pump set up is separated to easily distinguish between pump 1 and pump 2, especially if only one pump is needed for use. IR sensors are also grouped together. Computer input to the Teensy and external power source input are opposite one another in the event that both power sources are used simultaneously. It it a very simple design based off a successful project 2 design. 
+
+Team 4's PCB design was chosen by popular decision to be printed and integrated into our system. The board is smaller, more compact, and includes an I2C bus LED driver.
+
+![TEAM4pcb1](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/agramir16/Project3/FullSizeRender.jpg)
+
+![TEAM4pcb2](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/agramir16/Project3/FullSizeRender_2.jpg)
+
+Initial testing of the PCB resulted in the pump running a full 12 volts with no PWM. We determined, by inspection, there was no connection between the MOSFET transistor and pump. We were forced to solder an external wire to complete the connection. This proved to be the issue as further testing resulted in successful calibration and control of the system.
+
+![TEAM4pcb3](https://github.com/CourseReps/ECEN489-Fall2015/blob/master/Students/agramir16/Project3/FullSizeRender_1.jpg)
+
 ##Simulation and Experimental Results
 Since our simulation is deterministic, the estimation for a given initial height and object volume will always be the same.
 
