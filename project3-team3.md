@@ -56,7 +56,7 @@ leaky hole1 and leaky hole2 respectively. H1, H2 are heights of the reservoirs.
 
 #####Flowchart:
 
-![](http://s17.postimg.org/4jfe20w8v/image.png)
+![](http://i65.tinypic.com/b4gm60.png)
 
 #####Pseudo code:
 
@@ -147,7 +147,6 @@ The accuracy of our imposed system was within 5-10% of the given volume.
 **Error**: 3%
 
 The readings seemed to deviate slightly as the volume increases, however after adjusting the milliliter  per tick value after recalibrating the flowrate, the numbers were much closer.
-
 
 
 
