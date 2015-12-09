@@ -152,6 +152,13 @@ The outflow rate of the tank at a steady setpoint height is nothing but the infl
      // Height is in cm. 
      OutFlowRate = -.00215*pow(Height,4)+0.0699*pow(Height,3)-0.8287*pow(Height,2)+4.4372*Height-5.2091;
 
+### Qt interface
+Similar to the project-2 Qt interface, the Qt interface running on the NUC receives the data from the Teensy using the bluetooth serial communication.  In the Qt interface, two sliders are provided with one of them controlling the setpoint height and the other displaying the current water level in the tank. Two graphs for Inflow rate and outflow rate are plotted against the timestamp. Two buttons are provided for starting and stopping the bluetooth communication.
+
+![QT](http://i64.tinypic.com/1zgckuc.jpg) 
+
+The screenshot of the QT interface displayed above is the case where the object volume dropped is 200ml and the measured volume is 189.81ml. 
+
 
 ###Scenario 1: Object Volume Measurement with Single Tank Model 
 
@@ -171,11 +178,7 @@ The object is dropped when the water level is at a steady state setpoint. When t
 | 5cm                   | 200 ml        | 190 ml | 5%  |
 | 5cm                   | 250 ml        | 263 ml | 5.2% |
 
-### Qt interface
-Similar to the project-2 Qt interface, the Qt interface running on the NUC receives the data from the Teensy using the bluetooth serial communication.  In the Qt interface, two sliders are provided with one of them controlling the setpoint height and the other displaying the current water level in the tank. Two graphs for Inflow rate and outflow rate are plotted against the timestamp. Two buttons are provided for starting and stopping the bluetooth communication.
-![QT](http://i64.tinypic.com/1zgckuc.jpg) 
-
-The screenshot of the QT interface displayed above is the case where the object volume dropped is 200ml and the measured volume is 189.81ml.  
+ 
 
 ###Scenario 2: Balancing the heights in two tank model
 
