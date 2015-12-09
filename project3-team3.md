@@ -64,7 +64,13 @@ leaky hole1 and leaky hole2 respectively. H1, H2 are heights of the reservoirs.
 	
 ###3. Simulation Results	
 	
- ![](http://i68.tinypic.com/2yyxi52.png)
+a) Volume Measurement       
+        
+ ![](http://i68.tinypic.com/2yyxi52.png)        
+       
+b) Coupled Tank             
+                   
+![](http://i66.tinypic.com/2nhok9k.png)
 
 
 ###4. Test Rig
